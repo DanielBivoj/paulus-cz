@@ -197,7 +197,7 @@ h1{font-size:27px}
 .links small{font-size:12.5px}
 footer{margin-top:18px}
 .foot-links{font-size:13px}
-.logo{width:130px;margin-top:16px}
+.logo{width:150px;margin-top:16px}
 .sig{margin-top:6px;font-size:11px}
 
 
@@ -270,6 +270,22 @@ header{padding-top:min(calc(100vw * 1.5 * .58), 44vh)}
 .door .t{overflow:hidden}
 @media (max-width:350px){.live-head span{font-size:9px;letter-spacing:.1em}}
 
+
+/* ---------- dva úvodní programy ---------- */
+.prog{display:flex;align-items:center;gap:12px;margin-top:10px;padding:11px 12px;border-radius:14px;
+  background:rgba(6,26,34,.62);border:1px solid color-mix(in srgb,var(--accent) 65%,transparent);transition:background .2s ease}
+.prog:active,.prog:hover{background:rgba(6,26,34,.82)}
+.prog .glyph{width:38px;height:38px}
+.prog .n{flex:1;min-width:0}
+.prog b{display:block;font-family:var(--display);font-weight:600;font-size:18px;color:#fff;line-height:1.2}
+.prog small{display:block;margin-top:2px;font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prog .arr{flex:none;width:16px;height:16px;color:var(--accent)}
+.p-int{--accent:var(--a-praxe)} .p-psy{--accent:#C9A6C4}
+.free .sub{margin-top:14px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-soft)}
+.free .tiles{margin-top:8px}
+.all{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;font-size:13.5px;font-weight:600;color:var(--gold-soft)}
+.all .arr{width:14px;height:14px}
+
 @media (min-width:700px){ header{padding-top:4vh} }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -305,13 +321,17 @@ header{padding-top:min(calc(100vw * 1.5 * .58), 44vh)}
 
   <section class="free">
     <span class="kicker"><i></i>Začněte zdarma</span>
-    <h2>Které téma vás zajímá?</h2>
-    <p>Přednáška zdarma, bez reklam a s praxí navíc.</p>
+    <h2>Dva úvodní programy</h2>
+    <p>Přednášky, vedené lekce a pracovní list. Projdete je vlastním tempem.</p>
+    <a class="prog p-int" href="https://paulus.yoga/integrace?utm_source=instagram&amp;utm_medium=organic_social&amp;utm_campaign=integrace&amp;utm_content=bio_zdarma"><span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="10.4" stroke-dasharray="1.2 2.4"/></svg></span><span class="n"><b>Jóga &amp; integrace</b><small>Praxe s Kristýnou, dech, pozornost a mysl</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="prog p-psy" href="https://paulus.yoga/psyche?utm_source=instagram&amp;utm_medium=organic_social&amp;utm_campaign=psyche&amp;utm_content=bio_zdarma"><span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3.6 0-6.5 2.7-6.5 6.2 0 2.2 1.1 3.7 2.4 4.9.9.8 1.1 1.6 1.1 2.6V19h6v-2.3c0-1 .2-1.8 1.1-2.6 1.3-1.2 2.4-2.7 2.4-4.9C18.5 5.7 15.6 3 12 3Z"/><path d="M10 21h4M12 8v5M10 10.5h4"/></svg></span><span class="n"><b>Psyché &amp; duše</b><small>S Danielem do hlubinné psychologie</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <p class="sub">Přednášky podle tématu</p>
     <div class="tiles">
       <a class="tile t-praxe" href="https://paulus.yoga/joga-cely-system?utm_source=instagram&amp;utm_medium=organic_social&amp;utm_campaign=joga_cely_system&amp;utm_content=bio_zdarma"><span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="10.4" stroke-dasharray="1.2 2.4"/></svg></span><b>Jóga</b><small>jako celý systém</small></a>
       <a class="tile t-zdravi" href="https://paulus.yoga/ajurveda-prednaska?utm_source=instagram&amp;utm_medium=organic_social&amp;utm_campaign=ajurveda_prednaska&amp;utm_content=bio_zdarma"><span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21C6 17 4.5 12.5 6 8.5 7.4 4.8 11 3.5 12 3c1 .5 4.6 1.8 6 5.5 1.5 4-.1 8.5-6 12.5Z"/><path d="M12 21V8M12 13l-3-2.5M12 16l3.2-2.8"/></svg></span><b>Ajurvéda</b><small>péče o tělo</small></a>
       <a class="tile t-dzjotis" href="https://paulus.yoga/dzjotis-prednaska?utm_source=instagram&amp;utm_medium=organic_social&amp;utm_campaign=dzjotis_prednaska&amp;utm_content=bio_zdarma"><span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18"/><path d="M3 3l18 18M21 3 3 21M12 3l9 9-9 9-9-9z"/></svg></span><b>Džjotiš</b><small>životní období</small></a>
     </div>
+    <a class="all" href="https://paulus.yoga/zdarma?utm_source=instagram&amp;utm_medium=organic_social&amp;utm_campaign=zdarma&amp;utm_content=bio_zdarma">Vše zdarma na jednom místě <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </section>
 
   <section class="live">
@@ -366,7 +386,7 @@ header{padding-top:min(calc(100vw * 1.5 * .58), 44vh)}
     </summary>
     <div class="links">
       <a href="https://paulus.yoga/aju?utm_source=instagram&amp;utm_medium=organic_social&amp;utm_campaign=ajurveda_konzultace&amp;utm_content=bio_zdravi"><span class="n"><b>Ajurvédská konzultace</b><small>Osobně online, analýza dóš a doporučení</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a href="https://paulus.yoga/zivot-zdravi?utm_source=instagram&amp;utm_medium=organic_social&amp;utm_campaign=zivot_zdravi&amp;utm_content=bio_zdravi"><span class="n"><b>Život a zdraví ženy</b><small>Od dospívání po menopauzu</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="https://paulus.yoga/zivot-zdravi?utm_source=instagram&amp;utm_medium=organic_social&amp;utm_campaign=zivot_zdravi&amp;utm_content=bio_zdravi"><span class="n"><b>Život &amp; zdraví</b><small>Ajurvéda, konzultace a programy</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <a href="https://paulus.yoga/ajurveda?utm_source=instagram&amp;utm_medium=organic_social&amp;utm_campaign=ajurveda_hub&amp;utm_content=bio_zdravi"><span class="n"><b>Co je ajurvéda</b><small>Dóši, konstituce, trávicí oheň a denní rytmus</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
   </details>
@@ -397,7 +417,7 @@ header{padding-top:min(calc(100vw * 1.5 * .58), 44vh)}
       <a href="https://paulus.yoga/onas?utm_source=instagram&amp;utm_medium=organic_social&amp;utm_campaign=web&amp;utm_content=bio_footer">Kdo jsme</a>
       <a href="https://paulus.yoga/kontakt?utm_source=instagram&amp;utm_medium=organic_social&amp;utm_campaign=web&amp;utm_content=bio_footer">Kontakt</a>
     </nav>
-    <img class="logo" src="assets/logo.png" alt="PAULUS · Jóga a vědomí">
+    <img class="logo" src="assets/logo-paulus.png" alt="PAULUS">
     <p class="sig">Kristýna a Daniel Paulus</p>
   </footer>
 
