@@ -2377,6 +2377,33 @@
  },
  "knihovna": [
   {
+   "autor": "Robert Bly",
+   "nazev": "A Little Book on the Human Shadow",
+   "rok": "1988",
+   "dila": [
+    "dlouhy-vak"
+   ],
+   "veta": "Stín je dlouhý pytel, který za sebou vláčíme a do kterého házíme to, co jsme oddělili nebo potlačili. A s tím samozřejmě i naše talenty."
+  },
+  {
+   "autor": "Neznámý autor",
+   "nazev": "Sir Gawain and the Green Knight",
+   "rok": "konec 14. století",
+   "dila": [
+    "zeleny-rytir"
+   ],
+   "veta": "Byla by škoda udělat z Gawaina příběh o zbabělci. Je to extrémně statečný člověk, který se bojí."
+  },
+  {
+   "autor": "Jean Gebser",
+   "nazev": "Ursprung und Gegenwart",
+   "rok": "1949 až 1953",
+   "dila": [
+    "gebser"
+   ],
+   "veta": "Gebser rozpad společnosti sám několikrát zažil. Jeho život popsal můj učitel Georg Feuerstein, který si s ním dopisoval."
+  },
+  {
    "autor": "",
    "nazev": "Bhagavadgíta",
    "rok": "",
@@ -2399,14 +2426,6 @@
    "rok": "1958",
    "dila": [
     "jung-ufo"
-   ]
-  },
-  {
-   "autor": "Robert Bly",
-   "nazev": "A Little Book on the Human Shadow",
-   "rok": "1988",
-   "dila": [
-    "dlouhy-vak"
    ]
   },
   {
@@ -2451,27 +2470,11 @@
    ]
   },
   {
-   "autor": "Neznámý autor",
-   "nazev": "Sir Gawain and the Green Knight",
-   "rok": "konec 14. století",
-   "dila": [
-    "zeleny-rytir"
-   ]
-  },
-  {
    "autor": "Stanley Milgram",
    "nazev": "Obedience to Authority",
    "rok": "1974",
    "dila": [
     "milgram"
-   ]
-  },
-  {
-   "autor": "Jean Gebser",
-   "nazev": "Ursprung und Gegenwart",
-   "rok": "1949 až 1953",
-   "dila": [
-    "gebser"
    ]
   },
   {

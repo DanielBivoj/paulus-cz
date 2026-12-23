@@ -178,11 +178,14 @@ def zacit():
     b=''.join(f'<li><a href="{P[x]["url"]}">{P[x]["nazev"]}</a>'+(f' <a class="pr" href="{P[y]["url"]}">přednáška zdarma</a>' if y else f' <a class="pr" href="{P[x]["url"]}">otevřít stránku</a>')+'</li>' for x,y in Z['obory'])
     return f'<div><h3>Bezplatné programy</h3><ul class="pg">{li}</ul></div><div><h3>Nástroje poznání</h3><ul class="ob2">{b}</ul></div>'
 def knihovna():
-    o=''
+    a=b=''
     for k in K['knihovna']:
         d=[x for x in k['dila'] if x in P]
-        if d: o+=f'<li><p>{E(", ".join(filter(None,[k["autor"],k["rok"]])))}</p><h3>{E(k["nazev"])}</h3><p class="ve">'+', '.join(pristup(P[x],E(P[x]['nazev'])) for x in d)+'</p></li>'
-    return o
+        if not d: continue
+        au=E(", ".join(filter(None,[k["autor"],k["rok"]])));od=', '.join(pristup(P[x],E(P[x]['nazev'])) for x in d)
+        if k.get('veta'): a+=f'<li><blockquote>{E(k["veta"])}</blockquote><h3>{E(k["nazev"])}</h3><p>{au}</p><p class="ve">{od}</p></li>'
+        else: b+=f'<li><p>{au}</p><h3>{E(k["nazev"])}</h3><p class="ve">{od}</p></li>'
+    return (f'<ul class="kv">{a}</ul>' if a else '')+f'<ul>{b}</ul>'
 def nesouhlas():
     U=sorted((d for d in DILA if d.get('rada')=='un' and d['format']!='video'),key=lambda d:d['datum'],reverse=True);o=''
     for f,n in(('rozbor','Rozbory'),('esej','Eseje'),('zapisek','Poznámky')):
@@ -218,7 +221,7 @@ hlavni=f'''<main><div class="w"><div class="uvod">{iniciala.nadpis()}
 {svatky()}<div class="zed" id="zed" data-trojice='{json.dumps(TRO)}' data-souv='{SOUV}' data-kon='{KONC}'>{"" if AKT else '<h2 class="hlz vh" data-v="0">Právě doporučujeme</h2>'+dlazdice(P[HL])}<h2 class="hlz" data-v="2">Nově v Tvorbě</h2>{"".join(dlazdice(P[x]) for x in NOVE)}<h2 class="hlz" data-v="19">Náš výběr</h2>{"".join(dlazdice(P[x]) for x in VYB if x not in NOVE and x!=HL and x not in {a[0] for a in AKT})}<p class="vicv" data-v="59"><button class="tl" type="button">Ukázat celý výběr</button></p><h2 class="hlz" data-v="60">Z archivu</h2>{archiv()}{"".join(dlazdice(d) for d in DILA if d["id"] not in VYB and not any(d["id"] in t for t in TRO))}{skryte()}</div><p class="dalsi"><button class="tl" id="dalsi" type="button" hidden></button></p></div>
 <div id="dal"><section class="kol"><div class="w"><h2 class="hl">Kolekce</h2><div class="tri">{kolekce()}</div></div></section>
 <section class="un"><div class="w"><div class="uh"><div><h2>Umění nesouhlasu</h2><p>Myslet samostatně. Mluvit odvážně. Nesouhlasit kultivovaně.</p></div>{VES}</div><div class="ut">{nesouhlas()}</div><p class="uz"><a href="{E0(odkaz(P["un-proc"]))}">Proč projekt vznikl, video</a><a href="https://www.umeninesouhlasu.cz/">Celý projekt na umeninesouhlasu.cz</a></p></div></section>
-<section class="kni" id="knihovna"><div class="w"><h2 class="hl">Knihovna</h2><p class="lead">Knihy, příběhy a obrazy, ze kterých vycházíme, a co z nich u nás vzniklo.</p><ul>{knihovna()}</ul></div></section>
+<section class="kni" id="knihovna"><div class="w"><h2 class="hl">Knihovna</h2><p class="lead">Knihy, příběhy a obrazy, ze kterých vycházíme, a co z nich u nás vzniklo. U některých je i Danielova poznámka.</p>{knihovna()}</div></section>
 <section class="rejstrik w" id="vse"><h2 class="hl">Celý přehled</h2>{rejstrik()}<button class="tl" id="vic" type="button" hidden></button><p class="vse-t">Tady je výběr. Všechny psané texty najdete na stránce <a class="odk" href="https://www.paulus.yoga/blog">Eseje a články</a>.</p></section>
 <section class="zac"><div class="w"><h2>Kde začít</h2><div class="z2">{zacit()}</div></div></section></div></main><p id="toast" role="status"></p>
 <dialog id="dg" aria-label="Fotografie"><button type="button" class="kriz" id="gk" aria-label="Zavřít"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button><div class="in"><div class="pl"><img id="gi" src="assets/mraky.webp" alt=""></div><div class="ov"><p id="gp"></p><button id="gz" type="button">Předchozí</button><button id="gd" type="button">Další</button><button id="gx" type="button">Zavřít</button></div></div></dialog>
