@@ -2378,14 +2378,14 @@
  "knihovna": [
   {
    "autor": "Robert Bly",
-   "nazev": "A Little Book on the Human Shadow",
+   "nazev": "Knížka o lidském stínu",
    "rok": "1988",
    "dila": [
     "dlouhy-vak"
    ],
    "kniha": {
     "slug": "bly",
-    "jazyk": "Anglicky, uspořádal William Booth",
+    "jazyk": "Česky přeložila Adéla Špínová, Malvern 2018. V originále A Little Book on the Human Shadow, uspořádal William Booth.",
     "o": [
      "Útlá kniha amerického básníka o stínu, tedy o těch částech nás samých, které jsme se naučili schovávat. Bly o něm nepíše odborně. Vypráví ho v obrazech, příhodách a pohádkách a vkládá mezi ně básně."
     ],
@@ -2395,21 +2395,25 @@
     ],
     "zdroj": "Z rozhovoru s Pavlem Mirovským",
     "kde": [
-     "Druhá část, The Long Bag We Drag Behind Us. Obraz vaku je v ní celý na pár stránkách.",
+     "Druhou část, v originále The Long Bag We Drag Behind Us. Obraz vaku je v ní celý na pár stránkách.",
      "Potom třetí část o pěti fázích, ve kterých svůj stín odkládáme, hledáme a bereme si zpátky."
+    ],
+    "odkaz": [
+     "Databáze knih",
+     "https://www.databazeknih.cz/prehled-knihy/knizka-o-lidskem-stinu-377213"
     ]
    }
   },
   {
    "autor": "Neznámý autor",
-   "nazev": "Sir Gawain and the Green Knight",
+   "nazev": "Sir Gawain a zelený rytíř",
    "rok": "konec 14. století",
    "dila": [
     "zeleny-rytir"
    ],
    "kniha": {
     "slug": "gawain",
-    "jazyk": "Středoanglicky, k dispozici v řadě moderních anglických překladů",
+    "jazyk": "Česky převyprávěla Anna Valentová, Sanch 2012. V originále Sir Gawain and the Green Knight.",
     "o": [
      "Báseň neznámého autora. Na novoroční hostinu krále Artuše přijede Zelený rytíř a nabídne hru. Kdokoli ho může jednou udeřit sekerou, ale za rok musí přijmout stejnou ránu. Výzvu přijme Gawain."
     ],
@@ -2421,6 +2425,10 @@
     "kde": [
      "Třetí část, tři dny na hradě. Gawain v ní dostane pás, který ho má ochránit, a musí se rozhodnout, komu dodrží slovo.",
      "Potom čtvrtou část, setkání v Zelené kapli."
+    ],
+    "odkaz": [
+     "Databáze knih",
+     "https://www.databazeknih.cz/prehled-knihy/sir-gawain-a-zeleny-rytir-143004"
     ]
    }
   },

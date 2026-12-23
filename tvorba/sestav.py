@@ -177,8 +177,12 @@ def zacit():
     Z=K['zacit'];li=''.join(f'<li><a href="{P[x]["url"]}"><b>{E(P[x]["nazev"])}</b><span>{E(P[x]["perex"])}</span></a></li>' for x in Z['programy'])
     b=''.join(f'<li><a href="{P[x]["url"]}">{P[x]["nazev"]}</a>'+(f' <a class="pr" href="{P[y]["url"]}">přednáška zdarma</a>' if y else f' <a class="pr" href="{P[x]["url"]}">otevřít stránku</a>')+'</li>' for x,y in Z['obory'])
     return f'<div><h3>Bezplatné programy</h3><ul class="pg">{li}</ul></div><div><h3>Nástroje poznání</h3><ul class="ob2">{b}</ul></div>'
+def skutecny(k):
+    import os
+    return os.path.exists(f'assets/obal-{k["kniha"]["slug"]}.webp')
 def prebal(k,up=''):
     s=k['kniha']['slug'];t=E(k['nazev']);au=E(k['autor'])
+    if skutecny(k): return f'<span class="obal pravy"><img src="{up}assets/obal-{s}.webp" alt="Přebal knihy {t}" loading="lazy"></span>'
     v=f'<img src="{up}assets/k-{s}.webp" alt="" loading="lazy">' if s!='gebser' else '<svg viewBox="0 0 200 300" aria-hidden="true"><g fill="none" stroke="#D3A166">'+''.join(f'<circle cx="100" cy="196" r="{r}" stroke-width="{w}" opacity="{o}"/>' for r,w,o in((9,9,1),(27,1.6,.95),(46,1.4,.8),(66,1.200,.65),(87,1,.5)))+'</g></svg>'
     return f'<span class="obal o-{s}" aria-hidden="true">{v}<b>{t}</b><i>{au}</i></span>'
 KNIHY=[k for k in K['knihovna'] if k.get('kniha')]
@@ -258,8 +262,8 @@ else:
 up='' if NAHLED else '../';kt=''
 for k in KNIHY:
     b=k['kniha'];d=[x for x in k['dila'] if x in P]
-    kt+=f'<article class="kniha" id="{b["slug"]}"><div class="ko">{prebal(k,up)}</div><div class="kx"><h2>{E(k["nazev"])}</h2><p class="ka">{E(k["autor"])}, {E(k["rok"])}<br>{E(b["jazyk"])}</p>{"".join(f"<p>{E(x)}</p>" for x in b["o"])}'+(f'<p class="kc">„{E(b["citat"])}“ <span>{E(k["autor"])}, z předmluvy, vlastní překlad</span></p>' if b.get('citat') else '')+f'<h3>Co si z ní beru</h3>{"".join(f"<blockquote>{E(x)}</blockquote>" for x in b["my"])}<p class="kz">Daniel. {E(b["zdroj"])}.</p><h3>Kde začít číst</h3>{"".join(f"<p>{E(x)}</p>" for x in b["kde"])}<h3>Co z ní u nás vzniklo</h3><p>{", ".join("<a class=odk href="+chr(34)+E0(odkaz(P[x],up))+chr(34)+">"+E(P[x]["nazev"])+"</a>" for x in d)}</p></div></article>'
-kp=f'<main class="knih"><div class="w"><div class="uvod"><a class="zpet" href="{"index.html" if NAHLED else "../"}">← Zpět do Tvorby</a>{iniciala.nadpis_knihovna()}<p class="veta" style="line-height:1.4">Knihy, ke kterým se vracíme, a co si z nich bereme.</p></div>{kt}<section class="kni kdal"><h2 class="hl">Další knihy, příběhy a obrazy</h2>{zbyle(up)}</section><p class="kpoz">Přebaly jsou naše vlastní, nejsou to obálky vydavatelů.</p></div></main>'
+    kt+=f'<article class="kniha" id="{b["slug"]}"><div class="ko">{prebal(k,up)}</div><div class="kx"><h2>{E(k["nazev"])}</h2><p class="ka">{E(k["autor"])}, {E(k["rok"])}<br>{E(b["jazyk"])}{" <a class=odk href="+chr(34)+E0(b["odkaz"][1])+chr(34)+" target=_blank rel=noopener>"+E(b["odkaz"][0])+"</a>" if b.get("odkaz") else ""}</p>{"".join(f"<p>{E(x)}</p>" for x in b["o"])}'+(f'<p class="kc">„{E(b["citat"])}“ <span>{E(k["autor"])}, z předmluvy, vlastní překlad</span></p>' if b.get('citat') else '')+f'<h3>Co si z ní beru</h3>{"".join(f"<blockquote>{E(x)}</blockquote>" for x in b["my"])}<p class="kz">Daniel. {E(b["zdroj"])}.</p><h3>Kde začít číst</h3>{"".join(f"<p>{E(x)}</p>" for x in b["kde"])}<h3>Co z ní u nás vzniklo</h3><p>{", ".join("<a class=odk href="+chr(34)+E0(odkaz(P[x],up))+chr(34)+">"+E(P[x]["nazev"])+"</a>" for x in d)}</p></div></article>'
+kp=f'<main class="knih"><div class="w"><div class="uvod"><a class="zpet" href="{"index.html" if NAHLED else "../"}">← Zpět do Tvorby</a>{iniciala.nadpis_knihovna()}<p class="veta" style="line-height:1.4">Knihy, ke kterým se vracíme, a co si z nich bereme.</p></div>{kt}<section class="kni kdal"><h2 class="hl">Další knihy, příběhy a obrazy</h2>{zbyle(up)}</section>{"" if all(map(skutecny,KNIHY)) else "<p class=kpoz>Kreslené přebaly jsou naše vlastní, nejsou to obálky vydavatelů.</p>"}</div></main>'
 if NAHLED: open('knihovna.html','w',encoding='utf-8').write(stranka('Knihovna','Knihy, ze kterých vycházíme.',kp,'','','knihovna/'))
 else:
     os.makedirs('knihovna',exist_ok=True); open('knihovna/index.html','w',encoding='utf-8').write(stranka('Knihovna, knihy, ke kterým se vracíme · INFO | PAULUS','Knihy o stínu, vědomí a starých příbězích, ke kterým se Daniel a Kristýna Paulusovi vracejí. O čem jsou, co si z nich bereme a kde v nich začít číst.',kp,'','../','knihovna/','Knihovna · Daniel a Kristýna Paulusovi'))
