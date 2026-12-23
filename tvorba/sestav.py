@@ -11,7 +11,9 @@ E=lambda t: re.sub(r'(?<![\w&])([aikosuvzAIKOSUVZ]) ', '\\1\u00a0', E0(t))
 NAHLED='--nahled' in sys.argv
 K=json.load(open('dila.json',encoding='utf-8')); T,FO,R=K['temata'],K['formaty'],K['rady']
 OT='vase-otazky.html' if NAHLED else 'vase-otazky/'
-vlastni=lambda d: bool(d.get('yt') and d.get('text') and not d.get('url'))  # má stránku video/<id>/
+vlastni=lambda d: bool(d.get('text') and not d.get('url'))  # má vlastní stránku video/<id>/ nebo text/<id>/
+otisk=lambda n:n+'?'+__import__('hashlib').md5(open('assets/'+n,'rb').read()).hexdigest()[:6]
+druh=lambda d:'video' if d.get('yt') else 'text'
 AUT={'daniel':'Daniel','kristyna':'Kristýna','spolu':'Daniel a Kristýna'}
 chyby=[]; videl=set()
 for d in K['dila']:
@@ -57,12 +59,12 @@ def cas(d):
     if m>=60: return f'{m//60}\u00a0h\u00a0{m%60}\u00a0min'
     return f'{m}\u00a0min'
 def odkaz(d,up=''):
-    if vlastni(d): return f"{up}video-{d['id']}.html" if NAHLED else f"{up}video/{d['id']}/"
+    if vlastni(d): return f"{up}{druh(d)}-{d['id']}.html" if NAHLED else f"{up}{druh(d)}/{d['id']}/"
     return (NAHLED and d.get('nahled')) or d.get('url')
 WEB='https://cz.paulus.yoga/tvorba/'
 def sdil(d):
     if d['format']=='foto': return WEB+'#foto='+d['id']
-    if vlastni(d): return WEB+f"video/{d['id']}/"
+    if vlastni(d): return WEB+f"{druh(d)}/{d['id']}/"
     return d['url']
 def pristup(d,obsah,up=''):
     if d['format']=='foto': return f'<button type="button" data-galerie="{d["id"]}">{obsah}</button>'
@@ -98,15 +100,17 @@ def dlazdice(d):
     f,un=d['format'],d.get('rada')=='un'
     n,s,v=VYB.get(d['id'],('',4,''))
     st=(R['un']['nazev']+', '+FO[f]['jeden'].lower()) if un else ('Slova moudrých' if d.get('rada')=='moudri' else FO[f]['jeden'])+(' Na kafe' if d.get('rada')=='kafe' else '')+(', '+d['porad'] if d.get('porad') else '')
+    if d.get('stitek'): st=d['stitek']
     if f in('esej','vizual','video','poslech') and not un: st+=', '+AUT[d['autor']]
     if cas(d) and f not in('foto','otazka','zapisek'): st+=', '+cas(d)
     kon='<span class="kon">Návrh</span>' if d.get('stav')=='koncept' else ''
     pil=K['pilire'].get(d.get('pilir')); S=(f'<p class="st"><b class="pi">{E(pil["nazev"])}</b>{E(st)}{kon}</p>' if pil else f'<p class="st">{E(st)}{kon}</p>'); H=f'<h3>{pristup(d,E(d["nazev"]))}</h3>'; X=f'<p class="px">{E(d["perex"])}</p>' if d.get('perex') else ''; M=tm(d)
-    img=lambda c='':f'<img{c} src="assets/{d["obraz"]}" alt="{E(d.get("alt",""))}" loading="lazy"'+(f' style="object-position:{d["poloha"]}"' if d.get('poloha') else '')+'>' if d.get('obraz') else ''
+    img=lambda c='':f'<img{c} src="assets/{otisk(d["obraz"])}" alt="{E(d.get("alt",""))}" loading="lazy"'+(f' style="object-position:{d["poloha"]}"' if d.get('poloha') else '')+'>' if d.get('obraz') else ''
     kl=f'd t-{f}'+(' r-un' if un else '')+(f' v-{d["vzhled"]}' if d.get('vzhled') else ''); sty=''
     if un and f!='zapisek': o=VES+S+H+(f'<p class="kd">{E(d["kdo"])}</p>' if d.get('kdo') else '')+X+M
     elif f=='pribeh': o=img()+S+H+X+M
     elif d.get('vzhled')=='vak': o=S+H+X+kolo()+M
+    elif d.get('vzhled')=='snimek': kl+=' im'; o=f'<div class="ok">{img(" class=ob")}</div><div class="tx">{S}{H}{X}{M}</div>'
     elif f=='vizual': o=f'<div class="ok">{img(" class=ob")}</div><div class="tx">{S}{H}{X}{M}</div>'
     elif f=='video': o=f'<div class="ok">{img(" class=ob")}<i class="hr"></i></div><div class="tx">{S}{H}{X}{M}</div>'
     elif f=='foto': o=f'<div class="ok">{img(" class=ob")}</div><div class="tx">{H}{X}<p class="mi">{E(d["misto"])}</p>{M}</div>'
@@ -210,9 +214,12 @@ for d in DILA:
     if not vlastni(d): continue
     ZV='index.html' if NAHLED else '../../'; i=d['id'];up='' if NAHLED else '../../';un=d.get('rada')=='un'
     st=f'Rozhovor, {d["porad"]}, {cas(d)}' if d.get('porad') else f'{R["un"]["nazev"]+", video" if un else "Slova moudrých" if d.get("rada")=="moudri" else "Video"}, {AUT[d["autor"]]}, {cas(d)}'
-    po=f'assets/p-{i}.webp'
-    t=f'''<main class="vi{" vun" if un else ""}"><div class="w"><a class="zpet" href="{ZV}">← Zpět do Tvorby</a><p class="st">{E(st)}</p><h1>{E(d["nazev"])}</h1>{"<p class=kdo>"+E(d["kdo"])+"</p>" if d.get("kdo") else ""}<button type="button" class="pre" id="pre" data-yt="{d["yt"]}" aria-label="Přehrát video"><img src="{up}{po}" alt=""><i class="hr"></i></button><div class="vt"><div>{iniciala.odstavec(E(d["text"][0]),sum(map(ord,i)))}{"".join(f"<p>{E(p)}</p>" for p in d["text"][1:])}{tm(d,up,True)}<p class="nayt"><a class="odk" href="https://www.youtube.com/watch?v={d["yt"]}">Otevřít na YouTube</a></p></div>{sou(d,up or "./")}</div></div></main><p id="toast" role="status"></p>'''
-    h=stranka(d['nazev']+('' if NAHLED else ' | PAULUS'),d['perex'],t,open('spolecne.js').read()+open('video.js').read(),up,f'video/{i}/',d['nazev'],po.split('/')[1])
-    if NAHLED: open(f'video-{i}.html','w',encoding='utf-8').write(h)
-    else: os.makedirs(f'video/{i}',exist_ok=True); open(f'video/{i}/index.html','w',encoding='utf-8').write(h)
+    po=f'assets/p-{i}.webp';yt=d.get('yt')
+    if not yt: st=', '.join(filter(None,[d.get('stitek') or FO[d['format']]['jeden'],AUT[d['autor']],cas(d)]))
+    med=f'<button type="button" class="pre" id="pre" data-yt="{yt}" aria-label="Přehrát video"><img src="{up}{po}" alt=""><i class="hr"></i></button>' if yt else f'<img class="snim" src="{up}{po}" alt="{E(d.get("alt",""))}">'
+    dole=f'<p class="nayt"><a class="odk" href="https://www.youtube.com/watch?v={yt}">Otevřít na YouTube</a></p>' if yt else ''
+    t=f'''<main class="vi{" vun" if un else ""}"><div class="w"><a class="zpet" href="{ZV}">← Zpět do Tvorby</a><p class="st">{E(st)}</p><h1>{E(d["nazev"])}</h1>{"<p class=kdo>"+E(d["kdo"])+"</p>" if d.get("kdo") else ""}{med if yt else ""}<div class="vt"><div>{"" if yt else med}{iniciala.odstavec(E(d["text"][0]),sum(map(ord,i)))}{"".join(f"<p>{E(p)}</p>" for p in d["text"][1:])}{tm(d,up,True)}{dole}</div>{sou(d,up or "./")}</div></div></main><p id="toast" role="status"></p>'''
+    h=stranka(d['nazev']+('' if NAHLED else ' | PAULUS'),d['perex'],t,open('spolecne.js').read()+(open('video.js').read() if yt else ''),up,f'{druh(d)}/{i}/',d['nazev'],po.split('/')[1])
+    if NAHLED: open(f'{druh(d)}-{i}.html','w',encoding='utf-8').write(h)
+    else: os.makedirs(f'{druh(d)}/{i}',exist_ok=True); open(f'{druh(d)}/{i}/index.html','w',encoding='utf-8').write(h)
 print(f'Hotovo, {len(DILA)} děl.')
