@@ -1,3 +1,6 @@
 # kořen nyní obsluhuje rozcestník, žádné přesměrování
 /zeleny-rytir /zeleny-rytir/ 301
 /ardzuna /ardzuna/ 301
+/co-prislo-potom /nez-se-voda-promeni-ve-vino/ 301
+/co-prislo-potom/ /nez-se-voda-promeni-ve-vino/ 301
+/co-prislo-potom/* /nez-se-voda-promeni-ve-vino/:splat 301

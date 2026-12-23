@@ -386,8 +386,8 @@
    "poloha": "20% 72%"
   },
   {
-   "id": "co-prislo-potom",
-   "nazev": "Co přišlo potom",
+   "id": "nez-se-voda-promeni-ve-vino",
+   "nazev": "Než se voda promění ve víno",
    "format": "pribeh",
    "rada": "pribehy",
    "autor": "daniel",
@@ -399,7 +399,7 @@
    "datum": "2026-12-23",
    "minut": 5,
    "perex": "Co v životě nelze uspěchat?",
-   "url": "https://cz.paulus.yoga/co-prislo-potom/",
+   "url": "https://cz.paulus.yoga/nez-se-voda-promeni-ve-vino/",
    "obraz": "runge.webp",
    "alt": "Odpočinek na útěku do Egypta, svítání nad krajinou, Philipp Otto Runge",
    "poloha": "50% 72%"
@@ -2321,7 +2321,7 @@
   "pripnout": ""
  },
  "hlavni": [
-  "co-prislo-potom",
+  "nez-se-voda-promeni-ve-vino",
   "na-co-navazujeme",
   "ardzuna"
  ],
@@ -2479,7 +2479,7 @@
    "nazev": "Svatý Josef tesař, obraz",
    "rok": "kolem 1642",
    "dila": [
-    "co-prislo-potom"
+    "nez-se-voda-promeni-ve-vino"
    ]
   }
  ],
@@ -2542,10 +2542,10 @@
   "co-je-krija": "tantra-synteza",
   "vlastni-praxe": "joga-zklidneni",
   "pribeh-paulus": "proc-poznavat",
-  "co-prislo-potom": "vanoce-svetlo",
+  "nez-se-voda-promeni-ve-vino": "vanoce-svetlo",
   "dlouhy-vak": "johnson-nevedomi",
   "na-co-navazujeme": "vanoce-svetlo",
-  "vanoce-svetlo": "co-prislo-potom",
+  "vanoce-svetlo": "nez-se-voda-promeni-ve-vino",
   "proc-poznavat": "nestaci-mit-vsechno",
   "svoboda-koreny": "na-co-navazujeme",
   "sebepoznani": "anima-animus",
