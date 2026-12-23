@@ -33,7 +33,7 @@ var LIM=24,lim=LIM;function kresli(posun,dal){if(!dal)lim=LIM;var zb=0;var f=pol
   var n=n0,o=$('tema').selectedOptions[0];$('nadpis').textContent=f.lib?'Co se mi líbí':f.tema?vel(o.textContent):f.h?'Hledání: '+f.h:f.co?vel($('co').selectedOptions[0].textContent):'Vybráno';$('pocet').textContent=n?n+(n===1?' výsledek':n<5?' výsledky':' výsledků'):'V téhle kombinaci zatím nic není.';
   var st=$('studium');st.hidden=!(f.tema&&o.dataset.u);if(!st.hidden){st.href=o.dataset.u;st.textContent=o.dataset.x}else if(f.co==='esej'){st.hidden=false;st.href='https://www.paulus.yoga/blog';st.textContent='Všechny eseje a články'}}
  var b=$('dalsi');b.hidden=!zb;b.textContent='Ukázat dalších '+zb;
- $('vysledek').hidden=!akt;$('dal').hidden=!!akt;
+ $('vysledek').hidden=!akt;if($('svat'))$('svat').hidden=!!akt;$('dal').hidden=!!akt;
  try{var p=new URLSearchParams();Object.keys(f).forEach(function(i){if(f[i])p.set(i,f[i])});history.replaceState(null,'',akt?'#'+p:location.pathname+location.search)}catch(e){}
  if(posun)$('vysledek').scrollIntoView({block:'start'})}
 (function(){var r=q('.rejstrik details'),b=$('vic');if(r.length<16)return;r.slice(12).forEach(function(x){x.hidden=true});b.hidden=false;b.textContent='Ukázat všech '+r.length;b.onclick=function(){r.forEach(function(x){x.hidden=false});b.hidden=true}})();

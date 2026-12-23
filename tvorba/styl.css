@@ -65,3 +65,5 @@ dialog{border:0;padding:0;background:var(--papir);color:var(--ink)}dialog::backd
 @media(max-width:720px){.v-snimek.im{flex-direction:column;flex-wrap:nowrap}.v-snimek .ok{flex:none;min-height:0;aspect-ratio:1.1}}
 
 .vse-t{margin-top:1.6em;max-width:60ch}
+
+.svat{background:#1F3B33;box-shadow:0 0 0 100vmax #1F3B33;clip-path:inset(0 -100vmax);padding-block:clamp(40px,4.6vw,76px);margin:0 0 clamp(44px,5vw,80px);color:#F3E9D7}.svat[hidden]{display:none}.svat>p{margin:0 0 .3em;font-size:18px;color:#E2BE82}.svat>h2{font-size:clamp(40px,5vw,76px);letter-spacing:-.02em;line-height:1.05;margin:0 0 .5em;color:#F3E9D7}.svat .zed{padding-bottom:0}.svat .t-pribeh{min-height:clamp(440px,48vw,700px)}

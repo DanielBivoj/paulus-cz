@@ -130,6 +130,14 @@ def dlazdice(d):
     at={'id':d['id'],'f':f,'r':d.get('rada',''),'m':' '.join(d['temata']),'a':d['autor'],'minut':d.get('minut',''),'d':d.get('datum',''),'p':' '.join(filter(None,['video' if d.get('yt') else '','poslech' if d.get('zvuk') else ''])),'h':hled,'v':n,'s':s,'t':v}
     return f'<article class="{kl} s{s}{" "+v if v else ""}" style="{sty}--s:{s}"'+''.join(f' data-{k}="{E0(str(x))}"' for k,x in at.items())+('' if n else ' hidden')+f'>{o}</article>'
 
+def svatky():
+    # aktuální kolekce na vlastním podkladu nad přehledem, po datu aktualne.do zmizí
+    if not AKT: return ''
+    return f'<section class="svat" id="svat" aria-labelledby="svat-n"><p>Aktuální kolekce</p><h2 id="svat-n">{E(AK["nazev"])}</h2><div class="zed">{dlazdice(P[HL])}{"".join(dlazdice(P[x[0]]) for x in AKT)}</div></section>'
+def skryte():
+    # kopie děl z kolekce, aby je v přehledu našlo hledání a výběr
+    if not AKT: return ''
+    return ''.join(re.sub(r' data-v="[^"]*"',' data-v="" hidden',dlazdice(P[i]),count=1) for i in [HL]+[x[0] for x in AKT])
 def rejstrik():
     o=''
     for d in sorted((x for x in DILA if x['format'] not in('obor','zdarma')),key=lambda d:d['datum'],reverse=True):
@@ -182,7 +190,7 @@ hlavni=f'''<main><div class="w"><div class="uvod">{iniciala.nadpis()}
 <p class="veta">Ukažte mi <select id="co" aria-label="Formát nebo řada">{co}</select> na téma <select id="tema" aria-label="Téma">{te}</select>, co zabere <select id="cas" aria-label="Čas">{opt("","jakkoli dlouho")}{opt("10","do deseti minut")}{opt("30","do půl hodiny")}{opt("vic","víc než půl hodiny")}</select></p>
 <div class="pod"><input type="search" id="hledat" placeholder="Nebo napište slovo" aria-label="Hledat v Tvorbě"><button class="tl" id="nahoda" type="button">Nechte se překvapit</button><button class="tl" id="moje" type="button" hidden></button></div></div>
 <div class="stavv" id="vysledek" hidden aria-live="polite"><h2 id="nadpis"></h2><span id="pocet"></span><a id="studium" hidden></a><button type="button" id="zrus">Zpět na celou Tvorbu</button></div>
-<div class="zed" id="zed" data-trojice='{json.dumps(TRO)}' data-souv='{SOUV}' data-kon='{KONC}'><h2 class="hlz vh" data-v="0">Právě doporučujeme</h2>{dlazdice(P[HL])}{f'<h2 class="hlz" data-v="1.1">{E(AK["nazev"])}</h2>'+"".join(dlazdice(P[x[0]]) for x in AKT) if AKT else ""}<h2 class="hlz" data-v="2">Nově v Tvorbě</h2>{"".join(dlazdice(P[x]) for x in NOVE)}<h2 class="hlz" data-v="19">Náš výběr</h2>{"".join(dlazdice(P[x]) for x in VYB if x not in NOVE and x!=HL and x not in {a[0] for a in AKT})}<h2 class="hlz" data-v="60">Z archivu</h2>{archiv()}{"".join(dlazdice(d) for d in DILA if d["id"] not in VYB and not any(d["id"] in t for t in TRO))}</div><p class="dalsi"><button class="tl" id="dalsi" type="button" hidden></button></p></div>
+{svatky()}<div class="zed" id="zed" data-trojice='{json.dumps(TRO)}' data-souv='{SOUV}' data-kon='{KONC}'>{"" if AKT else '<h2 class="hlz vh" data-v="0">Právě doporučujeme</h2>'+dlazdice(P[HL])}<h2 class="hlz" data-v="2">Nově v Tvorbě</h2>{"".join(dlazdice(P[x]) for x in NOVE)}<h2 class="hlz" data-v="19">Náš výběr</h2>{"".join(dlazdice(P[x]) for x in VYB if x not in NOVE and x!=HL and x not in {a[0] for a in AKT})}<h2 class="hlz" data-v="60">Z archivu</h2>{archiv()}{"".join(dlazdice(d) for d in DILA if d["id"] not in VYB and not any(d["id"] in t for t in TRO))}{skryte()}</div><p class="dalsi"><button class="tl" id="dalsi" type="button" hidden></button></p></div>
 <div id="dal"><section class="un"><div class="w"><div class="uh"><div><h2>Umění nesouhlasu</h2><p>Myslet samostatně. Mluvit odvážně. Nesouhlasit kultivovaně.</p></div>{VES}</div><div class="ut">{nesouhlas()}</div><p class="uz"><a href="{E0(odkaz(P["un-proc"]))}">Proč projekt vznikl, video</a><a href="https://www.umeninesouhlasu.cz/">Celý projekt na umeninesouhlasu.cz</a></p></div></section>
 <section class="kol"><div class="w"><h2 class="hl">Kolekce</h2><div class="tri">{kolekce()}</div></div></section>
 <section class="kni" id="knihovna"><div class="w"><h2 class="hl">Knihovna</h2><p class="lead">Knihy, příběhy a obrazy, ze kterých vycházíme, a co z nich u nás vzniklo.</p><ul>{knihovna()}</ul></div></section>

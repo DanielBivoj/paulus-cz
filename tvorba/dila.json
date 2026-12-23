@@ -375,9 +375,9 @@
    "minut": 10,
    "perex": "Co v životě nelze uspěchat?",
    "url": "https://cz.paulus.yoga/co-prislo-potom/",
-   "obraz": "hero.webp",
-   "alt": "Josef při práci a chlapec se svíčkou, Georges de La Tour",
-   "poloha": "70% 35%"
+   "obraz": "runge.webp",
+   "alt": "Odpočinek na útěku do Egypta, svítání nad krajinou, Philipp Otto Runge",
+   "poloha": "50% 72%"
   },
   {
    "id": "ardzuna",
@@ -2486,7 +2486,7 @@
   "dospivani": "dospělost stárnutí stáří mládí krize odchod domov věk smrt"
  },
  "aktualne": {
-  "nazev": "K Vánocům",
+  "nazev": "Vánoce a nový rok",
   "dila": [
    [
     "vanoce-svetlo",
