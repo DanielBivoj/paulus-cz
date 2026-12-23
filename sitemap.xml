@@ -61,6 +61,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://cz.paulus.yoga/co-prislo-potom/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cz.paulus.yoga/dlouhy-vak/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://cz.paulus.yoga/tvorba/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -68,6 +80,12 @@
   </url>
   <url>
     <loc>https://cz.paulus.yoga/tvorba/vase-otazky/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cz.paulus.yoga/tvorba/text/na-co-navazujeme/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -290,6 +308,48 @@
   </url>
   <url>
     <loc>https://cz.paulus.yoga/tvorba/video/fitness007-joga/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cz.paulus.yoga/tvorba/video/vanoce-svetlo/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cz.paulus.yoga/tvorba/video/stin-jung/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cz.paulus.yoga/tvorba/video/savasana/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cz.paulus.yoga/tvorba/video/svet-iluze/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cz.paulus.yoga/tvorba/video/joga-nidra/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cz.paulus.yoga/tvorba/video/prana/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cz.paulus.yoga/tvorba/video/zraneni-genius/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

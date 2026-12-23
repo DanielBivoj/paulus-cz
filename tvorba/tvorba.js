@@ -63,6 +63,6 @@ function zadresy(){var ff='';if(/[#&]h=/.test(location.hash))nacti();try{ff=new 
 window.addEventListener('hashchange',zadresy);zadresy();
 })();
 
-;(function(){var h;['co','tema','cas'].forEach(function(i){$(i).addEventListener('change',function(){if(this.value)T.mer('vyber',i+':'+this.value)})});
+;(function(){var h,$=function(i){return document.getElementById(i)};['co','tema','cas'].forEach(function(i){$(i).addEventListener('change',function(){if(this.value)T.mer('vyber',i+':'+this.value)})});
 $('hledat').addEventListener('input',function(){clearTimeout(h);h=setTimeout(function(){if($('hledat').value.trim().length>2)T.mer('hledani',/^\d/.test($('pocet').textContent)?'nalezeno':'nenalezeno')},1800)});
 $('nahoda').addEventListener('click',function(){T.mer('nahoda')})})();

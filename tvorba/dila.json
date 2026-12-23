@@ -135,6 +135,11 @@
  },
  "vyber": [
   [
+   "dlouhy-vak",
+   5,
+   "vysoka"
+  ],
+  [
    "foto-mraky",
    7,
    "vysoka"
@@ -195,6 +200,16 @@
    ""
   ],
   [
+   "pribeh-paulus",
+   7,
+   ""
+  ],
+  [
+   "savasana",
+   5,
+   ""
+  ],
+  [
    "foto-pes",
    12,
    "pruh"
@@ -219,6 +234,7 @@
    "alt": "Průvod v síni hradu grálu",
    "dila": [
     "kral-rybar",
+    "dlouhy-vak",
     "kdy-zacina-vlastni-zivot",
     "svoboda-koreny",
     "byt-muzem"
@@ -238,6 +254,36 @@
   }
  ],
  "dila": [
+  {
+   "id": "na-co-navazujeme",
+   "nazev": "Na co navazujeme",
+   "format": "zapisek",
+   "vzhled": "snimek",
+   "autor": "spolu",
+   "stitek": "Vánoce 2026",
+   "temata": [
+    "tradice",
+    "vztahy",
+    "spolecnost"
+   ],
+   "datum": "2026-12-23",
+   "minut": 2,
+   "perex": "Máme stále obrovské možnosti něco dobrého vytvořit, rozvíjet a předat těm, kteří přijdou po nás.",
+   "text": [
+    "Přestože již několik let žijeme na druhé straně světa, stále si velmi silně uvědomujeme, odkud pocházíme, v jaké kultuře jsme vyrostli a kolik jsme toho díky ní ve svém životě dostali.",
+    "Vánoce jsou pro nás mimo jiné příležitostí připomenout si tuto kontinuitu.",
+    "Křesťanství nevnímáme pouze jako náboženství, ale také jako kulturní, filosofické a duchovní zázemí, které po staletí formovalo Evropu, ve kterém se rodilo osvícenství a na které v mnoha ohledech navazuje i naše současná společnost.",
+    "Myslíme si, že bychom neměli zapomínat na zkušenosti a poznání generací, které tu žily před námi. Nemusíme všechno, co nám předaly, nekriticky přijímat. Měli bychom se ale nejprve snažit porozumět tomu, jakou hodnotu to pro život člověka a společnosti má.",
+    "S přibývajícími lety si také stále více uvědomujeme, jak velký význam má v našem životě rodina. Kolik toho můžeme prostřednictvím vlastních vztahů, jednání a výchovy dětí ovlivnit a předat dál.",
+    "Přejeme si, abychom o Vánocích věnovali více pozornosti právě těmto věcem. Abychom si našli čas na své blízké, dokázali spolu hovořit, zajímali se jeden o druhého a uvědomili si, za co všechno můžeme být ve svém životě vděční.",
+    "Věříme, že máme stále obrovské možnosti něco dobrého vytvořit, rozvíjet a předat těm, kteří přijdou po nás.",
+    "Krásné a požehnané Vánoce z Kostariky vám přejí Daniel a Kristýna ❤️"
+   ],
+   "obraz": "p-na-co-navazujeme.webp",
+   "alt": "Kristýna a Daniel Paulusovi",
+   "poloha": "50% 30%",
+   "slova": "vánoce štědrý den křesťanství kořeny kontinuita rodina vděčnost evropa kostarika děti výchova tradice generace"
+  },
   {
    "id": "foto-mraky",
    "nazev": "Nad mraky",
@@ -295,6 +341,43 @@
    "misto": "Vltava a Hrad",
    "obraz": "praha.webp",
    "alt": "Vltava s Pražským hradem"
+  },
+  {
+   "id": "dlouhy-vak",
+   "nazev": "Dlouhý vak",
+   "format": "vizual",
+   "autor": "daniel",
+   "temata": [
+    "stin",
+    "dospivani",
+    "vztahy"
+   ],
+   "datum": "2026-12-23",
+   "minut": 5,
+   "perex": "Které části sebe jste odložili, aby vás měli rádi?",
+   "url": "https://cz.paulus.yoga/dlouhy-vak/",
+   "obraz": "vak.webp",
+   "alt": "Akvarel. Malá postava táhne do kopce obrovský průsvitný vak plný barev.",
+   "poloha": "20% 72%"
+  },
+  {
+   "id": "co-prislo-potom",
+   "nazev": "Co přišlo potom",
+   "format": "pribeh",
+   "rada": "pribehy",
+   "autor": "daniel",
+   "temata": [
+    "smysl",
+    "myty",
+    "dospivani"
+   ],
+   "datum": "2026-12-23",
+   "minut": 10,
+   "perex": "Co v životě nelze uspěchat?",
+   "url": "https://cz.paulus.yoga/co-prislo-potom/",
+   "obraz": "hero.webp",
+   "alt": "Josef při práci a chlapec se svíčkou, Georges de La Tour",
+   "poloha": "70% 35%"
   },
   {
    "id": "ardzuna",
@@ -1976,6 +2059,198 @@
    "alt": "Kristýna Paulus na terase",
    "poloha": "50% 30%",
    "slova": "fitness007 posilovna silový trénink svaly páteř kardio hubnutí bílkoviny těhotenství hot jóga pozdrav slunci hatha dech dechová technika úzkost deprese muži ženy směny držení těla ásána"
+  },
+  {
+   "id": "vanoce-svetlo",
+   "nazev": "Skutečný význam Vánoc",
+   "format": "video",
+   "autor": "daniel",
+   "temata": [
+    "tradice",
+    "myty",
+    "smysl"
+   ],
+   "datum": "2026-12-05",
+   "minut": 21,
+   "perex": "Proč se narození Krista slaví v nejtemnější době roku a co to může říct o nás.",
+   "yt": "bSVARblJTUc",
+   "text": [
+    "Proč se Kristus rodí v jeskyni, a nikoli v paláci? Ve videu mluvím o zimním slunovratu, o pravoslavné ikoně Narození Krista a o tom, jak se dá ten příběh číst pohledem hlubinné psychologie C. G. Junga.",
+    "V závěru nabízím pět způsobů, jak tento význam Vánoc přenést do vlastního života, bez ohledu na naše náboženské přesvědčení."
+   ],
+   "obraz": "v-vanoce-svetlo.webp",
+   "alt": "Daniel Paulus před jeskyní, do které dopadá světlo",
+   "poloha": "50% 25%",
+   "slova": "vánoce Ježíš Kristus narození slunovrat světlo tma jeskyně ikona pravoslaví křesťanství Jung nigredo individuace půst prázdnota rituál osel vůl jesle Betlém víra naděje",
+   "stitek": "Vánoce 2026, video"
+  },
+  {
+   "id": "stin-jung",
+   "nazev": "Co Jung myslel prací se stínem",
+   "format": "video",
+   "autor": "daniel",
+   "temata": [
+    "stin",
+    "odpovednost"
+   ],
+   "datum": "2025-08-19",
+   "minut": 17,
+   "perex": "Návrat k Jungovým textům a k nejčastějším omylům, které se kolem stínu opakují.",
+   "yt": "-mgoFyQ7BIk",
+   "text": [
+    "Práce se stínem se často zužuje na psaní negativních emocí do deníku. Vracím se k původním textům a k tomu, co o ní Jung skutečně psal.",
+    "Mluvím o čtyřech častých chybách, o aktivní imaginaci a o tom, jak se dá stín rozpoznat prostřednictvím projekce."
+   ],
+   "obraz": "v-stin-jung.webp",
+   "alt": "Muž na lesní cestě proti velkému stínu s parožím",
+   "poloha": "50% 25%",
+   "slova": "stín Jung projekce aktivní imaginace nevědomí deník emoce morální odvaha von Franz Johnson Hollis integrace"
+  },
+  {
+   "id": "savasana",
+   "nazev": "Vedená relaxace, šavásana",
+   "format": "video",
+   "autor": "daniel",
+   "temata": [
+    "telo",
+    "joga"
+   ],
+   "datum": "2021-03-16",
+   "minut": 11,
+   "perex": "Jedenáct minut vedeného uvolnění těla a mysli.",
+   "yt": "N8LjJMWzEjo",
+   "text": [
+    "Vedená relaxace, kterou v józe nazýváme šavásana. Můžete ji praktikovat samostatně, na závěr jógové praxe nebo před meditací."
+   ],
+   "obraz": "v-savasana.webp",
+   "alt": "Daniel Paulus z profilu proti večerní obloze",
+   "poloha": "50% 25%",
+   "slova": "relaxace uvolnění odpočinek šavásana savasana spánek únava stres klid tělo dech praxe vedená meditace"
+  },
+  {
+   "id": "svet-iluze",
+   "nazev": "Je svět iluze?",
+   "format": "video",
+   "autor": "daniel",
+   "temata": [
+    "tradice",
+    "smysl"
+   ],
+   "datum": "2024-01-24",
+   "minut": 8,
+   "perex": "Co znamená mája a jestli je to, co považujeme za realitu, lež.",
+   "yt": "CFnBxg-5L00",
+   "text": [
+    "Proč se ve východních tradicích říká, že svět je iluze? A znamená to, že to, co považujeme za realitu, je lež?"
+   ],
+   "obraz": "v-svet-iluze.webp",
+   "alt": "Zářící zelená koule nad nočním městem",
+   "poloha": "50% 25%",
+   "slova": "mája maya iluze realita skutečnost vnímání vědomí jóga védánta advaita matrix poznání filosofie"
+  },
+  {
+   "id": "joga-nidra",
+   "nazev": "Jóga nidra, tělo a óm",
+   "format": "video",
+   "autor": "daniel",
+   "temata": [
+    "telo",
+    "joga"
+   ],
+   "datum": "2018-12-08",
+   "minut": 28,
+   "perex": "Hlubinná relaxace, při které se necháte jen vést.",
+   "yt": "Wjsmz3Z-CLk",
+   "text": [
+    "Jóga nidra je hlubinná relaxační technika blízká prožitku z meditace. Je jednodušší než meditace, protože se necháte vést, zatímco odpočíváte."
+   ],
+   "obraz": "v-joga-nidra.webp",
+   "alt": "Daniel Paulus, černobílý portrét",
+   "poloha": "50% 25%",
+   "slova": "jóga nidra relaxace spánek odpočinek uvolnění óm mantra tělo únava stres klid praxe vedená meditace"
+  },
+  {
+   "id": "prana",
+   "nazev": "Prána a pránájáma",
+   "format": "video",
+   "autor": "daniel",
+   "temata": [
+    "joga",
+    "telo"
+   ],
+   "datum": "2023-02-09",
+   "minut": 24,
+   "perex": "O dechu, který děláme celý den, a o tom, co se změní, když si ho začneme všímat.",
+   "yt": "GUDQGRHH1Qw",
+   "text": [
+    "Dýchání je přirozený proces, kterému většinou nevěnujeme pozornost. Mluvím o tom, co je v józe prána, co znamená pránájáma a proč se s dechem v józe pracuje."
+   ],
+   "obraz": "v-prana.webp",
+   "alt": "Daniel Paulus při dechové praxi na pláži",
+   "poloha": "50% 25%",
+   "slova": "dech dýchání prána pránájáma pranajama nádech výdech energie klid stres nádí praxe"
+  },
+  {
+   "id": "zraneni-genius",
+   "nazev": "Zranění jako cesta k vnitřnímu géniu",
+   "format": "video",
+   "autor": "daniel",
+   "temata": [
+    "stin",
+    "dospivani",
+    "smysl"
+   ],
+   "datum": "2024-11-07",
+   "minut": 44,
+   "perex": "Každý máme svá zranění. Můžeme na nich vyrůst.",
+   "yt": "KlVLOtBYH3g",
+   "text": [
+    "Všichni lidé mají své boly, těžkosti a zranění. Někdy za nimi stojí rodič, jindy osamocení nebo nemoc.",
+    "Mluvím o tom, proč právě v místě, kde nás něco zranilo, může vzniknout to, čím jednou nejvíc přispějeme druhým."
+   ],
+   "obraz": "v-zraneni-genius.webp",
+   "alt": "Daniel Paulus sedí na lavici, černobílá fotografie",
+   "poloha": "50% 25%",
+   "slova": "zranění bolest génius dar rodiče otec matka osamělost nemoc trauma růst smysl příběh mýtus Chirón"
+  },
+  {
+   "id": "zeidl",
+   "nazev": "Nikdy se nevzdat",
+   "format": "rozhovor",
+   "rada": "kafe",
+   "autor": "daniel",
+   "kdo": "Daniel Zeidl a Daniel Paulus",
+   "temata": [
+    "smysl",
+    "vztahy"
+   ],
+   "datum": "2025-04-17",
+   "minut": 57,
+   "perex": "Rozhovor o nemoci, bolesti, blízkých lidech a o tom, odkud se dá brát síla.",
+   "url": "https://www.paulus.yoga/blog/nevzdat",
+   "obraz": "v-zeidl.webp",
+   "alt": "Daniel Zeidl a Daniel Paulus",
+   "poloha": "50% 20%",
+   "yt": "Z8Nqp9ewOUI",
+   "slova": "nemoc bolest smrt umírání naděje víra síla manželka láska lékař veterinář meditace vděčnost světlo tma odvaha"
+  },
+  {
+   "id": "pribeh-paulus",
+   "nazev": "Příběh PAULUS",
+   "format": "vizual",
+   "autor": "spolu",
+   "stitek": "Kdo jsme",
+   "temata": [
+    "smysl",
+    "tradice"
+   ],
+   "datum": "2026-07-31",
+   "minut": 8,
+   "perex": "Proč naše škola vznikla, kdo za ní stojí a u koho jsme studovali.",
+   "url": "https://cz.paulus.yoga/pribeh/",
+   "obraz": "prostor.webp",
+   "alt": "Kristýna a Daniel stojí proti sobě pod širokou oblohou",
+   "poloha": "90% 50%"
   }
  ],
  "zacit": {
@@ -2020,6 +2295,8 @@
   "pripnout": ""
  },
  "hlavni": [
+  "co-prislo-potom",
+  "na-co-navazujeme",
   "ardzuna"
  ],
  "archiv": {
@@ -2059,6 +2336,16 @@
     "progresstalk",
     "fitness007",
     "radiozurnal"
+   ],
+   [
+    "zeidl",
+    "zraneni-genius",
+    "stin-jung"
+   ],
+   [
+    "svet-iluze",
+    "prana",
+    "joga-nidra"
    ]
   ]
  },
@@ -2086,6 +2373,14 @@
    "rok": "1958",
    "dila": [
     "jung-ufo"
+   ]
+  },
+  {
+   "autor": "Robert Bly",
+   "nazev": "A Little Book on the Human Shadow",
+   "rok": "1988",
+   "dila": [
+    "dlouhy-vak"
    ]
   },
   {
@@ -2152,6 +2447,14 @@
    "dila": [
     "gebser"
    ]
+  },
+  {
+   "autor": "Georges de La Tour",
+   "nazev": "Svatý Josef tesař, obraz",
+   "rok": "kolem 1642",
+   "dila": [
+    "co-prislo-potom"
+   ]
   }
  ],
  "formular": "",
@@ -2181,5 +2484,21 @@
   "myty": "pohádka pohádky legenda bohové hrdina archetyp symbol sen",
   "nesouhlas": "konflikt hádka spor diskuse kritika debata názor hranice",
   "dospivani": "dospělost stárnutí stáří mládí krize odchod domov věk smrt"
+ },
+ "aktualne": {
+  "nazev": "K Vánocům",
+  "dila": [
+   [
+    "vanoce-svetlo",
+    7,
+    ""
+   ],
+   [
+    "na-co-navazujeme",
+    5,
+    ""
+   ]
+  ],
+  "do": "2027-01-06"
  }
 }

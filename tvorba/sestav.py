@@ -36,7 +36,8 @@ if chyby: sys.exit('Katalog má chyby:\n- '+'\n- '.join(chyby))
 DILA=[d for d in K['dila'] if NAHLED or d.get('stav')!='koncept']; P={d['id']:d for d in DILA}
 FOTO=[d for d in DILA if d['format']=='foto']
 HL=next(x for x in K['hlavni'] if x in P)
-VID={v[0] for v in K['vyber']}|{HL}
+AK=K.get('aktualne') or {};AKT=[x for x in AK.get('dila',[]) if x[0] in P and x[0]!=HL] if __import__('datetime').date.today().isoformat()<=AK.get('do','9') else []
+VID={v[0] for v in K['vyber']}|{HL}|{x[0] for x in AKT}
 NOVE=[];_r=set();_p=K['nejnovejsi'].get('pripnout')
 for d in sorted(DILA,key=lambda d:(d['id']==_p,d.get('datum','')),reverse=True):
     k=d.get('rada') or d['format']
@@ -48,6 +49,7 @@ for v in K['vyber']:
     rada.append(list(v));soucet=(soucet+v[1])%12
 if soucet: rada[-1][1]+=12-soucet
 VYB={HL:(1,12,'vysoka')}
+for n,x in enumerate(AKT): VYB[x[0]]=(1.2+n/10,x[1],x[2])
 for n,x in enumerate(NOVE): VYB[x]=(n+3,12//len(NOVE),'')
 for n,v in enumerate(rada): VYB[v[0]]=(n+20,v[1],v[2])
 TRO=[[x for x in t if x in P and x not in VYB] for t in K['archiv']['trojice']]; TRO=[t for t in TRO if len(t)>1]
@@ -180,7 +182,7 @@ hlavni=f'''<main><div class="w"><div class="uvod">{iniciala.nadpis()}
 <p class="veta">Ukažte mi <select id="co" aria-label="Formát nebo řada">{co}</select> na téma <select id="tema" aria-label="Téma">{te}</select>, co zabere <select id="cas" aria-label="Čas">{opt("","jakkoli dlouho")}{opt("10","do deseti minut")}{opt("30","do půl hodiny")}{opt("vic","víc než půl hodiny")}</select></p>
 <div class="pod"><input type="search" id="hledat" placeholder="Nebo napište slovo" aria-label="Hledat v Tvorbě"><button class="tl" id="nahoda" type="button">Nechte se překvapit</button><button class="tl" id="moje" type="button" hidden></button></div></div>
 <div class="stavv" id="vysledek" hidden aria-live="polite"><h2 id="nadpis"></h2><span id="pocet"></span><a id="studium" hidden></a><button type="button" id="zrus">Zpět na celou Tvorbu</button></div>
-<div class="zed" id="zed" data-trojice='{json.dumps(TRO)}' data-souv='{SOUV}' data-kon='{KONC}'><h2 class="hlz vh" data-v="0">Právě doporučujeme</h2>{dlazdice(P[HL])}<h2 class="hlz" data-v="2">Nově v Tvorbě</h2>{"".join(dlazdice(P[x]) for x in NOVE)}<h2 class="hlz" data-v="19">Náš výběr</h2>{"".join(dlazdice(P[x]) for x in VYB if x not in NOVE and x!=HL)}<h2 class="hlz" data-v="60">Z archivu</h2>{archiv()}{"".join(dlazdice(d) for d in DILA if d["id"] not in VYB and not any(d["id"] in t for t in TRO))}</div><p class="dalsi"><button class="tl" id="dalsi" type="button" hidden></button></p></div>
+<div class="zed" id="zed" data-trojice='{json.dumps(TRO)}' data-souv='{SOUV}' data-kon='{KONC}'><h2 class="hlz vh" data-v="0">Právě doporučujeme</h2>{dlazdice(P[HL])}{f'<h2 class="hlz" data-v="1.1">{E(AK["nazev"])}</h2>'+"".join(dlazdice(P[x[0]]) for x in AKT) if AKT else ""}<h2 class="hlz" data-v="2">Nově v Tvorbě</h2>{"".join(dlazdice(P[x]) for x in NOVE)}<h2 class="hlz" data-v="19">Náš výběr</h2>{"".join(dlazdice(P[x]) for x in VYB if x not in NOVE and x!=HL and x not in {a[0] for a in AKT})}<h2 class="hlz" data-v="60">Z archivu</h2>{archiv()}{"".join(dlazdice(d) for d in DILA if d["id"] not in VYB and not any(d["id"] in t for t in TRO))}</div><p class="dalsi"><button class="tl" id="dalsi" type="button" hidden></button></p></div>
 <div id="dal"><section class="un"><div class="w"><div class="uh"><div><h2>Umění nesouhlasu</h2><p>Myslet samostatně. Mluvit odvážně. Nesouhlasit kultivovaně.</p></div>{VES}</div><div class="ut">{nesouhlas()}</div><p class="uz"><a href="{E0(odkaz(P["un-proc"]))}">Proč projekt vznikl, video</a><a href="https://www.umeninesouhlasu.cz/">Celý projekt na umeninesouhlasu.cz</a></p></div></section>
 <section class="kol"><div class="w"><h2 class="hl">Kolekce</h2><div class="tri">{kolekce()}</div></div></section>
 <section class="kni" id="knihovna"><div class="w"><h2 class="hl">Knihovna</h2><p class="lead">Knihy, příběhy a obrazy, ze kterých vycházíme, a co z nich u nás vzniklo.</p><ul>{knihovna()}</ul></div></section>
