@@ -162,10 +162,10 @@ SOUV=json.dumps({t:' '.join(sorted(set(hledani.slova(x)))) for t,x in K['souvisl
 _h=json.load(open('hledani.json',encoding='utf-8')); open('hledani.js','w',encoding='utf-8').write('window.TVORBA_SLOVA='+json.dumps({d['id']:_h[d['id']] for d in DILA if d['id'] in _h},separators=(',',':')))
 FACES=open('pisma.css').read(); CSS=open('styl.css').read()+iniciala.CSS; JS=open('spolecne.js').read()+open('tvorba.js').read()
 GTM='' if NAHLED else "<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-W7CCFJW')</script>"
-def stranka(titul,popis,telo,skript='',up='',cesta=''):
+def stranka(titul,popis,telo,skript='',up='',cesta='',sdileni='',obr='og-tvorba.jpg'):
     css=(FACES+CSS+ram.CSS).replace('url(assets/','url('+up+'assets/')
     hl=f'<!DOCTYPE html><html lang="cs"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{titul}</title><meta name="description" content="{E(popis)}"><meta name="robots" content="{"noindex,nofollow" if NAHLED else "index,follow,max-image-preview:large"}">'
-    if not NAHLED: hl+=f'<link rel="canonical" href="https://cz.paulus.yoga/tvorba/{cesta}"><meta property="og:title" content="{titul}"><meta property="og:description" content="{E(popis)}"><meta property="og:image" content="https://cz.paulus.yoga/tvorba/assets/mraky.webp">'
+    if not NAHLED: hl+=f'<link rel="canonical" href="https://cz.paulus.yoga/tvorba/{cesta}"><meta property="og:type" content="website"><meta property="og:locale" content="cs_CZ"><meta property="og:site_name" content="PAULUS"><meta property="og:url" content="https://cz.paulus.yoga/tvorba/{cesta}"><meta property="og:title" content="{E(sdileni or titul)}"><meta property="og:description" content="{E(popis)}"><meta property="og:image" content="https://cz.paulus.yoga/tvorba/assets/{obr}">'+('<meta property="og:image:width" content="1200"><meta property="og:image:height" content="1200">' if obr.startswith("og-") else "")+f'<meta name="twitter:card" content="{"summary" if obr.startswith("og-") else "summary_large_image"}">'
     lista=ram.hlavicka(TV,up)
     pata=ram.paticka(up)
     return hl+f'<link rel="icon" href="{up}assets/favicon.png">{GTM}<style>{css}</style></head><body>{lista}{telo}{pata}<script>{skript}</script></body></html>'
@@ -182,8 +182,8 @@ hlavni=f'''<main><div class="w"><div class="uvod">{iniciala.nadpis()}
 <section class="zac"><div class="w"><h2>Kde začít</h2><div class="z2">{zacit()}</div></div></section></div></main><p id="toast" role="status"></p>
 <dialog id="dg" aria-label="Fotografie"><button type="button" class="kriz" id="gk" aria-label="Zavřít"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button><div class="in"><div class="pl"><img id="gi" src="assets/mraky.webp" alt=""></div><div class="ov"><p id="gp"></p><button id="gz" type="button">Předchozí</button><button id="gd" type="button">Další</button><button id="gx" type="button">Zavřít</button></div></div></dialog>
 <dialog id="nh" aria-label="Náhodný výběr"><button type="button" class="kriz" id="nk2" aria-label="Zavřít"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button><div id="nk"></div><div id="ns"></div><div class="ov"><button class="tl p" id="nj" type="button">Vyberte jiné</button><button class="tl" id="nx" type="button">Zavřít</button></div></dialog>'''
-popis='Příběhy, eseje, vizuální eseje, rozhovory, fotografie a odpovědi na vaše otázky. Všechno od Daniela a Kristýny Paulusových na jednom místě.'
-open('index.html','w',encoding='utf-8').write(stranka('Tvorba',popis,hlavni,JS))
+popis='Příběhy v obrazech, eseje, rozhovory, videa a fotografie Daniela a Kristýny Paulusových. O józe, psychologii, mýtech, vztazích a obyčejném životě.'
+open('index.html','w',encoding='utf-8').write(stranka('Tvorba' if NAHLED else 'Tvorba, příběhy, eseje a rozhovory · INFO | PAULUS',popis,hlavni,JS,sdileni='Tvorba · Daniel a Kristýna Paulusovi'))
 
 # Vaše otázky
 odp=json.load(open('odpovedi.json',encoding='utf-8')); o=''
@@ -203,14 +203,14 @@ ot=f'''<main><div class="w"><div class="uvod"><a class="zpet" href="{ZP}">← Zp
 fj=f"var URL_ODESLANI={json.dumps(K.get('formular',''))},NAHLED={str(NAHLED).lower()};"+open('otazky.js').read()
 if NAHLED: open('vase-otazky.html','w',encoding='utf-8').write(stranka('Vaše otázky','Otázky čtenářů a odpovědi Daniela a Kristýny Paulusových.',ot,fj,'','vase-otazky/'))
 else:
-    os.makedirs('vase-otazky',exist_ok=True); open('vase-otazky/index.html','w',encoding='utf-8').write(stranka('Vaše otázky | PAULUS','Otázky čtenářů a odpovědi Daniela a Kristýny Paulusových.',ot,fj,'../','vase-otazky/'))
+    os.makedirs('vase-otazky',exist_ok=True); open('vase-otazky/index.html','w',encoding='utf-8').write(stranka('Vaše otázky a naše odpovědi · INFO | PAULUS','Otázky, které nám posíláte, a odpovědi Daniela a Kristýny Paulusových. O józe, vztazích, poznání, zdraví i obyčejném životě. Zeptat se můžete i vy.',ot,fj,'../','vase-otazky/','Vaše otázky · Daniel a Kristýna Paulusovi','og-otazky.jpg'))
 for d in DILA:
     if d['format']!='video': continue
     ZV='index.html' if NAHLED else '../../'; i=d['id'];up='' if NAHLED else '../../';un=d.get('rada')=='un'
     st=f'{R["un"]["nazev"]+", video" if un else "Video"}, {AUT[d["autor"]]}, {cas(d)}'
     po=f'assets/p-{i}.webp'
     t=f'''<main class="vi{" vun" if un else ""}"><div class="w"><a class="zpet" href="{ZV}">← Zpět do Tvorby</a><p class="st">{E(st)}</p><h1>{E(d["nazev"])}</h1><button type="button" class="pre" id="pre" data-yt="{d["yt"]}" aria-label="Přehrát video"><img src="{up}{po}" alt=""><i class="hr"></i></button><div class="vt"><div>{iniciala.odstavec(E(d["text"][0]),sum(map(ord,i)))}{"".join(f"<p>{E(p)}</p>" for p in d["text"][1:])}{tm(d,up,True)}<p class="nayt"><a class="odk" href="https://www.youtube.com/watch?v={d["yt"]}">Otevřít na YouTube</a></p></div>{sou(d,up or "./")}</div></div></main><p id="toast" role="status"></p>'''
-    h=stranka(d['nazev']+('' if NAHLED else ' | PAULUS'),d['perex'],t,open('spolecne.js').read()+open('video.js').read(),up,f'video/{i}/').replace('/tvorba/assets/mraky.webp','/tvorba/'+po)
+    h=stranka(d['nazev']+('' if NAHLED else ' | PAULUS'),d['perex'],t,open('spolecne.js').read()+open('video.js').read(),up,f'video/{i}/',d['nazev'],po.split('/')[1])
     if NAHLED: open(f'video-{i}.html','w',encoding='utf-8').write(h)
     else: os.makedirs(f'video/{i}',exist_ok=True); open(f'video/{i}/index.html','w',encoding='utf-8').write(h)
 print(f'Hotovo, {len(DILA)} děl.')
