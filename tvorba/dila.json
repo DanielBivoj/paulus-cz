@@ -146,12 +146,12 @@
   ],
   [
    "pribeh-paulus",
-   7,
+   5,
    "vysoka"
   ],
   [
    "zeidl",
-   5,
+   7,
    "vysoka"
   ],
   [
@@ -2253,11 +2253,12 @@
    "minut": 57,
    "perex": "Rozhovor o nemoci, bolesti, blízkých lidech a o tom, odkud se dá brát síla.",
    "url": "https://www.paulus.yoga/blog/nevzdat",
-   "obraz": "v-zeidl.webp",
+   "obraz": "v-zeidl-dva.webp",
    "alt": "Daniel Zeidl a Daniel Paulus",
-   "poloha": "50% 20%",
+   "poloha": "60% 0%",
    "yt": "Z8Nqp9ewOUI",
-   "slova": "nemoc bolest smrt umírání naděje víra síla manželka láska lékař veterinář meditace vděčnost světlo tma odvaha"
+   "slova": "nemoc bolest smrt umírání naděje víra síla manželka láska lékař veterinář meditace vděčnost světlo tma odvaha",
+   "vzhled": "dva"
   },
   {
    "id": "pribeh-paulus",
