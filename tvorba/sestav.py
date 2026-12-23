@@ -168,7 +168,7 @@ def stranka(titul,popis,telo,skript='',up='',cesta='',sdileni='',obr='og-tvorba.
     if not NAHLED: hl+=f'<link rel="canonical" href="https://cz.paulus.yoga/tvorba/{cesta}"><meta property="og:type" content="website"><meta property="og:locale" content="cs_CZ"><meta property="og:site_name" content="PAULUS"><meta property="og:url" content="https://cz.paulus.yoga/tvorba/{cesta}"><meta property="og:title" content="{E(sdileni or titul)}"><meta property="og:description" content="{E(popis)}"><meta property="og:image" content="https://cz.paulus.yoga/tvorba/assets/{obr}">'+('<meta property="og:image:width" content="1200"><meta property="og:image:height" content="1200">' if obr.startswith("og-") else "")+f'<meta name="twitter:card" content="{"summary" if obr.startswith("og-") else "summary_large_image"}">'
     lista=ram.hlavicka(TV,up)
     pata=ram.paticka(up)
-    return hl+f'<link rel="icon" href="{up}assets/favicon.png">{GTM}<style>{css}</style></head><body>{lista}{telo}{pata}<script>{skript}</script></body></html>'
+    return hl+f'<link rel="icon" type="image/png" href="{up}assets/favicon.png?v=3"><link rel="apple-touch-icon" href="{up}assets/favicon.png?v=3">{GTM}<style>{css}</style></head><body>{lista}{telo}{pata}<script>{skript}</script></body></html>'
 TV='index.html' if NAHLED else WEB
 hlavni=f'''<main><div class="w"><div class="uvod">{iniciala.nadpis()}
 <p class="veta">Ukažte mi <select id="co" aria-label="Formát nebo řada">{co}</select> na téma <select id="tema" aria-label="Téma">{te}</select>, co zabere <select id="cas" aria-label="Čas">{opt("","jakkoli dlouho")}{opt("10","do deseti minut")}{opt("30","do půl hodiny")}{opt("vic","víc než půl hodiny")}</select></p>
