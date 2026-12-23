@@ -238,7 +238,7 @@ ot=f'''<main><div class="w"><div class="uvod"><a class="zpet" href="{ZP}">← Zp
 <section class="fo" id="polozit"><div class="w fg"><div class="fl"><img src="{"" if NAHLED else "../"}assets/spolecny.webp" alt="Kristýna a Daniel Paulusovi"><h2>Napište nám</h2><p>Zajímá nás, na co se ptáte a nad čím přemýšlíte. Každou zprávu si přečteme a k některým otázkám se vrátíme v textech, videích nebo rozhovorech.</p></div>
 <form id="fo" class="dopis"><p id="kd" hidden><span></span><button type="button" id="kx">Zrušit</button></p>
 <label class="os" for="ot">Milá Kristýno, milý Danieli,</label><textarea id="ot" required rows="7" placeholder="tady začněte psát"></textarea>
-<div class="pp2"><label>Jméno<input type="text" id="jm" autocomplete="name" placeholder="nepovinné"></label><label>E-mail pro odpověď<input type="email" id="em" autocomplete="email" required></label></div>
+<div class="pp2"><label>Jméno<input type="text" id="jm" autocomplete="name" placeholder="nepovinné"></label><label>Váš e-mail<input type="email" id="em" autocomplete="email" required></label></div>
 <label class="zs"><input type="checkbox" id="sv"><span>Otázku i s odpovědí můžete zveřejnit, bez mého jména.</span></label><input id="we" tabindex="-1" autocomplete="off" aria-hidden="true">
 <button class="tl p" id="od">Odeslat</button><p id="hot" role="status"></p></form></div></section></main>'''
 fj=f"var URL_ODESLANI={json.dumps(K.get('formular',''))},NAHLED={str(NAHLED).lower()};"+open('otazky.js').read()
