@@ -27,13 +27,13 @@ function skore(d,h){var v=0,ok=(bez(h).match(/[a-z0-9]+/g)||[]).every(function(s
 function nacti(){if(nacti.x)return;nacti.x=1;var s=document.createElement('script');s.src='hledani.js';s.onload=function(){R=window.TVORBA_SLOVA;if($('hledat').value.trim())kresli()};document.body.appendChild(s)}
 $('hledat').addEventListener('focus',nacti)
 function deleni(n){var r=[],k=0;while(n>0){if(n===1){r.push(12);n=0}else if(n===2||n===4||k%2===0&&n!==3){r.push.apply(r,k%4===0?[7,5]:[5,7]);n-=2}else{r.push(4,4,4);n-=3}k++}return r}
-var LIM=24,lim=LIM;function kresli(posun,dal){if(!dal)lim=LIM;var zb=0;var f=pole(),akt=f.co||f.tema||f.cas||f.h||f.lib,k;
+var rozb=0;V.filter(function(d){return d.matches('.d')&&d.dataset.v>=20&&d.dataset.v<59}).slice(6).forEach(function(d){d.classList.add('mz')});q('.vicv button',zed)[0].onclick=function(){rozb=1;kresli();T.mer('vyber','cely-vyber')};var LIM=24,lim=LIM;function kresli(posun,dal){if(!dal)lim=LIM;var zb=0;var f=pole(),akt=f.co||f.tema||f.cas||f.h||f.lib,k;
  if(!akt){D.forEach(function(d){d.hidden=V.indexOf(d)<0});V.forEach(function(d){d.hidden=false;if(d.dataset.s)sirka(d,d.dataset.s,d.dataset.t);zed.appendChild(d)})}
  else{q('.hlz',zed).forEach(function(d){d.hidden=true});k=D.filter(function(d){var o=!!sedi(d,f);d.hidden=!o;return o}).sort(function(a,b){return f.h&&skore(b,f.h)-skore(a,f.h)||(a.dataset.d<b.dataset.d?1:-1)});if(f.h){var si=k.filter(function(d){return skore(d,f.h)>=10}).length;if(si>=6)k=k.filter(function(d){var o=skore(d,f.h)>=10;d.hidden=!o;return o})}var n0=k.length,uk=n0>lim+3?k.slice(0,lim):k;zb=n0-uk.length;k.slice(uk.length).forEach(function(d){d.hidden=true});var s=deleni(uk.length);uk.forEach(function(d,i){sirka(d,s[i],s[i]===12&&d.dataset.f==='foto'?'pruh':'');zed.appendChild(d)});
   var n=n0,o=$('tema').selectedOptions[0];$('nadpis').textContent=f.lib?'Co se mi líbí':f.tema?vel(o.textContent):f.h?'Hledání: '+f.h:f.co?vel($('co').selectedOptions[0].textContent):'Vybráno';$('pocet').textContent=n?n+(n===1?' výsledek':n<5?' výsledky':' výsledků'):'V téhle kombinaci zatím nic není.';
   var st=$('studium');st.hidden=!(f.tema&&o.dataset.u);if(!st.hidden){st.href=o.dataset.u;st.textContent=o.dataset.x}else if(f.co==='esej'){st.hidden=false;st.href='https://www.paulus.yoga/blog';st.textContent='Všechny eseje a články'}}
  var b=$('dalsi');b.hidden=!zb;b.textContent='Ukázat dalších '+zb;
- $('vysledek').hidden=!akt;if($('svat'))$('svat').hidden=!!akt;$('dal').hidden=!!akt;
+ $('vysledek').hidden=!akt;zed.classList.toggle('kr',!akt&&!rozb);q('.vicv',zed)[0].hidden=!!akt;if($('svat'))$('svat').hidden=!!akt;$('dal').hidden=!!akt;
  try{var p=new URLSearchParams();Object.keys(f).forEach(function(i){if(f[i])p.set(i,f[i])});history.replaceState(null,'',akt?'#'+p:location.pathname+location.search)}catch(e){}
  if(posun)$('vysledek').scrollIntoView({block:'start'})}
 (function(){var r=q('.rejstrik details'),b=$('vic');if(r.length<16)return;r.slice(12).forEach(function(x){x.hidden=true});b.hidden=false;b.textContent='Ukázat všech '+r.length;b.onclick=function(){r.forEach(function(x){x.hidden=false});b.hidden=true}})();

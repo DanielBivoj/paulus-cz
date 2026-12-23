@@ -75,7 +75,7 @@ SR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.500S3 15.300 3 8
 SD='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3.500M7.500 7.500 12 3l4.500 4.500M5 12v8.500h14V12"/></svg>'
 def reakce(d,up='',popis=False):
     p=lambda t:f'<span>{t}</span>' if popis else ''
-    return f'<span class="re"><button type="button" class="sr" data-srdce="{d["id"]}" aria-pressed="false" aria-label="Líbí se mi, uložit">{SR}{p("Líbí se mi")}</button><button type="button" class="sd" data-sdilet="{E0(sdil(d))}" data-n="{E0(d["nazev"])}" data-i="{d["id"]}" aria-label="Sdílet">{SD}{p("Sdílet")}</button><a href="{up}{OT}#k={quote(d["nazev"])}" data-napsat="{d["id"]}">Napsat nám</a></span>'
+    return f'<span class="re"><button type="button" class="sr" data-srdce="{d["id"]}" aria-pressed="false" aria-label="Líbí se mi, uložit">{SR}{p("Líbí se mi")}</button><button type="button" class="sd" data-sdilet="{E0(sdil(d))}" data-n="{E0(d["nazev"])}" data-i="{d["id"]}" aria-label="Sdílet">{SD}{p("Sdílet")}</button>'+(f'<a href="{up}{OT}#k={quote(d["nazev"])}" data-napsat="{d["id"]}">Napsat nám</a>' if popis else '')+'</span>'
 def tm(d,up='',popis=False):
     z=f'<a class="zv" href="{E0(d["zvuk"]["url"])}" data-zvuk="{d["id"]}">Poslechnout, {d["zvuk"]["minut"]}\u00a0min</a>' if d.get('zvuk') else ''
     return f'<div class="tm">{z}'+''.join(f'<button type="button" data-tema="{t}">{T[t]["nazev"]}</button>' if not up and not popis else f'<a href="{TV}#tema={t}">{T[t]["nazev"]}</a>' for t in d['temata'])+reakce(d,up,popis)+'</div>'
@@ -130,10 +130,20 @@ def dlazdice(d):
     at={'id':d['id'],'f':f,'r':d.get('rada',''),'m':' '.join(d['temata']),'a':d['autor'],'minut':d.get('minut',''),'d':d.get('datum',''),'p':' '.join(filter(None,['video' if d.get('yt') else '','poslech' if d.get('zvuk') else ''])),'h':hled,'v':n,'s':s,'t':v}
     return f'<article class="{kl} s{s}{" "+v if v else ""}" style="{sty}--s:{s}"'+''.join(f' data-{k}="{E0(str(x))}"' for k,x in at.items())+('' if n else ' hidden')+f'>{o}</article>'
 
+def strojove(d):
+    # údaje pro vyhledávače, video se pak může ukázat ve výsledcích s náhledem
+    lide=[{'@type':'Person','name':n} for n in {'daniel':['Daniel Paulus'],'kristyna':['Kristýna Paulus']}.get(d['autor'],['Daniel Paulus','Kristýna Paulus'])]
+    o={'@context':'https://schema.org','name':d['nazev'],'description':d.get('perex',''),'inLanguage':'cs','publisher':{'@type':'Organization','name':'PAULUS','url':'https://www.paulus.yoga/'}}
+    ob=f"{WEB}assets/p-{d['id']}.webp"
+    if d.get('yt'):
+        o.update({'@type':'VideoObject','thumbnailUrl':ob,'uploadDate':d['datum'],'embedUrl':f"https://www.youtube.com/embed/{d['yt']}",'creator':lide})
+        if d.get('minut'): o['duration']=f"PT{d['minut']}M"
+    else: o.update({'@type':'Article','headline':d['nazev'],'image':ob,'datePublished':d['datum'],'author':lide})
+    return o
 def svatky():
     # aktuální kolekce na vlastním podkladu nad přehledem, po datu aktualne.do zmizí
     if not AKT: return ''
-    return f'<section class="svat" id="svat" aria-labelledby="svat-n"><p>Aktuální kolekce</p><h2 id="svat-n">{E(AK["nazev"])}</h2><div class="zed">{dlazdice(P[HL]).replace('loading="lazy"','fetchpriority="high"',1)}{"".join(dlazdice(P[x[0]]) for x in AKT)}</div></section>'
+    return f'<section class="svat" id="svat" aria-labelledby="svat-n"><p>Aktuální kolekce</p><h2 id="svat-n">{E(AK["nazev"])}</h2><div class="zed">{dlazdice(P[HL]).replace('loading="lazy"','fetchpriority="high"'+(' srcset="assets/runge-m.webp 860w, assets/runge.webp 1500w" sizes="(max-width:720px) 420px, 1200px"' if P[HL].get('obraz')=='runge.webp' else ''),1)}{"".join(dlazdice(P[x[0]]) for x in AKT)}</div></section>'
 def skryte():
     # kopie děl z kolekce, aby je v přehledu našlo hledání a výběr
     if not AKT: return ''
@@ -151,7 +161,7 @@ def kolekce():
     return o
 def zacit():
     Z=K['zacit'];li=''.join(f'<li><a href="{P[x]["url"]}"><b>{E(P[x]["nazev"])}</b><span>{E(P[x]["perex"])}</span></a></li>' for x in Z['programy'])
-    b=''.join(f'<li><a href="{P[x]["url"]}">{P[x]["nazev"]}</a>'+(f' <a class="pr" href="{P[y]["url"]}">přednáška zdarma</a>' if y else '')+'</li>' for x,y in Z['obory'])
+    b=''.join(f'<li><a href="{P[x]["url"]}">{P[x]["nazev"]}</a>'+(f' <a class="pr" href="{P[y]["url"]}">přednáška zdarma</a>' if y else f' <a class="pr" href="{P[x]["url"]}">otevřít stránku</a>')+'</li>' for x,y in Z['obory'])
     return f'<div><h3>Bezplatné programy</h3><ul class="pg">{li}</ul></div><div><h3>Nástroje poznání</h3><ul class="ob2">{b}</ul></div>'
 def knihovna():
     o=''
@@ -178,10 +188,11 @@ SOUV=json.dumps({t:' '.join(sorted(set(hledani.slova(x)))) for t,x in K['souvisl
 _h=json.load(open('hledani.json',encoding='utf-8')); open('hledani.js','w',encoding='utf-8').write('window.TVORBA_SLOVA='+json.dumps({d['id']:_h[d['id']] for d in DILA if d['id'] in _h},separators=(',',':')))
 FACES=open('pisma.css').read(); CSS=open('styl.css').read()+iniciala.CSS; JS=open('spolecne.js').read()+open('tvorba.js').read()
 GTM='' if NAHLED else "<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-W7CCFJW')</script>"
-def stranka(titul,popis,telo,skript='',up='',cesta='',sdileni='',obr='og-tvorba.jpg'):
+def stranka(titul,popis,telo,skript='',up='',cesta='',sdileni='',obr='og-tvorba.jpg',ld=''):
     css=(FACES+CSS+ram.CSS).replace('url(assets/','url('+up+'assets/')
     hl=f'<!DOCTYPE html><html lang="cs"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{titul}</title><meta name="description" content="{E(popis)}"><meta name="robots" content="{"noindex,nofollow" if NAHLED else "index,follow,max-image-preview:large"}">'
     if not NAHLED: hl+=f'<link rel="canonical" href="https://cz.paulus.yoga/tvorba/{cesta}"><meta property="og:type" content="website"><meta property="og:locale" content="cs_CZ"><meta property="og:site_name" content="PAULUS"><meta property="og:url" content="https://cz.paulus.yoga/tvorba/{cesta}"><meta property="og:title" content="{E(sdileni or titul)}"><meta property="og:description" content="{E(popis)}"><meta property="og:image" content="https://cz.paulus.yoga/tvorba/assets/{obr}">'+('<meta property="og:image:width" content="1200"><meta property="og:image:height" content="1200">' if obr.startswith("og-") else "")+f'<meta name="twitter:card" content="{"summary" if obr.startswith("og-") else "summary_large_image"}">'
+    if ld and not NAHLED: hl+='<script type="application/ld+json">'+json.dumps(ld,ensure_ascii=False).replace('</','<\\/')+'</script>'
     lista=ram.hlavicka(TV,up)
     pata=ram.paticka(up)
     return hl+f'<link rel="icon" type="image/png" href="{up}assets/favicon.png?v=6"><link rel="apple-touch-icon" href="{up}assets/favicon.png?v=6">{GTM}<style>{css}</style></head><body>{lista}{telo}{pata}<script>{skript}</script></body></html>'
@@ -190,7 +201,7 @@ hlavni=f'''<main><div class="w"><div class="uvod">{iniciala.nadpis()}
 <p class="veta">Ukažte mi <select id="co" aria-label="Formát nebo řada">{co}</select> na téma <select id="tema" aria-label="Téma">{te}</select>, co zabere <select id="cas" aria-label="Čas">{opt("","jakkoli dlouho")}{opt("10","do deseti minut")}{opt("30","do půl hodiny")}{opt("vic","víc než půl hodiny")}</select></p>
 <div class="pod"><input type="search" id="hledat" placeholder="Nebo napište slovo" aria-label="Hledat v Tvorbě"><button class="tl" id="nahoda" type="button">Nechte se překvapit</button><button class="tl" id="moje" type="button" hidden></button></div></div>
 <div class="stavv" id="vysledek" hidden aria-live="polite"><h2 id="nadpis"></h2><span id="pocet"></span><a id="studium" hidden></a><button type="button" id="zrus">Zpět na celou Tvorbu</button></div>
-{svatky()}<div class="zed" id="zed" data-trojice='{json.dumps(TRO)}' data-souv='{SOUV}' data-kon='{KONC}'>{"" if AKT else '<h2 class="hlz vh" data-v="0">Právě doporučujeme</h2>'+dlazdice(P[HL])}<h2 class="hlz" data-v="2">Nově v Tvorbě</h2>{"".join(dlazdice(P[x]) for x in NOVE)}<h2 class="hlz" data-v="19">Náš výběr</h2>{"".join(dlazdice(P[x]) for x in VYB if x not in NOVE and x!=HL and x not in {a[0] for a in AKT})}<h2 class="hlz" data-v="60">Z archivu</h2>{archiv()}{"".join(dlazdice(d) for d in DILA if d["id"] not in VYB and not any(d["id"] in t for t in TRO))}{skryte()}</div><p class="dalsi"><button class="tl" id="dalsi" type="button" hidden></button></p></div>
+{svatky()}<div class="zed" id="zed" data-trojice='{json.dumps(TRO)}' data-souv='{SOUV}' data-kon='{KONC}'>{"" if AKT else '<h2 class="hlz vh" data-v="0">Právě doporučujeme</h2>'+dlazdice(P[HL])}<h2 class="hlz" data-v="2">Nově v Tvorbě</h2>{"".join(dlazdice(P[x]) for x in NOVE)}<h2 class="hlz" data-v="19">Náš výběr</h2>{"".join(dlazdice(P[x]) for x in VYB if x not in NOVE and x!=HL and x not in {a[0] for a in AKT})}<p class="vicv" data-v="59"><button class="tl" type="button">Ukázat celý výběr</button></p><h2 class="hlz" data-v="60">Z archivu</h2>{archiv()}{"".join(dlazdice(d) for d in DILA if d["id"] not in VYB and not any(d["id"] in t for t in TRO))}{skryte()}</div><p class="dalsi"><button class="tl" id="dalsi" type="button" hidden></button></p></div>
 <div id="dal"><section class="un"><div class="w"><div class="uh"><div><h2>Umění nesouhlasu</h2><p>Myslet samostatně. Mluvit odvážně. Nesouhlasit kultivovaně.</p></div>{VES}</div><div class="ut">{nesouhlas()}</div><p class="uz"><a href="{E0(odkaz(P["un-proc"]))}">Proč projekt vznikl, video</a><a href="https://www.umeninesouhlasu.cz/">Celý projekt na umeninesouhlasu.cz</a></p></div></section>
 <section class="kol"><div class="w"><h2 class="hl">Kolekce</h2><div class="tri">{kolekce()}</div></div></section>
 <section class="kni" id="knihovna"><div class="w"><h2 class="hl">Knihovna</h2><p class="lead">Knihy, příběhy a obrazy, ze kterých vycházíme, a co z nich u nás vzniklo.</p><ul>{knihovna()}</ul></div></section>
@@ -229,7 +240,7 @@ for d in DILA:
     med=f'<button type="button" class="pre" id="pre" data-yt="{yt}" aria-label="Přehrát video"><img src="{up}{po}" alt=""><i class="hr"></i></button>' if yt else f'<img class="snim" src="{up}{po}" alt="{E(d.get("alt",""))}">'
     dole=f'<p class="nayt"><a class="odk" href="https://www.youtube.com/watch?v={yt}">Otevřít na YouTube</a></p>' if yt else ''
     t=f'''<main class="vi{" vun" if un else ""}"><div class="w"><a class="zpet" href="{ZV}">← Zpět do Tvorby</a><p class="st">{E(st)}</p><h1>{E(d["nazev"])}</h1>{"<p class=kdo>"+E(d["kdo"])+"</p>" if d.get("kdo") else ""}{med if yt else ""}<div class="vt"><div>{"" if yt else med}{iniciala.odstavec(E(d["text"][0]),sum(map(ord,i)))}{"".join(f"<p>{E(p)}</p>" for p in d["text"][1:])}{tm(d,up,True)}{dole}</div>{sou(d,up or "./")}</div></div></main><p id="toast" role="status"></p>'''
-    h=stranka(d['nazev']+('' if NAHLED else ' | PAULUS'),d['perex'],t,open('spolecne.js').read()+(open('video.js').read() if yt else ''),up,f'{druh(d)}/{i}/',d['nazev'],po.split('/')[1])
+    h=stranka(d['nazev']+('' if NAHLED else ' | PAULUS'),d['perex'],t,open('spolecne.js').read()+(open('video.js').read() if yt else ''),up,f'{druh(d)}/{i}/',d['nazev'],po.split('/')[1],strojove(d))
     if NAHLED: open(f'{druh(d)}-{i}.html','w',encoding='utf-8').write(h)
     else: os.makedirs(f'{druh(d)}/{i}',exist_ok=True); open(f'{druh(d)}/{i}/index.html','w',encoding='utf-8').write(h)
 print(f'Hotovo, {len(DILA)} děl.')
