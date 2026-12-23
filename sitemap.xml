@@ -85,6 +85,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://cz.paulus.yoga/tvorba/knihovna/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://cz.paulus.yoga/tvorba/text/na-co-navazujeme/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>

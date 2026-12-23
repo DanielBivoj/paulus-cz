@@ -37,7 +37,7 @@ function deleni(n){var r=[],k=0;while(n>0){if(n===1){r.push(12);n=0}else if(n===
  try{var p=new URLSearchParams();Object.keys(f).forEach(function(i){if(f[i])p.set(i,f[i])});history.replaceState(null,'',akt?'#'+p:location.pathname+location.search)}catch(e){}
  if(posun)$('vysledek').scrollIntoView({block:'start'})}
 (function(){var r=q('.rejstrik details'),b=$('vic');if(r.length<16)return;r.slice(12).forEach(function(x){x.hidden=true});b.hidden=false;b.textContent='Ukázat všech '+r.length;b.onclick=function(){r.forEach(function(x){x.hidden=false});b.hidden=true}})();
-function sekce(i){zrus();kresli();var e=document.querySelector(i),n=0;(function k(){e.scrollIntoView({block:'start',behavior:'instant'});if(n++<6)setTimeout(k,120)})()}['co','tema','cas'].forEach(function(i){$(i).onchange=function(){if(this.value.charAt(0)==='#')return sekce(this.value);kresli()}});
+function sekce(i){zrus();kresli();var e=document.querySelector(i),n=0;(function k(){e.scrollIntoView({block:'start',behavior:'instant'});if(n++<6)setTimeout(k,120)})()}['co','tema','cas'].forEach(function(i){$(i).onchange=function(){if(this.value==='#knihovna'){this.value='';location.href=document.querySelector('.celak a').href;return}if(this.value.charAt(0)==='#')return sekce(this.value);kresli()}});
 var c;$('hledat').oninput=function(){clearTimeout(c);c=setTimeout(kresli,140)};
 function zrus(){lib='';['co','tema','cas','hledat'].forEach(function(i){$(i).value=''})}
 $('dalsi').onclick=function(){lim=999;kresli(0,1)};$('zrus').onclick=function(){zrus();kresli();$('co').focus()};

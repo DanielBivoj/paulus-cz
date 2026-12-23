@@ -2383,7 +2383,22 @@
    "dila": [
     "dlouhy-vak"
    ],
-   "veta": "Stín je dlouhý pytel, který za sebou vláčíme a do kterého házíme to, co jsme oddělili nebo potlačili. A s tím samozřejmě i naše talenty."
+   "kniha": {
+    "slug": "bly",
+    "jazyk": "Anglicky, uspořádal William Booth",
+    "o": [
+     "Útlá kniha amerického básníka o stínu, tedy o těch částech nás samých, které jsme se naučili schovávat. Bly o něm nepíše odborně. Vypráví ho v obrazech, příhodách a pohádkách a vkládá mezi ně básně."
+    ],
+    "my": [
+     "Stín je dlouhý pytel, který za sebou vláčíme a do kterého házíme to, co jsme oddělili nebo potlačili. A s tím samozřejmě i naše talenty.",
+     "Vědomě si na to člověk není schopný sáhnout. Potřebujeme k tomu nějaké zrcadlo. A proto se potkáváme s jinými lidmi."
+    ],
+    "zdroj": "Z rozhovoru s Pavlem Mirovským",
+    "kde": [
+     "Druhá část, The Long Bag We Drag Behind Us. Obraz vaku je v ní celý na pár stránkách.",
+     "Potom třetí část o pěti fázích, ve kterých svůj stín odkládáme, hledáme a bereme si zpátky."
+    ]
+   }
   },
   {
    "autor": "Neznámý autor",
@@ -2392,7 +2407,22 @@
    "dila": [
     "zeleny-rytir"
    ],
-   "veta": "Byla by škoda udělat z Gawaina příběh o zbabělci. Je to extrémně statečný člověk, který se bojí."
+   "kniha": {
+    "slug": "gawain",
+    "jazyk": "Středoanglicky, k dispozici v řadě moderních anglických překladů",
+    "o": [
+     "Báseň neznámého autora. Na novoroční hostinu krále Artuše přijede Zelený rytíř a nabídne hru. Kdokoli ho může jednou udeřit sekerou, ale za rok musí přijmout stejnou ránu. Výzvu přijme Gawain."
+    ],
+    "my": [
+     "Byla by škoda udělat z Gawaina příběh o zbabělci. Je to extrémně statečný člověk, který se bojí.",
+     "Hodnota, která nás nikdy nic nestála, ještě nebyla pořádně prověřená."
+    ],
+    "zdroj": "Z videa k příběhu Zelený rytíř",
+    "kde": [
+     "Třetí část, tři dny na hradě. Gawain v ní dostane pás, který ho má ochránit, a musí se rozhodnout, komu dodrží slovo.",
+     "Potom čtvrtou část, setkání v Zelené kapli."
+    ]
+   }
   },
   {
    "autor": "Jean Gebser",
@@ -2401,7 +2431,23 @@
    "dila": [
     "gebser"
    ],
-   "veta": "Gebser rozpad společnosti sám několikrát zažil. Jeho život popsal můj učitel Georg Feuerstein, který si s ním dopisoval."
+   "kniha": {
+    "slug": "gebser",
+    "jazyk": "Německy, anglicky jako The Ever-Present Origin",
+    "o": [
+     "Hlavní dílo filosofa a básníka Jeana Gebsera. Popisuje pět struktur lidského vědomí, archaickou, magickou, mytickou, mentální a integrální. Starší podle něj nezmizely a působí v nás dál. Není to lehké čtení, anglické vydání má přes šest set stran."
+    ],
+    "my": [
+     "Gebser rozpad společnosti sám několikrát zažil. Jeho život popsal můj učitel Georg Feuerstein, který si s ním dopisoval.",
+     "Kdo se ve jménu spirituality vzdá schopnosti kriticky přemýšlet, nedostal se za mentální strukturu vědomí, ale vrátil se před ni."
+    ],
+    "zdroj": "Z článku Jean Gebser: pět struktur vědomí",
+    "kde": [
+     "Předmluvu, ve které Gebser píše o krizi světa a lidstva.",
+     "Potom kapitoly prvního dílu o jednotlivých strukturách vědomí."
+    ],
+    "citat": "Nepřekonáme-li tuto krizi, překoná ona nás."
+   }
   },
   {
    "autor": "",
