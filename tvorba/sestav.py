@@ -122,6 +122,7 @@ def dlazdice(d):
     elif d.get('vzhled')=='snimek': kl+=' im'; o=f'<div class="ok">{img(" class=ob")}</div><div class="tx">{S}{H}{X}{M}</div>'
     elif f=='vizual': o=f'<div class="ok">{img(" class=ob")}</div><div class="tx">{S}{H}{X}{M}</div>'
     elif f=='video': o=f'<div class="ok">{img(" class=ob")}<i class="hr"></i></div><div class="tx">{S}{H}{X}{M}</div>'
+    elif f=='foto' and d.get('vzhled')=='prani': o=f'<div class="ok">{img(" class=ob")}</div><div class="tx"><blockquote>{iniciala.odstavec("<br>".join(E(v) for v in d["vers"]),sum(map(ord,d["id"])))}<cite>{E(d["podpis"])}</cite></blockquote>{H}<p class="mi">{E(d["misto"].split(". ",1)[1])}. Foto Daniel Paulus</p>{M}</div>'
     elif f=='foto': o=f'<div class="ok">{img(" class=ob")}</div><div class="tx">{H}{X}<p class="mi">{E(d["misto"])}</p>{M}</div>'
     elif f=='otazka': o=S+H+X+M+f'<p class="pol"><a class="odk" href="{OT}#polozit">Položit vlastní otázku</a></p>'
     elif f=='rozhovor' and vlastni(d): kl+=' sv'; o=f'<div class="ok">{img(" class=ob")}<i class="hr"></i></div><div class="tx">{S}<p class="kd">{E(d["kdo"])}</p>{H}{X}{M}</div>'
@@ -150,9 +151,8 @@ def strojove(d):
 MES='ledna února března dubna května června července srpna září října listopadu prosince'.split()
 def nejnovejsi():
     # nejnovější dílo vpravo nahoře, samo podle data, ručně přes nejnovejsi.pripnout
-    kol={HL}|{x[0] for x in AKT}
     x=[d for d in DILA if d['format'] not in('obor','zdarma') and d.get('datum') and d.get('stav')!='koncept']
-    d=P.get(_p) or max(x,key=lambda d:(d['datum'],d['id'] not in kol))
+    d=P.get(_p) or max(x,key=lambda d:(d['datum'],d.get('poradi',0)))
     r_,m,den=d['datum'].split('-')
     im=f'<span class="nej-o"><img src="assets/{otisk(d["obraz"])}" alt=""'+(f' style="object-position:{d["poloha"]}"' if d.get('poloha') else '')+'></span>' if d.get('obraz') else ''
     st=R['un']['nazev'] if d.get('rada')=='un' else FO[d['format']]['jeden']

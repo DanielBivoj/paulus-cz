@@ -255,6 +255,31 @@
  ],
  "dila": [
   {
+   "id": "foto-nadeje",
+   "nazev": "Naděje",
+   "format": "foto",
+   "autor": "daniel",
+   "temata": [
+    "krasa",
+    "smysl"
+   ],
+   "datum": "2026-12-23",
+   "minut": 1,
+   "perex": "„Naděje je věc s peřím, která se usadí v duši.“",
+   "misto": "Verše Emily Dickinson. Kostarika, prosinec 2026",
+   "obraz": "ptak.webp",
+   "alt": "Žlutozelený pták s tyrkysovými křídly sedí v dlaních",
+   "poloha": "38% 45%",
+   "vzhled": "prani",
+   "poradi": 1,
+   "vers": [
+    "Naděje je věc s peřím,",
+    "která se usadí v duši."
+   ],
+   "podpis": "Emily Dickinson",
+   "slova": "naděje pták duše Emily Dickinson báseň verš poezie příroda vánoce nový rok přání"
+  },
+  {
    "id": "na-co-navazujeme",
    "nazev": "Na co navazujeme",
    "format": "zapisek",
@@ -283,23 +308,6 @@
    "alt": "Kristýna a Daniel Paulusovi",
    "poloha": "50% 30%",
    "slova": "vánoce štědrý den křesťanství kořeny kontinuita rodina vděčnost evropa kostarika děti výchova tradice generace"
-  },
-  {
-   "id": "foto-nadeje",
-   "nazev": "Naděje",
-   "format": "foto",
-   "autor": "daniel",
-   "temata": [
-    "krasa",
-    "smysl"
-   ],
-   "datum": "2026-12-23",
-   "minut": 1,
-   "perex": "„Naděje je věc s peřím, která se usadí v duši.“",
-   "misto": "Verše Emily Dickinson. Kostarika, prosinec 2026",
-   "obraz": "ptak.webp",
-   "alt": "Žlutozelený pták s tyrkysovými křídly sedí v dlaních",
-   "poloha": "50% 40%"
   },
   {
    "id": "foto-mraky",
@@ -2518,7 +2526,7 @@
    [
     "foto-nadeje",
     12,
-    "pruh"
+    ""
    ]
   ],
   "do": "2027-01-06"
