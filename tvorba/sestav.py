@@ -197,7 +197,7 @@ def archiv():
 pouzite=lambda kl:{d[kl] for d in DILA if d.get(kl)}
 opt=lambda v,t,x='':f'<option value="{v}"{x}>{t}</option>'
 poc=lambda k:sum(d['format']==k or (k=='poslech' and bool(d.get('zvuk'))) for d in DILA)
-co=opt('','všechno')+''.join(opt(k,f['vic']) for k,f in FO.items() if k not in('obor','zdarma') and (poc(k)>1 or k=='otazka' and poc(k)))+''.join(opt('rada:'+k,r['ukazte']) for k,r in R.items() if r.get('ukazte') and k in pouzite('rada'))
+co=opt('','všechno')+''.join(opt(k,f['vic']) for k,f in FO.items() if k not in('obor','zdarma') and (poc(k)>1 or k=='otazka' and poc(k)))+''.join(opt('rada:'+k,r['ukazte']) for k,r in R.items() if r.get('ukazte') and k in pouzite('rada'))+opt('#kolekce','kolekce')+opt('#knihovna','knihovnu')
 te=opt('','cokoli')+''.join(opt(k,t['nazev'],f' data-u="{t["studium"]["url"]}" data-x="{E(t["studium"]["text"])}"' if t.get('studium') else '') for k,t in T.items() if any(k in d['temata'] for d in DILA))
 
 import hledani,iniciala
@@ -219,7 +219,7 @@ hlavni=f'''<main><div class="w"><div class="uvod">{iniciala.nadpis()}
 <div class="pod"><input type="search" id="hledat" placeholder="Nebo napište slovo" aria-label="Hledat v Tvorbě"><button class="tl" id="nahoda" type="button">Nechte se překvapit</button><button class="tl" id="moje" type="button" hidden></button>{nejnovejsi()}</div></div>
 <div class="stavv" id="vysledek" hidden aria-live="polite"><h2 id="nadpis"></h2><span id="pocet"></span><a id="studium" hidden></a><button type="button" id="zrus">Zpět na celou Tvorbu</button></div>
 {svatky()}<div class="zed" id="zed" data-trojice='{json.dumps(TRO)}' data-souv='{SOUV}' data-kon='{KONC}'>{"" if AKT else '<h2 class="hlz vh" data-v="0">Právě doporučujeme</h2>'+dlazdice(P[HL])}<h2 class="hlz" data-v="2">Nově v Tvorbě</h2>{"".join(dlazdice(P[x]) for x in NOVE)}<h2 class="hlz" data-v="19">Náš výběr</h2>{"".join(dlazdice(P[x]) for x in VYB if x not in NOVE and x!=HL and x not in {a[0] for a in AKT})}<p class="vicv" data-v="59"><button class="tl" type="button">Ukázat celý výběr</button></p><h2 class="hlz" data-v="60">Z archivu</h2>{archiv()}{"".join(dlazdice(d) for d in DILA if d["id"] not in VYB and not any(d["id"] in t for t in TRO))}{skryte()}</div><p class="dalsi"><button class="tl" id="dalsi" type="button" hidden></button></p></div>
-<div id="dal"><section class="kol"><div class="w"><h2 class="hl">Kolekce</h2><div class="tri">{kolekce()}</div></div></section>
+<div id="dal"><section class="kol" id="kolekce"><div class="w"><h2 class="hl">Kolekce</h2><div class="tri">{kolekce()}</div></div></section>
 <section class="un"><div class="w"><div class="uh"><div><h2>Umění nesouhlasu</h2><p>Myslet samostatně. Mluvit odvážně. Nesouhlasit kultivovaně.</p></div>{VES}</div><div class="ut">{nesouhlas()}</div><p class="uz"><a href="{E0(odkaz(P["un-proc"]))}">Proč projekt vznikl, video</a><a href="https://www.umeninesouhlasu.cz/">Celý projekt na umeninesouhlasu.cz</a></p></div></section>
 <section class="kni" id="knihovna"><div class="w"><h2 class="hl">Knihovna</h2><p class="lead">Knihy, příběhy a obrazy, ze kterých vycházíme, a co z nich u nás vzniklo. U některých je i Danielova poznámka.</p>{knihovna()}</div></section>
 <section class="rejstrik w" id="vse"><h2 class="hl">Celý přehled</h2>{rejstrik()}<button class="tl" id="vic" type="button" hidden></button><p class="vse-t">Tady je výběr. Všechny psané texty najdete na stránce <a class="odk" href="https://www.paulus.yoga/blog">Eseje a články</a>.</p></section>
