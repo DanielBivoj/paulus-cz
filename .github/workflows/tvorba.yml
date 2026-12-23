@@ -1,0 +1,24 @@
+# Patří do .github/workflows/tvorba.yml. Po změně katalogu nebo vzhledu sám sestaví stránky Tvorby.
+name: Tvorba
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['tvorba/*.json', 'tvorba/*.py', 'tvorba/*.css', 'tvorba/*.js', 'tvorba/assets/**', '!tvorba/hledani.js']
+permissions:
+  contents: write
+concurrency: tvorba
+jobs:
+  sestavit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python3 sestav.py
+        working-directory: tvorba
+      - run: |
+          git config user.name tvorba
+          git config user.email info@paulus.yoga
+          git add -A tvorba
+          git diff --cached --quiet || (git commit -m "Tvorba: sestavení" && git pull --rebase && git push)
