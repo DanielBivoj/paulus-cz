@@ -122,7 +122,7 @@ def dlazdice(d):
     elif d.get('vzhled')=='snimek': kl+=' im'; o=f'<div class="ok">{img(" class=ob")}</div><div class="tx">{S}{H}{X}{M}</div>'
     elif f=='vizual': o=f'<div class="ok">{img(" class=ob")}</div><div class="tx">{S}{H}{X}{M}</div>'
     elif f=='video': o=f'<div class="ok">{img(" class=ob")}<i class="hr"></i></div><div class="tx">{S}{H}{X}{M}</div>'
-    elif f=='foto' and d.get('vzhled')=='prani': o=f'<div class="ok">{img(" class=ob")}</div><div class="tx"><blockquote>{iniciala.odstavec("<br>".join(E(v) for v in d["vers"]),sum(map(ord,d["id"])))}<cite>{E(d["podpis"])}</cite></blockquote>{H}<p class="mi">{E(d["misto"].split(". ",1)[1])}. Foto Daniel Paulus</p>{M}</div>'
+    elif f=='foto' and d.get('vzhled')=='prani': o=f'<div class="ok">{img(" class=ob")}</div><div class="tx"><blockquote>{re.sub(r"</svg>(.*?)</span></p>$",r"</svg><span>\1</span></span></p>",iniciala.odstavec("<br>".join(E(v) for v in d["vers"]),sum(map(ord,d["id"]))),flags=re.S)}<cite>{E(d["podpis"])}</cite></blockquote>{H}<p class="mi">{E(d["misto"].split(". ",1)[1])}. Foto Daniel Paulus</p>{M}</div>'
     elif f=='foto': o=f'<div class="ok">{img(" class=ob")}</div><div class="tx">{H}{X}<p class="mi">{E(d["misto"])}</p>{M}</div>'
     elif f=='otazka': o=S+H+X+M+f'<p class="pol"><a class="odk" href="{OT}#polozit">Položit vlastní otázku</a></p>'
     elif f=='rozhovor' and vlastni(d): kl+=' sv'; o=f'<div class="ok">{img(" class=ob")}<i class="hr"></i></div><div class="tx">{S}<p class="kd">{E(d["kdo"])}</p>{H}{X}{M}</div>'
