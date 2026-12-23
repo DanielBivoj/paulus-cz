@@ -1125,21 +1125,6 @@
    "pilir": "zivot"
   },
   {
-   "id": "novoluni-kozoroh",
-   "nazev": "Novoluní v Kozorohu",
-   "format": "esej",
-   "autor": "kristyna",
-   "temata": [
-    "smysl",
-    "joga"
-   ],
-   "datum": "2026-01-14",
-   "minut": 3,
-   "perex": "Čas ztišení, naslouchání a otázky „Čemu jsem ochoten se zavázat?“",
-   "url": "https://www.paulus.yoga/blog/novoluni-v-kozorohu",
-   "pilir": "zivot"
-  },
-  {
    "id": "proc-poznavat",
    "nazev": "Proč má smysl poznávat sebe i svět",
    "format": "video",
@@ -2063,7 +2048,7 @@
    [
     "co-je-krija",
     "anima-animus",
-    "novoluni-kozoroh"
+    "jung-ufo"
    ],
    [
     "rumi",
