@@ -2434,14 +2434,14 @@
   },
   {
    "autor": "Jean Gebser",
-   "nazev": "Ursprung und Gegenwart",
+   "nazev": "The Ever-Present Origin",
    "rok": "1949 až 1953",
    "dila": [
     "gebser"
    ],
    "kniha": {
     "slug": "gebser",
-    "jazyk": "Německy, anglicky jako The Ever-Present Origin",
+    "jazyk": "Anglicky přeložili Noel Barstad a Algis Mickunas, Ohio University Press. V originále německy Ursprung und Gegenwart.",
     "o": [
      "Hlavní dílo filosofa a básníka Jeana Gebsera. Popisuje pět struktur lidského vědomí, archaickou, magickou, mytickou, mentální a integrální. Starší podle něj nezmizely a působí v nás dál. Není to lehké čtení, anglické vydání má přes šest set stran."
     ],
@@ -2454,7 +2454,11 @@
      "Předmluvu, ve které Gebser píše o krizi světa a lidstva.",
      "Potom kapitoly prvního dílu o jednotlivých strukturách vědomí."
     ],
-    "citat": "Nepřekonáme-li tuto krizi, překoná ona nás."
+    "citat": "Nepřekonáme-li tuto krizi, překoná ona nás.",
+    "odkaz": [
+     "Goodreads",
+     "https://www.goodreads.com/book/show/1795134"
+    ]
    }
   },
   {
