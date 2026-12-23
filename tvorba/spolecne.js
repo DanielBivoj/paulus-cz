@@ -1,6 +1,6 @@
 var T=(function(){var m=[],c;try{m=JSON.parse(localStorage.getItem('srdce')||'[]')}catch(e){}
 function gt(){(window.dataLayer=window.dataLayer||[]).push(arguments)}
-function mer(a,i){gt('event','tvorba_'+a,{content_type:'tvorba',content_id:i||''})}
+function mer(a,i){gt('event','tvorba_'+a,{send_to:'G-Z7SW8MS2JL',content_type:'tvorba',content_id:i||''})}
 function hlas(t){var e=document.getElementById('toast');e.textContent=t;e.className='on';clearTimeout(c);c=setTimeout(function(){e.className=''},3200)}
 function kresli(){[].forEach.call(document.querySelectorAll('[data-srdce]'),function(b){b.setAttribute('aria-pressed',m.indexOf(b.dataset.srdce)>=0)})}
 document.addEventListener('click',function(e){var b=e.target.closest('[data-srdce]'),s=e.target.closest('[data-sdilet]'),n=e.target.closest('[data-napsat]'),z=e.target.closest('[data-zvuk]'),d=e.target.closest('.d h3 a');
