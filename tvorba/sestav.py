@@ -147,6 +147,16 @@ def strojove(d):
         if d.get('minut'): o['duration']=f"PT{d['minut']}M"
     else: o.update({'@type':'Article','headline':d['nazev'],'image':ob,'datePublished':d['datum'],'author':lide})
     return o
+MES='ledna února března dubna května června července srpna září října listopadu prosince'.split()
+def nejnovejsi():
+    # nejnovější dílo vpravo nahoře, samo podle data, ručně přes nejnovejsi.pripnout
+    kol={HL}|{x[0] for x in AKT}
+    x=[d for d in DILA if d['format'] not in('obor','zdarma') and d.get('datum') and d.get('stav')!='koncept']
+    d=P.get(_p) or max(x,key=lambda d:(d['datum'],d['id'] not in kol))
+    r_,m,den=d['datum'].split('-')
+    im=f'<span class="nej-o"><img src="assets/{otisk(d["obraz"])}" alt=""'+(f' style="object-position:{d["poloha"]}"' if d.get('poloha') else '')+'></span>' if d.get('obraz') else ''
+    st=R['un']['nazev'] if d.get('rada')=='un' else FO[d['format']]['jeden']
+    return '<div class="nej">'+pristup(d,f'{im}<span class="nej-t"><i>Nejnovější, {int(den)}. {MES[int(m)-1]}</i><b>{E(d["nazev"])}</b><i>{E(", ".join(filter(None,[st,cas(d) if d["format"]!="foto" else ""])))}</i></span>')+'</div>'
 def svatky():
     # aktuální kolekce na vlastním podkladu nad přehledem, po datu aktualne.do zmizí
     if not AKT: return ''
@@ -204,7 +214,7 @@ def stranka(titul,popis,telo,skript='',up='',cesta='',sdileni='',obr='og-tvorba.
     pata=ram.paticka(up)
     return hl+f'<link rel="icon" type="image/png" href="{up}assets/favicon.png?v=6"><link rel="apple-touch-icon" href="{up}assets/favicon.png?v=6">{GTM}<style>{css}</style></head><body>{lista}{telo}{pata}<script>{skript}</script></body></html>'
 TV='index.html' if NAHLED else WEB
-hlavni=f'''<main><div class="w"><div class="uvod">{iniciala.nadpis()}
+hlavni=f'''<main><div class="w"><div class="uvod uv-t">{iniciala.nadpis()}{nejnovejsi()}
 <p class="veta">Ukažte mi <select id="co" aria-label="Formát nebo řada">{co}</select> na téma <select id="tema" aria-label="Téma">{te}</select>, co zabere <select id="cas" aria-label="Čas">{opt("","jakkoli dlouho")}{opt("10","do deseti minut")}{opt("30","do půl hodiny")}{opt("vic","víc než půl hodiny")}</select></p>
 <div class="pod"><input type="search" id="hledat" placeholder="Nebo napište slovo" aria-label="Hledat v Tvorbě"><button class="tl" id="nahoda" type="button">Nechte se překvapit</button><button class="tl" id="moje" type="button" hidden></button></div></div>
 <div class="stavv" id="vysledek" hidden aria-live="polite"><h2 id="nadpis"></h2><span id="pocet"></span><a id="studium" hidden></a><button type="button" id="zrus">Zpět na celou Tvorbu</button></div>
