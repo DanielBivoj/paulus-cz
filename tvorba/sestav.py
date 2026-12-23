@@ -136,6 +136,7 @@ def dlazdice(d):
         if pil: sty=f'--b:{pil["barva"]};--t:{"#1B130B" if svetla(pil["barva"]) else "#F2EADC"};'
     hled=' '.join([d['nazev'],d.get('perex',''),d.get('misto',''),' '.join(k['autor']+' '+k['nazev'] for k in PRA.get(d['id'],[])),d.get('kdo',''),d.get('porad',''),AUT[d['autor']],pil['nazev'] if pil else '',FO[f]['jeden'],R.get(d.get('rada'),{}).get('nazev','')]+[T[t]['nazev'] for t in d['temata']])
     at={'id':d['id'],'f':f,'r':d.get('rada',''),'m':' '.join(d['temata']),'a':d['autor'],'minut':d.get('minut',''),'d':d.get('datum',''),'p':' '.join(filter(None,['video' if d.get('yt') else '','poslech' if d.get('zvuk') else ''])),'h':hled,'v':n,'s':s,'t':v}
+    if d.get('vers'): at.update(vers='\n'.join(d['vers']),podpis=d['podpis'])
     return f'<article class="{kl} s{s}{" "+v if v else ""}" style="{sty}--s:{s}"'+''.join(f' data-{k}="{E0(str(x))}"' for k,x in at.items())+('' if n else ' hidden')+f'>{o}</article>'
 
 def strojove(d):
@@ -148,15 +149,11 @@ def strojove(d):
         if d.get('minut'): o['duration']=f"PT{d['minut']}M"
     else: o.update({'@type':'Article','headline':d['nazev'],'image':ob,'datePublished':d['datum'],'author':lide})
     return o
-MES='ledna února března dubna května června července srpna září října listopadu prosince'.split()
 def nejnovejsi():
-    # nejnovější dílo vpravo nahoře, samo podle data, ručně přes nejnovejsi.pripnout
+    # nejnovější dílo jako řádek vedle hledání, samo podle data, ručně přes nejnovejsi.pripnout
     x=[d for d in DILA if d['format'] not in('obor','zdarma') and d.get('datum') and d.get('stav')!='koncept']
     d=P.get(_p) or max(x,key=lambda d:(d['datum'],d.get('poradi',0)))
-    r_,m,den=d['datum'].split('-')
-    im=f'<span class="nej-o"><img src="assets/{otisk(d["obraz"])}" alt=""'+(f' style="object-position:{d["poloha"]}"' if d.get('poloha') else '')+'></span>' if d.get('obraz') else ''
-    st=R['un']['nazev'] if d.get('rada')=='un' else FO[d['format']]['jeden']
-    return '<div class="nej">'+pristup(d,f'{im}<span class="nej-t"><i>Nejnovější, {int(den)}. {MES[int(m)-1]}</i><b>{E(d["nazev"])}</b><i>{E(", ".join(filter(None,[st,cas(d) if d["format"]!="foto" else ""])))}</i></span>')+'</div>'
+    return '<p class="nej">Nejnovější '+pristup(d,E(d['nazev']))+'</p>'
 def svatky():
     # aktuální kolekce na vlastním podkladu nad přehledem, po datu aktualne.do zmizí
     if not AKT: return ''
@@ -214,9 +211,9 @@ def stranka(titul,popis,telo,skript='',up='',cesta='',sdileni='',obr='og-tvorba.
     pata=ram.paticka(up)
     return hl+f'<link rel="icon" type="image/png" href="{up}assets/favicon.png?v=6"><link rel="apple-touch-icon" href="{up}assets/favicon.png?v=6">{GTM}<style>{css}</style></head><body>{lista}{telo}{pata}<script>{skript}</script></body></html>'
 TV='index.html' if NAHLED else WEB
-hlavni=f'''<main><div class="w"><div class="uvod uv-t">{iniciala.nadpis()}{nejnovejsi()}
+hlavni=f'''<main><div class="w"><div class="uvod">{iniciala.nadpis()}
 <p class="veta">Ukažte mi <select id="co" aria-label="Formát nebo řada">{co}</select> na téma <select id="tema" aria-label="Téma">{te}</select>, co zabere <select id="cas" aria-label="Čas">{opt("","jakkoli dlouho")}{opt("10","do deseti minut")}{opt("30","do půl hodiny")}{opt("vic","víc než půl hodiny")}</select></p>
-<div class="pod"><input type="search" id="hledat" placeholder="Nebo napište slovo" aria-label="Hledat v Tvorbě"><button class="tl" id="nahoda" type="button">Nechte se překvapit</button><button class="tl" id="moje" type="button" hidden></button></div></div>
+<div class="pod"><input type="search" id="hledat" placeholder="Nebo napište slovo" aria-label="Hledat v Tvorbě"><button class="tl" id="nahoda" type="button">Nechte se překvapit</button><button class="tl" id="moje" type="button" hidden></button>{nejnovejsi()}</div></div>
 <div class="stavv" id="vysledek" hidden aria-live="polite"><h2 id="nadpis"></h2><span id="pocet"></span><a id="studium" hidden></a><button type="button" id="zrus">Zpět na celou Tvorbu</button></div>
 {svatky()}<div class="zed" id="zed" data-trojice='{json.dumps(TRO)}' data-souv='{SOUV}' data-kon='{KONC}'>{"" if AKT else '<h2 class="hlz vh" data-v="0">Právě doporučujeme</h2>'+dlazdice(P[HL])}<h2 class="hlz" data-v="2">Nově v Tvorbě</h2>{"".join(dlazdice(P[x]) for x in NOVE)}<h2 class="hlz" data-v="19">Náš výběr</h2>{"".join(dlazdice(P[x]) for x in VYB if x not in NOVE and x!=HL and x not in {a[0] for a in AKT})}<p class="vicv" data-v="59"><button class="tl" type="button">Ukázat celý výběr</button></p><h2 class="hlz" data-v="60">Z archivu</h2>{archiv()}{"".join(dlazdice(d) for d in DILA if d["id"] not in VYB and not any(d["id"] in t for t in TRO))}{skryte()}</div><p class="dalsi"><button class="tl" id="dalsi" type="button" hidden></button></p></div>
 <div id="dal"><section class="un"><div class="w"><div class="uh"><div><h2>Umění nesouhlasu</h2><p>Myslet samostatně. Mluvit odvážně. Nesouhlasit kultivovaně.</p></div>{VES}</div><div class="ut">{nesouhlas()}</div><p class="uz"><a href="{E0(odkaz(P["un-proc"]))}">Proč projekt vznikl, video</a><a href="https://www.umeninesouhlasu.cz/">Celý projekt na umeninesouhlasu.cz</a></p></div></section>
