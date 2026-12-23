@@ -127,6 +127,10 @@
   "pribehy": {
    "nazev": "Příběhy PAULUS",
    "ukazte": ""
+  },
+  "moudri": {
+   "nazev": "Slova moudrých",
+   "ukazte": "Slova moudrých"
   }
  },
  "vyber": [
@@ -1266,7 +1270,8 @@
    "obraz": "v-kabir.webp",
    "alt": "Kabír na indické malbě",
    "poloha": "50% 25%",
-   "slova": "bůh boha duše duch láska lásky milenec milovaný guru mistr smrt život vysvobození pouta mysl pýcha hněv chtivost vášně tělo zahrada lotos brahma brahman mája nekonečno vesmír hinduisté muslimové kasta kněz bojovník svatyně katedrála synagoga pravda touha strach smutek pochybnosti světlo hudba védy avatar oddanost hledání básník mystik labuť měsíc slunce prázdnota"
+   "slova": "bůh boha duše duch láska lásky milenec milovaný guru mistr smrt život vysvobození pouta mysl pýcha hněv chtivost vášně tělo zahrada lotos brahma brahman mája nekonečno vesmír hinduisté muslimové kasta kněz bojovník svatyně katedrála synagoga pravda touha strach smutek pochybnosti světlo hudba védy avatar oddanost hledání básník mystik labuť měsíc slunce prázdnota",
+   "rada": "moudri"
   },
   {
    "id": "joga-zklidneni",
@@ -1335,6 +1340,657 @@
     "minut": 20
    },
    "slova": "svoboda vůle vědomí nevědomí stín osobnost persona maska role Jung rodiče výchova dětství autorita poslušnost hranice partner vztahy strach přijetí emoce trauma vzpomínky paměť reakce vzorce naprogramování meditace kontemplace energie potlačení práce se stínem rozhodování sebeobraz"
+  },
+  {
+   "id": "astavakra-1",
+   "nazev": "Aštavakra Gíta, 1. až 4. část",
+   "format": "video",
+   "rada": "moudri",
+   "autor": "daniel",
+   "temata": [
+    "joga",
+    "tradice",
+    "krasa"
+   ],
+   "datum": "2023-10-06",
+   "minut": 24,
+   "perex": "Rozhovor mudrce Aštavakry s králem Džanakou o tom, kdo skutečně jsme.",
+   "yt": "NH-iTc-tWrQ",
+   "text": [
+    "Aštavakra Gíta je dialog mudrce Aštavakry a krále Džanaky o povaze Já a skutečnosti. Patří k textům neduální filosofie advaita védánty. Je méně známá než Bhagavadgíta, ale přímější.",
+    "První čtyři části v češtině."
+   ],
+   "obraz": "v-astavakra-1.webp",
+   "alt": "Indický asketa s růžencem na staré malbě",
+   "poloha": "50% 25%",
+   "slova": "astavakra ashtavakra gita džanaka advaita védánta nedualita átman já svědek osvobození iluze vědomí osvícení mudrc"
+  },
+  {
+   "id": "astavakra-2",
+   "nazev": "Aštavakra Gíta, 5. až 8. část",
+   "format": "video",
+   "rada": "moudri",
+   "autor": "daniel",
+   "temata": [
+    "joga",
+    "tradice",
+    "krasa"
+   ],
+   "datum": "2023-10-10",
+   "minut": 18,
+   "perex": "Pokračování rozhovoru o Já, svobodě a připoutanosti.",
+   "yt": "ZYik4KJUUwo",
+   "text": [
+    "Druhý díl přednesu Aštavakra Gíty v češtině. Mudrc Aštavakra v něm dál mluví s králem Džanakou o tom, co člověka poutá a co ho osvobozuje."
+   ],
+   "obraz": "v-astavakra-2.webp",
+   "alt": "Indický asketa s růžencem na staré malbě",
+   "poloha": "50% 25%",
+   "slova": "astavakra ashtavakra gita džanaka advaita védánta nedualita átman já připoutanost pouto osvobození vědomí osvícení mudrc"
+  },
+  {
+   "id": "astavakra-3",
+   "nazev": "Aštavakra Gíta, sto veršů o osvobozeném člověku",
+   "format": "video",
+   "rada": "moudri",
+   "autor": "daniel",
+   "temata": [
+    "joga",
+    "tradice",
+    "krasa"
+   ],
+   "datum": "2026-04-13",
+   "minut": 38,
+   "perex": "Jak moudrý člověk jedná, když už pro sebe nic nehledá.",
+   "yt": "fglrly146R4",
+   "text": [
+    "Verše 177 až 276 jsou nejdelší částí celého textu. Aštavakra v nich popisuje, co přichází po osvobození. Jak se moudrý pohybuje světem bez osobního záměru a proč jeho mysl nepotřebuje ani soustředění, ani rozptýlení.",
+    "Přednes v češtině."
+   ],
+   "obraz": "v-astavakra-3.webp",
+   "alt": "Daniel Paulus",
+   "poloha": "50% 25%",
+   "slova": "astavakra ashtavakra gita advaita védánta nedualita osvobození moudrý mudrc klid jednání mysl vědomí osvícení zpěv"
+  },
+  {
+   "id": "astavakra-vyklad",
+   "nazev": "Aštavakra Gíta a radikální osvícení",
+   "format": "video",
+   "rada": "moudri",
+   "autor": "daniel",
+   "temata": [
+    "joga",
+    "tradice",
+    "smysl",
+    "krasa"
+   ],
+   "datum": "2025-09-03",
+   "minut": 27,
+   "perex": "V čem se liší od Bhagavadgíty a proč může snaha o osvícení překážet.",
+   "yt": "FqE_lEL_llM",
+   "text": [
+    "Kršna v Bhagavadgítě mluví o cestě a postupném poznávání. Aštavakra říká, že už osvícení jste. Vysvětluju, v čem se oba texty liší a proč se Aštavakra Gíta málokdy vyučuje bez přípravy.",
+    "Mluvím i o pastech, do kterých se dá s takovým textem spadnout, hlavně o nihilismu a duchovním egu."
+   ],
+   "obraz": "v-astavakra-vyklad.webp",
+   "alt": "Daniel Paulus v pracovně",
+   "poloha": "50% 25%",
+   "slova": "astavakra ashtavakra gita bhagavadgita kršna osvícení úsilí snaha paradox nihilismus ego guru sebedotazování nedualita"
+  },
+  {
+   "id": "kolik-zivotu",
+   "nazev": "Kolik životů jsme už prožili?",
+   "format": "video",
+   "rada": "moudri",
+   "autor": "daniel",
+   "temata": [
+    "smysl",
+    "tradice",
+    "krasa"
+   ],
+   "datum": "2025-08-20",
+   "minut": 6,
+   "perex": "Krátké rozjímání o koloběhu životů a o tom, jak prožíváme ten současný.",
+   "yt": "u7aQsSEmhQA",
+   "text": [
+    "Hinduistické tradice mluví o milionech zrození. Zajímá mě ale hlavně to, jak vědomě prožíváme život, který máme teď."
+   ],
+   "obraz": "v-kolik-zivotu.webp",
+   "alt": "Mořské vlny z výšky",
+   "poloha": "50% 25%",
+   "slova": "reinkarnace zrození převtělování inkarnace koloběh karma smrt život tantra buddhismus zen grál hrdina vědomí"
+  },
+  {
+   "id": "johnson-nevedomi",
+   "nazev": "Probuzení do nevědomí",
+   "format": "video",
+   "rada": "moudri",
+   "autor": "daniel",
+   "temata": [
+    "stin",
+    "dospivani",
+    "krasa"
+   ],
+   "datum": "2024-08-12",
+   "minut": 24,
+   "perex": "Jungiánský analytik Robert A. Johnson o tom, jak navázat spojení s vlastním nevědomím.",
+   "yt": "IMss3wIievE",
+   "text": [
+    "Robert A. Johnson napsal knihu Vnitřní práce, ze které tahle ukázka pochází. Popisuje v ní, jak navázat spojení mezi vědomím a nevědomím a proč se bez toho neobejde individuace."
+   ],
+   "obraz": "v-johnson-nevedomi.webp",
+   "alt": "Robert A. Johnson",
+   "poloha": "50% 25%",
+   "slova": "robert johnson jung nevědomí vnitřní práce individuace sny aktivní imaginace symbol archetyp stín komplex úzkost"
+  },
+  {
+   "id": "tantra-synteza",
+   "nazev": "Tantra, velká duchovní syntéza",
+   "format": "video",
+   "rada": "moudri",
+   "autor": "daniel",
+   "temata": [
+    "joga",
+    "tradice",
+    "krasa"
+   ],
+   "datum": "2024-07-16",
+   "minut": 5,
+   "perex": "Co k tantře patří a proč ji nejde zúžit na sexuální techniku.",
+   "yt": "qPbRHQ_8y-0",
+   "text": [
+    "Na Západě se z tantry často stala jen sexuální technika. Tradiční tantra zahrnuje rituál, meditaci, mantru i disciplínu těla a mysli a vyžaduje dlouhodobou praxi."
+   ],
+   "obraz": "v-tantra-synteza.webp",
+   "alt": "Tvář se zavřenýma očima, světlo na čele",
+   "poloha": "50% 25%",
+   "slova": "tantra sex sexualita rituál mantra meditace disciplína šakti šiva tělo energie syntéza"
+  },
+  {
+   "id": "durga",
+   "nazev": "Durga a démon Mahišásura",
+   "format": "video",
+   "rada": "moudri",
+   "autor": "daniel",
+   "temata": [
+    "myty",
+    "tradice",
+    "krasa"
+   ],
+   "datum": "2024-02-05",
+   "minut": 17,
+   "perex": "Třetí kapitola Déví Mahátmjam s výkladem veršů.",
+   "yt": "cXszJyZ3pY8",
+   "text": [
+    "Déví Mahátmjam, Sláva Bohyně, vypráví o bitvě mezi dobrem a zlem. Bohyně Durga v ní stojí proti démonu Mahišásurovi. Nejvyšší skutečnost má v tomto textu ženskou podobu.",
+    "Ukázka obsahuje třetí kapitolu a její interpretaci."
+   ],
+   "obraz": "v-durga.webp",
+   "alt": "Bohyně Durga se lvy",
+   "poloha": "50% 40%",
+   "slova": "durga déví bohyně mahišásura démon bitva dobro zlo šakti ženství hinduismus lev síla hněv"
+  },
+  {
+   "id": "kabir-bhakti",
+   "nazev": "Kabír a extatická bhakti jóga",
+   "format": "video",
+   "rada": "moudri",
+   "autor": "daniel",
+   "temata": [
+    "joga",
+    "tradice",
+    "krasa"
+   ],
+   "datum": "2023-12-06",
+   "minut": 39,
+   "perex": "Kdo byl Kabír a jak se u něj potkává bhakti jóga se súfismem.",
+   "yt": "kZQ3GmwhVCM",
+   "text": [
+    "Kabír byl mystik a básník spojený s hinduistickou bhakti jógou i s islámským súfismem. Vycházím z předmluvy ke sbírce jeho extatických básní, které přeložil Robert Bly, a přidávám vlastní interpretaci."
+   ],
+   "obraz": "v-kabir-bhakti.webp",
+   "alt": "Kabír na ilustraci",
+   "poloha": "50% 25%",
+   "slova": "kabír bhakti oddanost láska bůh súfismus islám hinduismus robert bly báseň básně mystik extáze"
+  },
+  {
+   "id": "prace-se-stinem-video",
+   "nazev": "Práce se stínem",
+   "format": "video",
+   "rada": "moudri",
+   "autor": "daniel",
+   "temata": [
+    "stin",
+    "krasa"
+   ],
+   "datum": "2023-03-14",
+   "minut": 23,
+   "perex": "Co je stín, kdy se projevuje a jak se s ním dá pracovat.",
+   "yt": "2ZwFGYmUGZU",
+   "text": [
+    "Vysvětluju, co je stín, jak a kdy se projevuje a co znamená ho integrovat. Mluvím i o tom, jak se stínem pracujeme v józe."
+   ],
+   "obraz": "v-prace-se-stinem-video.webp",
+   "alt": "Muž a jeho velký stín na zdi",
+   "poloha": "50% 25%",
+   "slova": "stín jung integrace projekce hněv agrese úzkost dary celistvost archetyp nevědomí"
+  },
+  {
+   "id": "archetypy-symboly",
+   "nazev": "Archetypy a symboly, řeč duše",
+   "format": "video",
+   "rada": "moudri",
+   "autor": "daniel",
+   "temata": [
+    "myty",
+    "stin",
+    "krasa"
+   ],
+   "datum": "2023-02-23",
+   "minut": 27,
+   "perex": "Slova C. G. Junga doprovázená obrazy, které sám namaloval.",
+   "yt": "fseFtUHSgtY",
+   "text": [
+    "C. G. Jung o archetypech a symbolech. Obrazy ve videu maloval sám Jung, najdete je například v Červené knize."
+   ],
+   "obraz": "v-archetypy-symboly.webp",
+   "alt": "Čtyři archetypální postavy",
+   "poloha": "50% 25%",
+   "slova": "jung archetyp archetypy symbol symboly duše červená kniha obraz nevědomí sen mýtus individuace"
+  },
+  {
+   "id": "jung-valka",
+   "nazev": "Zažijeme třetí světovou válku?",
+   "format": "video",
+   "rada": "moudri",
+   "autor": "daniel",
+   "temata": [
+    "spolecnost",
+    "odpovednost",
+    "krasa"
+   ],
+   "datum": "2023-02-02",
+   "minut": 24,
+   "perex": "Jungova odpověď z doby studené války.",
+   "yt": "WtwJ9RxQJCk",
+   "text": [
+    "Otázka padla kolem roku 1954 na setkání Psychologického klubu. Jungovu odpověď zaznamenala jeho studentka Barbara Hannahová. Podle Junga záleží na tom, kolik lidí v sobě unese napětí protikladů."
+   ],
+   "obraz": "v-jung-valka.webp",
+   "alt": "Člověk před městem pod temným mračnem",
+   "poloha": "50% 25%",
+   "slova": "jung válka světová atomová studená hannahová protiklady napětí civilizace strach společnost katastrofa"
+  },
+  {
+   "id": "mandukja",
+   "nazev": "Mandukja upanišad",
+   "format": "video",
+   "rada": "moudri",
+   "autor": "daniel",
+   "temata": [
+    "joga",
+    "tradice",
+    "krasa"
+   ],
+   "datum": "2022-12-01",
+   "minut": 5,
+   "perex": "Dvanáct veršů o slabice Óm a čtyřech stavech vědomí.",
+   "yt": "q0SqYv9BL2c",
+   "text": [
+    "Mandukja je nejkratší z hlavních upanišad. Ve dvanácti verších mluví o slabice Óm, o čtyřech stavech vědomí a o povaze Já."
+   ],
+   "obraz": "v-mandukja.webp",
+   "alt": "Lampa a barevná světla",
+   "poloha": "50% 25%",
+   "slova": "mandukja upanišad upanišady óm aum mantra vědomí bdění sen spánek turíja átman brahman védy"
+  },
+  {
+   "id": "amritananda",
+   "nazev": "Sri Amritananda Natha Saraswati",
+   "format": "video",
+   "rada": "moudri",
+   "autor": "daniel",
+   "temata": [
+    "joga",
+    "tradice",
+    "krasa"
+   ],
+   "datum": "2022-10-11",
+   "minut": 13,
+   "perex": "Slova k rozjímání a meditaci od učitele tradice Šrí Vidja.",
+   "yt": "31no-zoKXD0",
+   "text": [
+    "Texty, ke kterým se dá vracet při rozjímání a meditaci."
+   ],
+   "obraz": "v-amritananda.webp",
+   "alt": "Vlčí mák",
+   "poloha": "50% 25%",
+   "slova": "amritananda šrí vidja srividya tantra meditace rozjímání guru báseň láska bohyně"
+  },
+  {
+   "id": "rumi",
+   "nazev": "Rúmí",
+   "format": "video",
+   "rada": "moudri",
+   "autor": "daniel",
+   "temata": [
+    "tradice",
+    "smysl",
+    "krasa"
+   ],
+   "datum": "2022-09-28",
+   "minut": 11,
+   "perex": "Verše perského básníka a učitele súfismu ze 13. století.",
+   "yt": "bz2F-oYRvfU",
+   "text": [
+    "Džaláluddín Balchí Rúmí byl perský básník, právník, teolog a učitel súfismu."
+   ],
+   "obraz": "v-rumi.webp",
+   "alt": "Sedící postava mezi květy",
+   "poloha": "50% 25%",
+   "slova": "rúmí rumi súfismus sufi perský básník báseň básně láska bůh mystik islám duše vesmír"
+  },
+  {
+   "id": "nisargadatta",
+   "nazev": "Nisargadatta Maharadž",
+   "format": "video",
+   "rada": "moudri",
+   "autor": "daniel",
+   "temata": [
+    "joga",
+    "tradice",
+    "krasa"
+   ],
+   "datum": "2022-07-26",
+   "minut": 13,
+   "perex": "Slova indického učitele neduality.",
+   "yt": "mC87kWSqSRo",
+   "text": [
+    "Nisargadatta Maharadž byl indický učitel advaity a patřil do linie Inčagiri sampradája."
+   ],
+   "obraz": "v-nisargadatta.webp",
+   "alt": "Nisargadatta Maharadž",
+   "poloha": "50% 25%",
+   "slova": "nisargadatta maharaj advaita védánta nedualita guru já jsem vědomí mysl svědek pravda"
+  },
+  {
+   "id": "gibran",
+   "nazev": "Khalil Gibran",
+   "format": "video",
+   "rada": "moudri",
+   "autor": "daniel",
+   "temata": [
+    "smysl",
+    "vztahy",
+    "krasa"
+   ],
+   "datum": "2022-07-06",
+   "minut": 9,
+   "perex": "Slova libanonského básníka k rozjímání.",
+   "yt": "IhlkNU0Ot1Y",
+   "text": [
+    "První díl řady, ve které čtu slova mystiků, mudrců a básníků jako námět k rozjímání."
+   ],
+   "obraz": "v-gibran.webp",
+   "alt": "Khalil Gibran",
+   "poloha": "50% 25%",
+   "slova": "gibran chalíl džibrán prorok básník báseň libanon láska rozjímání mystik"
+  },
+  {
+   "id": "progresstalk",
+   "nazev": "Být sám sebou může být jen další role",
+   "format": "rozhovor",
+   "autor": "daniel",
+   "temata": [
+    "stin",
+    "dospivani",
+    "smysl"
+   ],
+   "datum": "2026-10-28",
+   "minut": 54,
+   "perex": "O rolích, egu a chvíli, kdy další vítězství už nestačí.",
+   "yt": "wV4aR2UI0bs",
+   "text": [
+    "Kdo jsme, když odložíme role, které hrajeme v práci, doma nebo před ostatními? S Davidem Doušou jsme mluvili o egu a společenských maskách, o tom, co nám napovídají naše reakce na druhé, a o cestě hrdiny."
+   ],
+   "obraz": "v-progresstalk.webp",
+   "alt": "Daniel Paulus",
+   "poloha": "50% 25%",
+   "slova": "progresstalk david douša persona maska masky role autenticita ego hrdina výkon archetyp jung",
+   "porad": "progresstalk",
+   "kdo": "Daniel Paulus a David Douša"
+  },
+  {
+   "id": "klenoty-zivota",
+   "nazev": "Nástroje pro rozvoj vědomí napříč civilizacemi",
+   "format": "rozhovor",
+   "autor": "daniel",
+   "temata": [
+    "joga",
+    "tradice",
+    "stin"
+   ],
+   "datum": "2026-10-02",
+   "minut": 69,
+   "perex": "O Jungově hlubinné psychologii a tantrické tradici.",
+   "yt": "C20e1BT9ylA",
+   "text": [
+    "Každá civilizace si vytvořila vlastní nástroje pro rozvoj vědomí. Mluvíme o hlubinné psychologii C. G. Junga, o tantře v každodenním životě a o tom, jestli jsou tělo a svět vězení."
+   ],
+   "obraz": "v-klenoty-zivota.webp",
+   "alt": "Daniel Paulus",
+   "poloha": "50% 25%",
+   "slova": "klenoty života svobodná televize tantra jung vědomí civilizace tradice tělo iluze cykly bezpečí svoboda",
+   "porad": "Klenoty života",
+   "kdo": "Daniel Paulus"
+  },
+  {
+   "id": "firstclass",
+   "nazev": "Co vám tělo říká, když ignorujete duši?",
+   "format": "rozhovor",
+   "autor": "daniel",
+   "temata": [
+    "stin",
+    "smysl",
+    "dospivani"
+   ],
+   "datum": "2026-09-16",
+   "minut": 25,
+   "perex": "Proč se vnitřní prázdnota často ozve, když jsme zdánlivě na vrcholu.",
+   "yt": "qAh4DyWDGoA",
+   "text": [
+    "V první polovině života sázíme na výkon a budujeme si pozici. Ve středním věku to najednou přestává stačit. Mluvíme o krizi, o projekcích ve vztazích a o odpovědnosti za vlastní život.",
+    "Celý rozhovor je na firstclass.cz."
+   ],
+   "obraz": "v-firstclass.webp",
+   "alt": "Daniel Paulus u mikrofonu",
+   "poloha": "50% 25%",
+   "slova": "firstclass first class pavel mirovský střední věk krize vyhoření prázdnota projekce anima animus závislost disciplína výkon podnikání",
+   "porad": "FirstClass",
+   "kdo": "Daniel Paulus a Pavel Mirovský"
+  },
+  {
+   "id": "fitness007",
+   "nazev": "Šest chutí, jeden talíř",
+   "format": "rozhovor",
+   "autor": "kristyna",
+   "temata": [
+    "telo"
+   ],
+   "datum": "2026-07-13",
+   "minut": 80,
+   "perex": "Kristýna o dóšách, denním rytmu a šesti chutích.",
+   "yt": "X-inpkglXmM",
+   "text": [
+    "Kristýna vysvětluje, co jsou dóši a proč na jejich určení nestačí internetový test. Mluví o ranním rytmu, spánku a o tom, proč má být největší jídlo v poledne."
+   ],
+   "obraz": "v-fitness007.webp",
+   "alt": "Kristýna Paulus",
+   "poloha": "50% 40%",
+   "slova": "fitness007 ajurvéda dóša kapha pitta váta chutě jídlo strava spánek kortizol vyhoření maso ašvaganda rytmus cukr tuk",
+   "porad": "Fitness007",
+   "kdo": "Kristýna Paulus"
+  },
+  {
+   "id": "integrace-temnoty",
+   "nazev": "Integrace temnoty jako cesta k individuaci",
+   "format": "rozhovor",
+   "autor": "daniel",
+   "temata": [
+    "stin",
+    "dospivani"
+   ],
+   "datum": "2026-04-15",
+   "minut": 103,
+   "perex": "Dlouhý rozhovor s Jaroslavem Grünwaldem.",
+   "yt": "Y2fmn2X_IXE",
+   "text": [
+    "V pořadu Skutečný život mluvíme o stínu a o jeho místě v procesu individuace."
+   ],
+   "obraz": "v-integrace-temnoty.webp",
+   "alt": "Daniel Paulus",
+   "poloha": "50% 25%",
+   "slova": "jaroslav grünwald grunwald skutečný život stín temnota individuace jung integrace zlo",
+   "porad": "Skutečný život",
+   "kdo": "Daniel Paulus a Jaroslav Grünwald"
+  },
+  {
+   "id": "universum-uzdraveni",
+   "nazev": "Společnost se uzdraví skrze jednotlivce",
+   "format": "rozhovor",
+   "autor": "daniel",
+   "temata": [
+    "spolecnost",
+    "odpovednost"
+   ],
+   "datum": "2025-08-23",
+   "minut": 34,
+   "perex": "Proč změnu nepřinese spasitel ani další ideologie.",
+   "yt": "HtGK57_zA-0",
+   "text": [
+    "Společnost se podle mě uzdraví skrze uzdravení jednotlivých lidí. Vidím v tom naději, protože to neznamená přijmout jinou ideologii. Znamená to uvědomit si sám sebe."
+   ],
+   "obraz": "v-universum-uzdraveni.webp",
+   "alt": "Daniel Paulus",
+   "poloha": "50% 25%",
+   "slova": "rádio universum martina kociánová společnost ideologie individuace jednotlivec dav masa spasitel naděje",
+   "porad": "Rádio Universum",
+   "kdo": "Daniel Paulus a Martina Kociánová"
+  },
+  {
+   "id": "universum-deset-minut",
+   "nazev": "Deset minut denně v klidu sám se sebou",
+   "format": "rozhovor",
+   "autor": "daniel",
+   "temata": [
+    "joga",
+    "spolecnost"
+   ],
+   "datum": "2024-09-28",
+   "minut": 35,
+   "perex": "Co se stane, když přesměrujeme pozornost dovnitř.",
+   "yt": "QcPNrYFUHwg",
+   "text": [
+    "Uspokojení hledáme hlavně ve vnějším světě a skrze smysly. Mluvíme o tom, co přinese obyčejných deset minut denně bez vnějších vjemů."
+   ],
+   "obraz": "v-universum-deset-minut.webp",
+   "alt": "Daniel Paulus se zavřenýma očima",
+   "poloha": "50% 25%",
+   "slova": "rádio universum martina kociánová klid ticho meditace pozornost smysly emoce extrovert samota",
+   "porad": "Rádio Universum",
+   "kdo": "Daniel Paulus a Martina Kociánová"
+  },
+  {
+   "id": "universum-zmena",
+   "nazev": "Civilizační změna nastane rychle",
+   "format": "rozhovor",
+   "autor": "daniel",
+   "temata": [
+    "spolecnost",
+    "odpovednost"
+   ],
+   "datum": "2024-09-21",
+   "minut": 33,
+   "perex": "Jak jí projít bezpečněji než v minulosti.",
+   "yt": "1r6aFnzZ8qo",
+   "text": [
+    "Mluvíme o proměně západního světa, o svobodě a o tom, co s tím může dělat jednotlivý člověk."
+   ],
+   "obraz": "v-universum-zmena.webp",
+   "alt": "Daniel Paulus",
+   "poloha": "50% 25%",
+   "slova": "rádio universum martina kociánová civilizace změna krize svoboda stát západ společnost",
+   "porad": "Rádio Universum",
+   "kdo": "Daniel Paulus a Martina Kociánová"
+  },
+  {
+   "id": "nastav-dusi",
+   "nazev": "Čas na podložce je jen začátek",
+   "format": "rozhovor",
+   "autor": "spolu",
+   "temata": [
+    "joga",
+    "vztahy"
+   ],
+   "datum": "2021-06-24",
+   "minut": 82,
+   "perex": "O józe, která nekončí cvičením.",
+   "yt": "A6pfFevLb0g",
+   "text": [
+    "Jóga se často zaměňuje za cvičení nebo protažení. S Veronikou Bernard mluvíme o tom, co dalšího k ní patří."
+   ],
+   "obraz": "v-nastav-dusi.webp",
+   "alt": "Kristýna a Daniel Paulusovi",
+   "poloha": "50% 25%",
+   "slova": "nastav duši veronika bernard jóga cvičení ásána manželé rodina učitel",
+   "porad": "Nastav duši",
+   "kdo": "Kristýna a Daniel Paulusovi"
+  },
+  {
+   "id": "radiozurnal",
+   "nazev": "Bez osobní praxe učitel není učitel",
+   "format": "rozhovor",
+   "autor": "spolu",
+   "temata": [
+    "joga"
+   ],
+   "datum": "2020-02-04",
+   "minut": 31,
+   "perex": "O trpělivosti, mantře a pobytu v Kostarice.",
+   "yt": "7dYLsL_Toy0",
+   "text": [
+    "Vladimír Kroc se nás ptal, co je mantra, jak se praktikuje jóga a co jsme si odvezli z pobytu v Kostarice. Kristýna mluví i o tom, proč chceme mít věci hned."
+   ],
+   "obraz": "v-radiozurnal.webp",
+   "alt": "Kristýna a Daniel Paulusovi",
+   "poloha": "50% 25%",
+   "slova": "radiožurnál rozhlas vladimír kroc mantra učitel praxe trpělivost kostarika retreat",
+   "porad": "Radiožurnál",
+   "kdo": "Kristýna a Daniel Paulusovi a Vladimír Kroc"
+  },
+  {
+   "id": "fitness007-joga",
+   "nazev": "Jóga pro lidi z posilovny",
+   "format": "rozhovor",
+   "autor": "kristyna",
+   "porad": "Fitness007",
+   "kdo": "Kristýna Paulus",
+   "temata": [
+    "telo",
+    "joga"
+   ],
+   "datum": "2026-12-14",
+   "minut": 76,
+   "perex": "Nahradí jóga kardio, dá se s ní zhubnout a jak ji spojit se silovým tréninkem?",
+   "yt": "4EmqhRqBvx0",
+   "text": [
+    "Kristýna vysvětluje, že ásánová praxe je jen jedna část jógy. Mluví o tom, proč se bez silných svalů kolem páteře v pozicích neudržíte, jak po třicítce spojit silový trénink s jógou a co jóga zvládne a co už ne.",
+    "Na konci si můžete vyzkoušet dechovou techniku na uklidnění."
+   ],
+   "obraz": "v-fitness007-joga.webp",
+   "alt": "Kristýna Paulus v rozhovoru pro Fitness007",
+   "poloha": "50% 50%",
+   "slova": "fitness007 posilovna silový trénink svaly páteř kardio hubnutí bílkoviny těhotenství hot jóga pozdrav slunci hatha dech dechová technika úzkost deprese muži ženy směny držení těla ásána"
   }
  ],
  "zacit": {
@@ -1408,6 +2064,16 @@
     "co-je-krija",
     "anima-animus",
     "novoluni-kozoroh"
+   ],
+   [
+    "rumi",
+    "durga",
+    "johnson-nevedomi"
+   ],
+   [
+    "progresstalk",
+    "fitness007",
+    "radiozurnal"
    ]
   ]
  },

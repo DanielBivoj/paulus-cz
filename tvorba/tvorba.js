@@ -27,11 +27,12 @@ function skore(d,h){var v=0,ok=(bez(h).match(/[a-z0-9]+/g)||[]).every(function(s
 function nacti(){if(nacti.x)return;nacti.x=1;var s=document.createElement('script');s.src='hledani.js';s.onload=function(){R=window.TVORBA_SLOVA;if($('hledat').value.trim())kresli()};document.body.appendChild(s)}
 $('hledat').addEventListener('focus',nacti)
 function deleni(n){var r=[],k=0;while(n>0){if(n===1){r.push(12);n=0}else if(n===2||n===4||k%2===0&&n!==3){r.push.apply(r,k%4===0?[7,5]:[5,7]);n-=2}else{r.push(4,4,4);n-=3}k++}return r}
-function kresli(posun){var f=pole(),akt=f.co||f.tema||f.cas||f.h||f.lib,k;
+var LIM=24,lim=LIM;function kresli(posun,dal){if(!dal)lim=LIM;var zb=0;var f=pole(),akt=f.co||f.tema||f.cas||f.h||f.lib,k;
  if(!akt){D.forEach(function(d){d.hidden=V.indexOf(d)<0});V.forEach(function(d){d.hidden=false;if(d.dataset.s)sirka(d,d.dataset.s,d.dataset.t);zed.appendChild(d)})}
- else{q('.hlz',zed).forEach(function(d){d.hidden=true});k=D.filter(function(d){var o=!!sedi(d,f);d.hidden=!o;return o}).sort(function(a,b){return f.h&&skore(b,f.h)-skore(a,f.h)||(a.dataset.d<b.dataset.d?1:-1)});if(f.h){var si=k.filter(function(d){return skore(d,f.h)>=10}).length;if(si>=6)k=k.filter(function(d){var o=skore(d,f.h)>=10;d.hidden=!o;return o})}var s=deleni(k.length);k.forEach(function(d,i){sirka(d,s[i],s[i]===12&&d.dataset.f==='foto'?'pruh':'');zed.appendChild(d)});
-  var n=k.length,o=$('tema').selectedOptions[0];$('nadpis').textContent=f.lib?'Co se mi líbí':f.tema?vel(o.textContent):f.h?'Hledání: '+f.h:f.co?vel($('co').selectedOptions[0].textContent):'Vybráno';$('pocet').textContent=n?n+(n===1?' výsledek':n<5?' výsledky':' výsledků'):'V téhle kombinaci zatím nic není.';
+ else{q('.hlz',zed).forEach(function(d){d.hidden=true});k=D.filter(function(d){var o=!!sedi(d,f);d.hidden=!o;return o}).sort(function(a,b){return f.h&&skore(b,f.h)-skore(a,f.h)||(a.dataset.d<b.dataset.d?1:-1)});if(f.h){var si=k.filter(function(d){return skore(d,f.h)>=10}).length;if(si>=6)k=k.filter(function(d){var o=skore(d,f.h)>=10;d.hidden=!o;return o})}var n0=k.length,uk=n0>lim+3?k.slice(0,lim):k;zb=n0-uk.length;k.slice(uk.length).forEach(function(d){d.hidden=true});var s=deleni(uk.length);uk.forEach(function(d,i){sirka(d,s[i],s[i]===12&&d.dataset.f==='foto'?'pruh':'');zed.appendChild(d)});
+  var n=n0,o=$('tema').selectedOptions[0];$('nadpis').textContent=f.lib?'Co se mi líbí':f.tema?vel(o.textContent):f.h?'Hledání: '+f.h:f.co?vel($('co').selectedOptions[0].textContent):'Vybráno';$('pocet').textContent=n?n+(n===1?' výsledek':n<5?' výsledky':' výsledků'):'V téhle kombinaci zatím nic není.';
   var st=$('studium');st.hidden=!(f.tema&&o.dataset.u);if(!st.hidden){st.href=o.dataset.u;st.textContent=o.dataset.x}}
+ var b=$('dalsi');b.hidden=!zb;b.textContent='Ukázat dalších '+zb;
  $('vysledek').hidden=!akt;$('dal').hidden=!!akt;
  try{var p=new URLSearchParams();Object.keys(f).forEach(function(i){if(f[i])p.set(i,f[i])});history.replaceState(null,'',akt?'#'+p:location.pathname+location.search)}catch(e){}
  if(posun)$('vysledek').scrollIntoView({block:'start'})}
@@ -39,7 +40,7 @@ function kresli(posun){var f=pole(),akt=f.co||f.tema||f.cas||f.h||f.lib,k;
 ['co','tema','cas'].forEach(function(i){$(i).onchange=function(){kresli()}});
 var c;$('hledat').oninput=function(){clearTimeout(c);c=setTimeout(kresli,140)};
 function zrus(){lib='';['co','tema','cas','hledat'].forEach(function(i){$(i).value=''})}
-$('zrus').onclick=function(){zrus();kresli();$('co').focus()};
+$('dalsi').onclick=function(){lim=999;kresli(0,1)};$('zrus').onclick=function(){zrus();kresli();$('co').focus()};
 var G=D.filter(function(d){return d.dataset.f==='foto'}),g=0;function gal(k){g=(k+G.length)%G.length;var d=G[g],i=d.querySelector('img');$('gi').src=i.getAttribute('src');$('gi').alt=i.alt;$('gp').innerHTML='<span></span><small></small>';var px=d.querySelector('.px');$('gp').firstChild.textContent=d.querySelector('h3').textContent;$('gp').lastChild.textContent=(px?px.textContent+' ':'')+d.querySelector('.mi').textContent+'. Foto Daniel Paulus'}
 function otevri(id){G.forEach(function(d,k){if(d.dataset.id===id)gal(k)});if($('nh').open)$('nh').close();$('dg').showModal()}
 $('gz').onclick=function(){gal(g-1)};$('gd').onclick=function(){gal(g+1)};$('gx').onclick=function(){$('dg').close()};

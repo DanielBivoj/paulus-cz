@@ -11,6 +11,7 @@ E=lambda t: re.sub(r'(?<![\w&])([aikosuvzAIKOSUVZ]) ', '\\1\u00a0', E0(t))
 NAHLED='--nahled' in sys.argv
 K=json.load(open('dila.json',encoding='utf-8')); T,FO,R=K['temata'],K['formaty'],K['rady']
 OT='vase-otazky.html' if NAHLED else 'vase-otazky/'
+vlastni=lambda d: bool(d.get('yt') and d.get('text') and not d.get('url'))  # má stránku video/<id>/
 AUT={'daniel':'Daniel','kristyna':'Kristýna','spolu':'Daniel a Kristýna'}
 chyby=[]; videl=set()
 for d in K['dila']:
@@ -24,7 +25,7 @@ for d in K['dila']:
     if d.get('format')=='esej' and d.get('rada')!='un' and d.get('pilir') not in K['pilire']: chyby.append(f'{i}: esej potřebuje pilir ('+', '.join(K['pilire'])+')')
     if d.get('rada') and d['rada'] not in R: chyby.append(f'{i}: neznámá řada')
     chyby+=[f'{i}: neznámé téma {t}' for t in d.get('temata',[]) if t not in T]
-    if not d.get('url') and d.get('format') not in('foto','video'): chyby.append(f'{i}: chybí url')
+    if not d.get('url') and d.get('format') not in('foto','video') and not vlastni(d): chyby.append(f'{i}: chybí url')
     for o in [d.get('obraz')]:
         if o and not os.path.exists('assets/'+o): chyby.append(f'{i}: chybí obrázek assets/{o}')
 for x in K['hlavni']+[x for t in K['archiv']['trojice'] for x in t]+[x for k in K['knihovna'] for x in k['dila']]+[v[0] for v in K['vyber']]+[x for k in K['kolekce'] for x in k['dila']]:
@@ -56,12 +57,12 @@ def cas(d):
     if m>=60: return f'{m//60}\u00a0h\u00a0{m%60}\u00a0min'
     return f'{m}\u00a0min'
 def odkaz(d,up=''):
-    if d['format']=='video': return f"{up}video-{d['id']}.html" if NAHLED else f"{up}video/{d['id']}/"
+    if vlastni(d): return f"{up}video-{d['id']}.html" if NAHLED else f"{up}video/{d['id']}/"
     return (NAHLED and d.get('nahled')) or d.get('url')
 WEB='https://cz.paulus.yoga/tvorba/'
 def sdil(d):
     if d['format']=='foto': return WEB+'#foto='+d['id']
-    if d['format']=='video': return WEB+f"video/{d['id']}/"
+    if vlastni(d): return WEB+f"video/{d['id']}/"
     return d['url']
 def pristup(d,obsah,up=''):
     if d['format']=='foto': return f'<button type="button" data-galerie="{d["id"]}">{obsah}</button>'
@@ -96,7 +97,7 @@ def kolo():
 def dlazdice(d):
     f,un=d['format'],d.get('rada')=='un'
     n,s,v=VYB.get(d['id'],('',4,''))
-    st=(R['un']['nazev']+', '+FO[f]['jeden'].lower()) if un else FO[f]['jeden']+(' Na kafe' if d.get('rada')=='kafe' else '')
+    st=(R['un']['nazev']+', '+FO[f]['jeden'].lower()) if un else ('Slova moudrých' if d.get('rada')=='moudri' else FO[f]['jeden'])+(' Na kafe' if d.get('rada')=='kafe' else '')+(', '+d['porad'] if d.get('porad') else '')
     if f in('esej','vizual','video','poslech') and not un: st+=', '+AUT[d['autor']]
     if cas(d) and f not in('foto','otazka','zapisek'): st+=', '+cas(d)
     kon='<span class="kon">Návrh</span>' if d.get('stav')=='koncept' else ''
@@ -110,6 +111,7 @@ def dlazdice(d):
     elif f=='video': o=f'<div class="ok">{img(" class=ob")}<i class="hr"></i></div><div class="tx">{S}{H}{X}{M}</div>'
     elif f=='foto': o=f'<div class="ok">{img(" class=ob")}</div><div class="tx">{H}{X}<p class="mi">{E(d["misto"])}</p>{M}</div>'
     elif f=='otazka': o=S+H+X+M+f'<p class="pol"><a class="odk" href="{OT}#polozit">Položit vlastní otázku</a></p>'
+    elif f=='rozhovor' and vlastni(d): kl+=' sv'; o=f'<div class="ok">{img(" class=ob")}<i class="hr"></i></div><div class="tx">{S}<p class="kd">{E(d["kdo"])}</p>{H}{X}{M}</div>'
     elif f=='rozhovor':
         kd=f'<p class="kd">{E(d["kdo"])}</p>'
         if d.get('obraz'): kl+=' im'; o=f'<div class="ok">{img(" class=ob")}</div><div class="tx">{S}{kd}{H}{X}{M}</div>'
@@ -118,7 +120,7 @@ def dlazdice(d):
     else:
         o=S+H+f'<div>{X}{M}</div>' if f in('esej','poslech') else S+X+H+M
         if pil: sty=f'--b:{pil["barva"]};--t:{"#1B130B" if svetla(pil["barva"]) else "#F2EADC"};'
-    hled=' '.join([d['nazev'],d.get('perex',''),d.get('misto',''),' '.join(k['autor']+' '+k['nazev'] for k in PRA.get(d['id'],[])),d.get('kdo',''),AUT[d['autor']],pil['nazev'] if pil else '',FO[f]['jeden'],R.get(d.get('rada'),{}).get('nazev','')]+[T[t]['nazev'] for t in d['temata']])
+    hled=' '.join([d['nazev'],d.get('perex',''),d.get('misto',''),' '.join(k['autor']+' '+k['nazev'] for k in PRA.get(d['id'],[])),d.get('kdo',''),d.get('porad',''),AUT[d['autor']],pil['nazev'] if pil else '',FO[f]['jeden'],R.get(d.get('rada'),{}).get('nazev','')]+[T[t]['nazev'] for t in d['temata']])
     at={'id':d['id'],'f':f,'r':d.get('rada',''),'m':' '.join(d['temata']),'a':d['autor'],'minut':d.get('minut',''),'d':d.get('datum',''),'p':' '.join(filter(None,['video' if d.get('yt') else '','poslech' if d.get('zvuk') else ''])),'h':hled,'v':n,'s':s,'t':v}
     return f'<article class="{kl} s{s}{" "+v if v else ""}" style="{sty}--s:{s}"'+''.join(f' data-{k}="{E0(str(x))}"' for k,x in at.items())+('' if n else ' hidden')+f'>{o}</article>'
 
@@ -174,7 +176,7 @@ hlavni=f'''<main><div class="w"><div class="uvod">{iniciala.nadpis()}
 <p class="veta">Ukažte mi <select id="co" aria-label="Formát nebo řada">{co}</select> na téma <select id="tema" aria-label="Téma">{te}</select>, co zabere <select id="cas" aria-label="Čas">{opt("","jakkoli dlouho")}{opt("10","do deseti minut")}{opt("30","do půl hodiny")}{opt("vic","víc než půl hodiny")}</select></p>
 <div class="pod"><input type="search" id="hledat" placeholder="Nebo napište slovo" aria-label="Hledat v Tvorbě"><button class="tl" id="nahoda" type="button">Nechte se překvapit</button><button class="tl" id="moje" type="button" hidden></button></div></div>
 <div class="stavv" id="vysledek" hidden aria-live="polite"><h2 id="nadpis"></h2><span id="pocet"></span><a id="studium" hidden></a><button type="button" id="zrus">Zpět na celou Tvorbu</button></div>
-<div class="zed" id="zed" data-trojice='{json.dumps(TRO)}' data-souv='{SOUV}' data-kon='{KONC}'><h2 class="hlz vh" data-v="0">Právě doporučujeme</h2>{dlazdice(P[HL])}<h2 class="hlz" data-v="2">Nově v Tvorbě</h2>{"".join(dlazdice(P[x]) for x in NOVE)}<h2 class="hlz" data-v="19">Náš výběr</h2>{"".join(dlazdice(P[x]) for x in VYB if x not in NOVE and x!=HL)}<h2 class="hlz" data-v="60">Z archivu</h2>{archiv()}{"".join(dlazdice(d) for d in DILA if d["id"] not in VYB and not any(d["id"] in t for t in TRO))}</div></div>
+<div class="zed" id="zed" data-trojice='{json.dumps(TRO)}' data-souv='{SOUV}' data-kon='{KONC}'><h2 class="hlz vh" data-v="0">Právě doporučujeme</h2>{dlazdice(P[HL])}<h2 class="hlz" data-v="2">Nově v Tvorbě</h2>{"".join(dlazdice(P[x]) for x in NOVE)}<h2 class="hlz" data-v="19">Náš výběr</h2>{"".join(dlazdice(P[x]) for x in VYB if x not in NOVE and x!=HL)}<h2 class="hlz" data-v="60">Z archivu</h2>{archiv()}{"".join(dlazdice(d) for d in DILA if d["id"] not in VYB and not any(d["id"] in t for t in TRO))}</div><p class="dalsi"><button class="tl" id="dalsi" type="button" hidden></button></p></div>
 <div id="dal"><section class="un"><div class="w"><div class="uh"><div><h2>Umění nesouhlasu</h2><p>Myslet samostatně. Mluvit odvážně. Nesouhlasit kultivovaně.</p></div>{VES}</div><div class="ut">{nesouhlas()}</div><p class="uz"><a href="{E0(odkaz(P["un-proc"]))}">Proč projekt vznikl, video</a><a href="https://www.umeninesouhlasu.cz/">Celý projekt na umeninesouhlasu.cz</a></p></div></section>
 <section class="kol"><div class="w"><h2 class="hl">Kolekce</h2><div class="tri">{kolekce()}</div></div></section>
 <section class="kni" id="knihovna"><div class="w"><h2 class="hl">Knihovna</h2><p class="lead">Knihy, příběhy a obrazy, ze kterých vycházíme, a co z nich u nás vzniklo.</p><ul>{knihovna()}</ul></div></section>
@@ -205,11 +207,11 @@ if NAHLED: open('vase-otazky.html','w',encoding='utf-8').write(stranka('Vaše ot
 else:
     os.makedirs('vase-otazky',exist_ok=True); open('vase-otazky/index.html','w',encoding='utf-8').write(stranka('Vaše otázky a naše odpovědi · INFO | PAULUS','Otázky, které nám posíláte, a odpovědi Daniela a Kristýny Paulusových. O józe, vztazích, poznání, zdraví i obyčejném životě. Zeptat se můžete i vy.',ot,fj,'../','vase-otazky/','Vaše otázky · Daniel a Kristýna Paulusovi','og-otazky.jpg'))
 for d in DILA:
-    if d['format']!='video': continue
+    if not vlastni(d): continue
     ZV='index.html' if NAHLED else '../../'; i=d['id'];up='' if NAHLED else '../../';un=d.get('rada')=='un'
-    st=f'{R["un"]["nazev"]+", video" if un else "Video"}, {AUT[d["autor"]]}, {cas(d)}'
+    st=f'Rozhovor, {d["porad"]}, {cas(d)}' if d.get('porad') else f'{R["un"]["nazev"]+", video" if un else "Slova moudrých" if d.get("rada")=="moudri" else "Video"}, {AUT[d["autor"]]}, {cas(d)}'
     po=f'assets/p-{i}.webp'
-    t=f'''<main class="vi{" vun" if un else ""}"><div class="w"><a class="zpet" href="{ZV}">← Zpět do Tvorby</a><p class="st">{E(st)}</p><h1>{E(d["nazev"])}</h1><button type="button" class="pre" id="pre" data-yt="{d["yt"]}" aria-label="Přehrát video"><img src="{up}{po}" alt=""><i class="hr"></i></button><div class="vt"><div>{iniciala.odstavec(E(d["text"][0]),sum(map(ord,i)))}{"".join(f"<p>{E(p)}</p>" for p in d["text"][1:])}{tm(d,up,True)}<p class="nayt"><a class="odk" href="https://www.youtube.com/watch?v={d["yt"]}">Otevřít na YouTube</a></p></div>{sou(d,up or "./")}</div></div></main><p id="toast" role="status"></p>'''
+    t=f'''<main class="vi{" vun" if un else ""}"><div class="w"><a class="zpet" href="{ZV}">← Zpět do Tvorby</a><p class="st">{E(st)}</p><h1>{E(d["nazev"])}</h1>{"<p class=kdo>"+E(d["kdo"])+"</p>" if d.get("kdo") else ""}<button type="button" class="pre" id="pre" data-yt="{d["yt"]}" aria-label="Přehrát video"><img src="{up}{po}" alt=""><i class="hr"></i></button><div class="vt"><div>{iniciala.odstavec(E(d["text"][0]),sum(map(ord,i)))}{"".join(f"<p>{E(p)}</p>" for p in d["text"][1:])}{tm(d,up,True)}<p class="nayt"><a class="odk" href="https://www.youtube.com/watch?v={d["yt"]}">Otevřít na YouTube</a></p></div>{sou(d,up or "./")}</div></div></main><p id="toast" role="status"></p>'''
     h=stranka(d['nazev']+('' if NAHLED else ' | PAULUS'),d['perex'],t,open('spolecne.js').read()+open('video.js').read(),up,f'video/{i}/',d['nazev'],po.split('/')[1])
     if NAHLED: open(f'video-{i}.html','w',encoding='utf-8').write(h)
     else: os.makedirs(f'video/{i}',exist_ok=True); open(f'video/{i}/index.html','w',encoding='utf-8').write(h)
