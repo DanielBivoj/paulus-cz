@@ -133,7 +133,7 @@ def dlazdice(d):
 def svatky():
     # aktuální kolekce na vlastním podkladu nad přehledem, po datu aktualne.do zmizí
     if not AKT: return ''
-    return f'<section class="svat" id="svat" aria-labelledby="svat-n"><p>Aktuální kolekce</p><h2 id="svat-n">{E(AK["nazev"])}</h2><div class="zed">{dlazdice(P[HL])}{"".join(dlazdice(P[x[0]]) for x in AKT)}</div></section>'
+    return f'<section class="svat" id="svat" aria-labelledby="svat-n"><p>Aktuální kolekce</p><h2 id="svat-n">{E(AK["nazev"])}</h2><div class="zed">{dlazdice(P[HL]).replace('loading="lazy"','fetchpriority="high"',1)}{"".join(dlazdice(P[x[0]]) for x in AKT)}</div></section>'
 def skryte():
     # kopie děl z kolekce, aby je v přehledu našlo hledání a výběr
     if not AKT: return ''
