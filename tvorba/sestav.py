@@ -75,7 +75,7 @@ SR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.500S3 15.300 3 8
 SD='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3.500M7.500 7.500 12 3l4.500 4.500M5 12v8.500h14V12"/></svg>'
 def reakce(d,up='',popis=False):
     p=lambda t:f'<span>{t}</span>' if popis else ''
-    return f'<span class="re"><button type="button" class="sr" data-srdce="{d["id"]}" aria-pressed="false" aria-label="Líbí se mi, uložit">{SR}{p("Líbí se mi")}</button><button type="button" class="sd" data-sdilet="{E0(sdil(d))}" data-n="{E0(d["nazev"])}" data-i="{d["id"]}" aria-label="Sdílet">{SD}{p("Sdílet")}</button>'+(f'<a href="{up}{OT}#k={quote(d["nazev"])}" data-napsat="{d["id"]}">Napsat nám</a>' if popis else '')+'</span>'
+    return f'<span class="re"><button type="button" class="sr" data-srdce="{d["id"]}" aria-pressed="false" aria-label="Líbí se mi, uložit">{SR}<span class="poc"></span>{p("Líbí se mi")}</button><button type="button" class="sd" data-sdilet="{E0(sdil(d))}" data-n="{E0(d["nazev"])}" data-i="{d["id"]}" aria-label="Sdílet">{SD}{p("Sdílet")}</button>'+(f'<a href="{up}{OT}#k={quote(d["nazev"])}" data-napsat="{d["id"]}">Napsat nám</a>' if popis else '')+'</span>'
 def tm(d,up='',popis=False):
     z=f'<a class="zv" href="{E0(d["zvuk"]["url"])}" data-zvuk="{d["id"]}">Poslechnout, {d["zvuk"]["minut"]}\u00a0min</a>' if d.get('zvuk') else ''
     return f'<div class="tm">{z}'+''.join(f'<button type="button" data-tema="{t}">{T[t]["nazev"]}</button>' if not up and not popis else f'<a href="{TV}#tema={t}">{T[t]["nazev"]}</a>' for t in d['temata'])+reakce(d,up,popis)+'</div>'

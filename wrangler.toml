@@ -1,0 +1,9 @@
+# Nastavení Cloudflare Pages. Databáze s počty srdíček v Tvorbě.
+name = "paulus-cz"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "SRDCE"
+database_name = "tvorba-srdicka"
+database_id = "accbc2e8-f115-497b-a84e-715fb203076f"
