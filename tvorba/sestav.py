@@ -88,6 +88,13 @@ for k in K['knihovna']:
     for x in k['dila']: PRA.setdefault(x,[]).append(k)
 def prameny(d): return '<div class="sou"><b class="so">Z čeho vychází</b><ul>'+''.join(f'<li><span>{E(", ".join(filter(None,[k["autor"],k["nazev"]])))}</span></li>' for k in PRA[d['id']])+'</ul></div>' if d['id'] in PRA else ''
 def sou(d,up=''): return '<div class="sou"><b class="so">Souvisí s tím</b><ul>'+''.join(f'<li>{pristup(x,E(x["nazev"]),up)}</li>' for x in souvisi(d) if not(up and x['format']=='foto'))+'</ul></div>'
+def dale(d,up=''):
+    # jedno ručně vybrané pokračování, dila.json pole navazuje
+    x=P.get(K['navazuje'].get(d['id']))
+    if not x: return sou(d,up)
+    st=', '.join(filter(None,[(R['un']['nazev']+', ' if x.get('rada')=='un' else '')+FO[x['format']]['jeden'],cas(x)]))
+    im=f'<img src="{"" if up=="./" else up}assets/{otisk(x["obraz"])}" alt="" loading="lazy"'+(f' style="object-position:{x["poloha"]}"' if x.get('poloha') else '')+'>' if x.get('obraz') else ''
+    return f'<div class="sou dale"><b class="so">Na to navazuje</b><a href="{E0(odkaz(x,up))}" data-dale="{x["id"]}">{im}<span>{E(st)}</span><b>{E(x["nazev"])}</b><span class="px">{E(x.get("perex",""))}</span></a></div>'
 def svetla(h): r,g,b=(int(h[i:i+2],16) for i in(1,3,5)); return .299*r+.587*g+.114*b>125
 VES='<svg class="zn" viewBox="0 0 319 229" aria-hidden="true"><clipPath id="cv"><circle cx="114.5" cy="114.5" r="100"/></clipPath><circle cx="204.5" cy="114.5" r="100" fill="#B7844E" clip-path="url(#cv)"/><circle cx="114.5" cy="114.5" r="100" fill="none" stroke="currentColor" stroke-width="5"/><circle cx="204.5" cy="114.5" r="100" fill="none" stroke="currentColor" stroke-width="5"/></svg>'
 import math
@@ -239,7 +246,7 @@ for d in DILA:
     if not yt: st=', '.join(filter(None,[d.get('stitek') or FO[d['format']]['jeden'],AUT[d['autor']],cas(d)]))
     med=f'<button type="button" class="pre" id="pre" data-yt="{yt}" aria-label="Přehrát video"><img src="{up}{po}" alt=""><i class="hr"></i></button>' if yt else f'<img class="snim" src="{up}{po}" alt="{E(d.get("alt",""))}">'
     dole=f'<p class="nayt"><a class="odk" href="https://www.youtube.com/watch?v={yt}">Otevřít na YouTube</a></p>' if yt else ''
-    t=f'''<main class="vi{" vun" if un else ""}"><div class="w"><a class="zpet" href="{ZV}">← Zpět do Tvorby</a><p class="st">{E(st)}</p><h1>{E(d["nazev"])}</h1>{"<p class=kdo>"+E(d["kdo"])+"</p>" if d.get("kdo") else ""}{med if yt else ""}<div class="vt"><div>{"" if yt else med}{iniciala.odstavec(E(d["text"][0]),sum(map(ord,i)))}{"".join(f"<p>{E(p)}</p>" for p in d["text"][1:])}{tm(d,up,True)}{dole}</div>{sou(d,up or "./")}</div></div></main><p id="toast" role="status"></p>'''
+    t=f'''<main class="vi{" vun" if un else ""}"><div class="w"><a class="zpet" href="{ZV}">← Zpět do Tvorby</a><p class="st">{E(st)}</p><h1>{E(d["nazev"])}</h1>{"<p class=kdo>"+E(d["kdo"])+"</p>" if d.get("kdo") else ""}{med if yt else ""}<div class="vt"><div>{"" if yt else med}{iniciala.odstavec(E(d["text"][0]),sum(map(ord,i)))}{"".join(f"<p>{E(p)}</p>" for p in d["text"][1:])}{tm(d,up,True)}{dole}</div>{dale(d,up or "./")}</div></div></main><p id="toast" role="status"></p>'''
     h=stranka(d['nazev']+('' if NAHLED else ' | PAULUS'),d['perex'],t,open('spolecne.js').read()+(open('video.js').read() if yt else ''),up,f'{druh(d)}/{i}/',d['nazev'],po.split('/')[1],strojove(d))
     if NAHLED: open(f'{druh(d)}-{i}.html','w',encoding='utf-8').write(h)
     else: os.makedirs(f'{druh(d)}/{i}',exist_ok=True); open(f'{druh(d)}/{i}/index.html','w',encoding='utf-8').write(h)
