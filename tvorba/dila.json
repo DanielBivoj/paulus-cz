@@ -1,0 +1,1546 @@
+{
+ "temata": {
+  "stin": {
+   "nazev": "stín",
+   "studium": {
+    "text": "Práce se stínem, systematické studium",
+    "url": "https://www.paulus.yoga/stin"
+   }
+  },
+  "smysl": {
+   "nazev": "smysl",
+   "studium": {
+    "text": "Integrální cesta, dlouhodobé živé studium",
+    "url": "https://www.paulus.yoga/integralni-cesta-zive"
+   }
+  },
+  "dospivani": {
+   "nazev": "dospívání a zralost"
+  },
+  "vztahy": {
+   "nazev": "vztahy a rodina"
+  },
+  "nesouhlas": {
+   "nazev": "nesouhlas a rozhovor",
+   "studium": {
+    "text": "Zapojte se do Umění nesouhlasu",
+    "url": "https://www.umeninesouhlasu.cz/zapojte-se"
+   }
+  },
+  "odpovednost": {
+   "nazev": "odpovědnost",
+   "studium": {
+    "text": "Integrální cesta, dlouhodobé živé studium",
+    "url": "https://www.paulus.yoga/integralni-cesta-zive"
+   }
+  },
+  "joga": {
+   "nazev": "jóga a meditace",
+   "studium": {
+    "text": "Jóga od začátku do konce, systematické studium",
+    "url": "https://www.paulus.yoga/joga-od-zacatku"
+   }
+  },
+  "telo": {
+   "nazev": "tělo a zdraví",
+   "studium": {
+    "text": "Praktická ajurvéda s Kristýnou",
+    "url": "https://www.paulus.yoga/prakticka-ajurveda-2027"
+   }
+  },
+  "myty": {
+   "nazev": "mýty a symboly"
+  },
+  "spolecnost": {
+   "nazev": "společnost"
+  },
+  "krasa": {
+   "nazev": "krása"
+  },
+  "tradice": {
+   "nazev": "tradice a kořeny",
+   "studium": {
+    "text": "Integrální cesta, dlouhodobé živé studium",
+    "url": "https://www.paulus.yoga/integralni-cesta-zive"
+   }
+  }
+ },
+ "formaty": {
+  "pribeh": {
+   "jeden": "Příběh v obrazech",
+   "vic": "příběhy"
+  },
+  "vizual": {
+   "jeden": "Vizuální esej",
+   "vic": "vizuální eseje"
+  },
+  "esej": {
+   "jeden": "Esej",
+   "vic": "eseje"
+  },
+  "otazka": {
+   "jeden": "Vaše otázky",
+   "vic": "odpovědi na vaše otázky"
+  },
+  "video": {
+   "jeden": "Video",
+   "vic": "videa"
+  },
+  "rozhovor": {
+   "jeden": "Rozhovor",
+   "vic": "rozhovory"
+  },
+  "poslech": {
+   "jeden": "K poslechu",
+   "vic": "k poslechu"
+  },
+  "rozbor": {
+   "jeden": "Rozbor",
+   "vic": "rozbory"
+  },
+  "zapisek": {
+   "jeden": "Poznámka",
+   "vic": "poznámky"
+  },
+  "foto": {
+   "jeden": "Fotografie",
+   "vic": "fotografie"
+  },
+  "obor": {
+   "jeden": "Nástroj",
+   "vic": "nástroje a obory"
+  },
+  "zdarma": {
+   "jeden": "Zdarma",
+   "vic": "programy a přednášky zdarma"
+  }
+ },
+ "rady": {
+  "un": {
+   "nazev": "Umění nesouhlasu",
+   "ukazte": "Umění nesouhlasu"
+  },
+  "kafe": {
+   "nazev": "Na kafe",
+   "ukazte": ""
+  },
+  "pribehy": {
+   "nazev": "Příběhy PAULUS",
+   "ukazte": ""
+  }
+ },
+ "vyber": [
+  [
+   "foto-mraky",
+   7,
+   "vysoka"
+  ],
+  [
+   "proc-poznavat",
+   7,
+   "vysoka"
+  ],
+  [
+   "otazka-maso",
+   5,
+   "vysoka"
+  ],
+  [
+   "rytmus-dne",
+   4,
+   "vysoka"
+  ],
+  [
+   "kdy-zacina-vlastni-zivot",
+   4,
+   "vysoka"
+  ],
+  [
+   "co-je-meditace",
+   4,
+   "vysoka"
+  ],
+  [
+   "nestaci-mit-vsechno",
+   7,
+   "vysoka"
+  ],
+  [
+   "svoboda-koreny",
+   5,
+   "vysoka"
+  ],
+  [
+   "joga-zklidneni",
+   7,
+   "vysoka"
+  ],
+  [
+   "foto-heliconie",
+   5,
+   "vysoka"
+  ],
+  [
+   "nakafe-uspech",
+   8,
+   ""
+  ],
+  [
+   "dzjotis-svetlo",
+   4,
+   ""
+  ],
+  [
+   "foto-pes",
+   12,
+   "pruh"
+  ]
+ ],
+ "kolekce": [
+  {
+   "nazev": "Jak spolu žít, když se neshodujeme",
+   "obraz": "dve-optiky.webp",
+   "alt": "Daniel a Kristýna stojí zády k sobě, černobílá fotografie",
+   "dila": [
+    "un-proc",
+    "un-kdy-nam-prestane",
+    "un-za-nazory",
+    "anima-animus",
+    "sebepoznani"
+   ]
+  },
+  {
+   "nazev": "Co znamená dospět",
+   "obraz": "pruvod.webp",
+   "alt": "Průvod v síni hradu grálu",
+   "dila": [
+    "kral-rybar",
+    "kdy-zacina-vlastni-zivot",
+    "svoboda-koreny",
+    "byt-muzem"
+   ]
+  },
+  {
+   "nazev": "Umění obyčejného života",
+   "obraz": "ruce.webp",
+   "alt": "Ruce urovnávají látku na stole",
+   "dila": [
+    "rytmus-dne",
+    "joga-zklidneni",
+    "pozornost",
+    "foto-pes",
+    "nakafe-uspech"
+   ]
+  }
+ ],
+ "dila": [
+  {
+   "id": "foto-mraky",
+   "nazev": "Nad mraky",
+   "format": "foto",
+   "autor": "daniel",
+   "temata": [
+    "krasa"
+   ],
+   "datum": "2026-12-10",
+   "minut": 1,
+   "misto": "Kostarika, 2026",
+   "obraz": "mraky.webp",
+   "alt": "Moře mraků nad horami při západu slunce"
+  },
+  {
+   "id": "foto-pes",
+   "nazev": "Večer na pláži",
+   "format": "foto",
+   "autor": "daniel",
+   "temata": [
+    "krasa"
+   ],
+   "datum": "2025-12-20",
+   "minut": 1,
+   "misto": "Kostarika, prosinec 2025",
+   "obraz": "pes.webp",
+   "alt": "Pes na mokrém písku při západu slunce, nad horami srpek měsíce",
+   "poloha": "50% 97%"
+  },
+  {
+   "id": "foto-heliconie",
+   "nazev": "Pro kolibříky",
+   "format": "foto",
+   "autor": "daniel",
+   "temata": [
+    "krasa"
+   ],
+   "datum": "2026-11-15",
+   "minut": 1,
+   "perex": "U nás lítají kolibříci a kvůli nim sázím kytky, na které lítají.",
+   "misto": "Kostarika, 2026",
+   "obraz": "heliconie.webp",
+   "alt": "Červená heliconie v tmavé zeleni"
+  },
+  {
+   "id": "foto-praha",
+   "nazev": "Praha",
+   "format": "foto",
+   "autor": "daniel",
+   "temata": [
+    "krasa"
+   ],
+   "datum": "2026-10-01",
+   "minut": 1,
+   "misto": "Vltava a Hrad",
+   "obraz": "praha.webp",
+   "alt": "Vltava s Pražským hradem"
+  },
+  {
+   "id": "ardzuna",
+   "nazev": "Ardžuna mezi dvěma vojsky",
+   "format": "pribeh",
+   "rada": "pribehy",
+   "autor": "daniel",
+   "temata": [
+    "odpovednost",
+    "myty",
+    "joga",
+    "tradice"
+   ],
+   "datum": "2026-12-22",
+   "minut": 15,
+   "perex": "Kdy je nečinnost projevem svědomí a kdy jen strachu z odpovědnosti?",
+   "url": "https://cz.paulus.yoga/ardzuna/",
+   "obraz": "p-ardzuna.webp",
+   "alt": "Ardžuna na voze mezi dvěma vojsky"
+  },
+  {
+   "id": "zeleny-rytir",
+   "nazev": "Zelený rytíř",
+   "format": "pribeh",
+   "rada": "pribehy",
+   "autor": "daniel",
+   "temata": [
+    "odpovednost",
+    "myty",
+    "stin"
+   ],
+   "datum": "2026-11-10",
+   "minut": 12,
+   "perex": "Co dělat, když nejde udělat všechno správně?",
+   "url": "https://cz.paulus.yoga/zeleny-rytir/",
+   "obraz": "p-zeleny-rytir.webp",
+   "alt": "Zelený rytíř na koni v zasněžené krajině",
+   "zvuk": {
+    "url": "https://podcasters.spotify.com/pod/show/paulusyoga/episodes/Zelen-ryt-kdy-se-dobr-pravidla-dostanou-proti-sob--Pbhy-e3skkn1",
+    "minut": 32
+   },
+   "yt": "llBpbHat65k"
+  },
+  {
+   "id": "kral-rybar",
+   "nazev": "Král rybář",
+   "format": "pribeh",
+   "rada": "pribehy",
+   "autor": "daniel",
+   "temata": [
+    "myty",
+    "dospivani",
+    "smysl"
+   ],
+   "datum": "2026-10-06",
+   "minut": 12,
+   "perex": "Rána, se kterou se dá dál fungovat.",
+   "url": "https://cz.paulus.yoga/kral-rybar/",
+   "obraz": "p-kral-rybar.webp",
+   "alt": "Hrad grálu nad jezerem v mlze",
+   "zvuk": {
+    "url": "https://podcasters.spotify.com/pod/show/paulusyoga/episodes/Krl-ryb-zrann--se-kterm-lovk-dl-funguje--Pbhy-e3q8nbm",
+    "minut": 14
+   },
+   "yt": "ka9x49-zHxE"
+  },
+  {
+   "id": "co-je-stin",
+   "nazev": "Co je stín",
+   "format": "vizual",
+   "autor": "daniel",
+   "temata": [
+    "stin"
+   ],
+   "datum": "2026-07-31",
+   "minut": 6,
+   "perex": "To, co jste odložili, nezmizelo.",
+   "url": "https://cz.paulus.yoga/co-je-stin/",
+   "obraz": "kruh.webp",
+   "alt": "Kruh, jehož okraj se rozpadá do prachu"
+  },
+  {
+   "id": "co-je-joga",
+   "nazev": "Kam jóga pokračuje za pozicemi",
+   "format": "vizual",
+   "autor": "spolu",
+   "temata": [
+    "joga",
+    "telo"
+   ],
+   "datum": "2026-08-02",
+   "minut": 5,
+   "perex": "Pozice mohou být začátkem. Potom přichází dech, pozornost a meditace.",
+   "url": "https://cz.paulus.yoga/co-je-joga/",
+   "obraz": "stezky.webp",
+   "alt": "Stezky v poušti, které se sbíhají k obzoru"
+  },
+  {
+   "id": "co-je-meditace",
+   "nazev": "Co je meditace",
+   "format": "vizual",
+   "autor": "spolu",
+   "temata": [
+    "joga"
+   ],
+   "datum": "2026-08-05",
+   "minut": 6,
+   "perex": "Myšlenky nelze vypnout příkazem. Dá se ale vyzkoušet odstup od nich.",
+   "url": "https://cz.paulus.yoga/co-je-meditace/",
+   "obraz": "chladni.webp",
+   "alt": "Kruhový vzorec vzniklý kmitáním"
+  },
+  {
+   "id": "co-je-krija",
+   "nazev": "Co je krija jóga",
+   "format": "vizual",
+   "autor": "spolu",
+   "temata": [
+    "joga",
+    "tradice"
+   ],
+   "datum": "2026-08-16",
+   "minut": 8,
+   "perex": "Pod jedním názvem se skrývají velmi odlišné praxe.",
+   "url": "https://cz.paulus.yoga/co-je-krija-joga/",
+   "obraz": "civka.webp",
+   "alt": "Měděné vinutí cívky zblízka"
+  },
+  {
+   "id": "vlastni-praxe",
+   "nazev": "Jakou praxi právě potřebujete",
+   "format": "vizual",
+   "autor": "spolu",
+   "temata": [
+    "joga",
+    "telo"
+   ],
+   "datum": "2026-08-02",
+   "minut": 5,
+   "perex": "Pro ráno, večer, neklid i den, kdy máte jen pár minut.",
+   "url": "https://cz.paulus.yoga/vlastni-jogova-praxe/",
+   "obraz": "petcasti.webp",
+   "alt": "Pět složených látek pod sebou"
+  },
+  {
+   "id": "otazka-maso",
+   "nazev": "Je odříkání masa nutnou podmínkou duchovní cesty, nebo zbytečné dogma?",
+   "format": "otazka",
+   "autor": "daniel",
+   "temata": [
+    "joga",
+    "telo",
+    "smysl"
+   ],
+   "datum": "2026-07-05",
+   "minut": 13,
+   "perex": "Banánovník také nejí maso, a není proto duchovnější než lev. Ale poctivý, vědomý vztah ke stravě je dobrý začátek, pokud zůstane začátkem a nestane se cílem, kterým se měříte proti druhým.",
+   "url": "https://www.paulus.yoga/blog/vegetarianstvi-duchovni-cesta",
+   "yt": "S2dOMIQ_qJc"
+  },
+  {
+   "id": "nestaci-mit-vsechno",
+   "nazev": "Proč mít všechno nestačí",
+   "format": "esej",
+   "autor": "daniel",
+   "temata": [
+    "smysl",
+    "dospivani"
+   ],
+   "datum": "2026-06-18",
+   "minut": 15,
+   "perex": "Krize smyslu se ozývá nejčastěji ve chvíli, kdy člověk dosáhl všeho, co chtěl.",
+   "url": "https://www.paulus.yoga/blog/nestaci-mit-vsechno",
+   "zvuk": {
+    "url": "https://podcasters.spotify.com/pod/show/paulusyoga/episodes/Pro-nesta-mt-ve--Psych--due-e3kueeb",
+    "minut": 23
+   },
+   "yt": "Q01qZ1yiBpQ",
+   "pilir": "psyche"
+  },
+  {
+   "id": "pachatele-dobra",
+   "nazev": "Pachatelé dobra",
+   "format": "esej",
+   "autor": "daniel",
+   "temata": [
+    "stin",
+    "odpovednost",
+    "spolecnost"
+   ],
+   "datum": "2026-05-03",
+   "minut": 9,
+   "perex": "Když se ctnost stane závislostí.",
+   "url": "https://www.paulus.yoga/blog/pachatel-dobra-ctnost-zavislost-stin",
+   "zvuk": {
+    "url": "https://podcasters.spotify.com/pod/show/paulusyoga/episodes/Pachatel-dobra--Psych--due-e3j4r87",
+    "minut": 13
+   },
+   "yt": "kSDGTCjsdbA",
+   "pilir": "psyche"
+  },
+  {
+   "id": "trickster",
+   "nazev": "Trickster a archetyp šibala",
+   "format": "esej",
+   "autor": "daniel",
+   "temata": [
+    "myty",
+    "stin"
+   ],
+   "datum": "2026-09-18",
+   "minut": 16,
+   "perex": "Šašek a podvodník z mýtů, který rozbíjí příliš pevný řád a někdy tím otevře novou možnost.",
+   "url": "https://www.paulus.yoga/blog/trickster-archetyp-sibala",
+   "zvuk": {
+    "url": "https://podcasters.spotify.com/pod/show/paulusyoga/episodes/Trickster-pro-svt-potebuje-naruitele--Satsanga-e3p3pn2",
+    "minut": 53
+   },
+   "yt": "UXKxgFHDZ2A",
+   "pilir": "psyche"
+  },
+  {
+   "id": "jung-ufo",
+   "nazev": "Jung a UFO",
+   "format": "esej",
+   "autor": "daniel",
+   "temata": [
+    "myty",
+    "spolecnost"
+   ],
+   "datum": "2026-05-21",
+   "minut": 16,
+   "perex": "Proč celá civilizace začala vidět talíře na obloze ve stejnou dobu.",
+   "url": "https://www.paulus.yoga/blog/jung-ufo-projekce",
+   "pilir": "psyche"
+  },
+  {
+   "id": "anima-animus",
+   "nazev": "Anima a animus",
+   "format": "esej",
+   "autor": "daniel",
+   "temata": [
+    "vztahy",
+    "stin"
+   ],
+   "datum": "2026-05-13",
+   "minut": 13,
+   "perex": "Proč nás druhý člověk tolik zasáhne a co znamená stáhnout vnitřní obraz zpět k sobě.",
+   "url": "https://www.paulus.yoga/blog/anima-animus-skryta-architektura-vztahu",
+   "zvuk": {
+    "url": "https://podcasters.spotify.com/pod/show/paulusyoga/episodes/Anima-a-animus-skryt-architektura-vaich-vztah--Psych--due-e3j931j",
+    "minut": 16
+   },
+   "yt": "dHZHdUxfjoU",
+   "pilir": "psyche"
+  },
+  {
+   "id": "strach-touha-ego",
+   "nazev": "Strach, touha, ego",
+   "format": "esej",
+   "autor": "daniel",
+   "temata": [
+    "joga",
+    "stin",
+    "telo"
+   ],
+   "datum": "2026-07-10",
+   "minut": 12,
+   "perex": "O třech instinktech, které v sobě většina lidí odmítá, a přitom právě na nich celý vnitřní život stojí.",
+   "url": "https://www.paulus.yoga/blog/strach-touha-ego-prvni-tri-cakry-v-psychologii",
+   "yt": "EPui3O_EDsI",
+   "pilir": "joga"
+  },
+  {
+   "id": "sny",
+   "nazev": "Proč se vám zdají sny",
+   "format": "esej",
+   "autor": "daniel",
+   "temata": [
+    "myty"
+   ],
+   "datum": "2026-04-27",
+   "minut": 8,
+   "perex": "Jung a dva miliony let starý člověk.",
+   "url": "https://www.paulus.yoga/blog/proc-se-vam-zdaji-sny-jung",
+   "pilir": "psyche"
+  },
+  {
+   "id": "mantra",
+   "nazev": "Co je mantra",
+   "format": "esej",
+   "autor": "daniel",
+   "temata": [
+    "joga",
+    "tradice"
+   ],
+   "datum": "2026-09-24",
+   "minut": 16,
+   "perex": "O zvukové podobě, významu, způsobu použití a předání v rámci linie.",
+   "url": "https://www.paulus.yoga/blog/mantra-definice-tradice",
+   "zvuk": {
+    "url": "https://podcasters.spotify.com/pod/show/paulusyoga/episodes/Co-je-mantra--Pro-nesta-jen-opakovat-slova--Jga--integrace-e3pdg7q",
+    "minut": 36
+   },
+   "yt": "L_M_y69kJQg",
+   "pilir": "joga"
+  },
+  {
+   "id": "parsifal",
+   "nazev": "Co říká Parsifal o krizi středního věku",
+   "format": "esej",
+   "autor": "daniel",
+   "temata": [
+    "myty",
+    "dospivani",
+    "smysl"
+   ],
+   "datum": "2025-04-08",
+   "minut": 4,
+   "perex": "Proč právě v okamžiku úspěchu může muž zažít vnitřní prázdno.",
+   "url": "https://www.paulus.yoga/blog/krizestrednihoveku",
+   "pilir": "psyche"
+  },
+  {
+   "id": "milgram",
+   "nazev": "Anatomie poslušnosti",
+   "format": "esej",
+   "autor": "daniel",
+   "temata": [
+    "odpovednost",
+    "spolecnost",
+    "stin"
+   ],
+   "datum": "2025-11-29",
+   "minut": 11,
+   "perex": "Milgramův experiment a otázka, zda bych to dokázal i já.",
+   "url": "https://www.paulus.yoga/blog/milgram",
+   "pilir": "psyche"
+  },
+  {
+   "id": "gebser",
+   "nazev": "Jean Gebser",
+   "format": "esej",
+   "autor": "daniel",
+   "temata": [
+    "spolecnost",
+    "smysl"
+   ],
+   "datum": "2025-06-23",
+   "minut": 7,
+   "perex": "Filosof, který musel čtyřikrát utéct před smrtí a popsal pět struktur lidského vědomí.",
+   "url": "https://www.paulus.yoga/blog/jean-gebser",
+   "yt": "X1RCDqzn2k0",
+   "pilir": "psyche"
+  },
+  {
+   "id": "rytmus-dne",
+   "nazev": "Jak nastavit rytmus dne",
+   "format": "esej",
+   "autor": "kristyna",
+   "temata": [
+    "telo"
+   ],
+   "datum": "2026-07-14",
+   "minut": 14,
+   "perex": "Od vstávání přes hlavní jídlo v poledne po večerní ztišení. Začněte tím, že si napíšete, jak vlastně trávíte den.",
+   "url": "https://www.paulus.yoga/blog/ajurveda-prakticky-rytmus-dne",
+   "pilir": "zivot"
+  },
+  {
+   "id": "co-je-ajurveda",
+   "nazev": "Co je ajurvéda",
+   "format": "esej",
+   "autor": "kristyna",
+   "temata": [
+    "telo"
+   ],
+   "datum": "2026-01-12",
+   "minut": 10,
+   "perex": "Co ajurvéda skutečně představuje, odkud pochází a proč jí věnovat pozornost.",
+   "url": "https://www.paulus.yoga/blog/co-je-ajurveda",
+   "zvuk": {
+    "url": "https://podcasters.spotify.com/pod/show/paulusyoga/episodes/Co-je-ajurvda-a-pro-je-stle-relevantn--ivot--zdrav-e3ir2jr",
+    "minut": 15
+   },
+   "yt": "D1g36gocI6k",
+   "pilir": "zivot"
+  },
+  {
+   "id": "kdy-zacina-vlastni-zivot",
+   "nazev": "Kdy začíná vlastní život?",
+   "format": "rozhovor",
+   "rada": "kafe",
+   "autor": "daniel",
+   "kdo": "Daniel a Matěj Paulusovi",
+   "temata": [
+    "dospivani",
+    "vztahy",
+    "odpovednost"
+   ],
+   "datum": "2026-10-31",
+   "minut": 52,
+   "perex": "Otec a syn o odchodu z domova, soutěžení a závisti.",
+   "citat": "Tady budeš mít vždycky otevřené dveře… A to se nemění, i když ti bude šedesát.",
+   "url": "https://www.paulus.yoga/blog/kdy-zacina-vlastni-zivot",
+   "zvuk": {
+    "url": "https://podcasters.spotify.com/pod/show/paulusyoga/episodes/Kdy-zan-vlastn-ivot---Na-kafe-s-Matjem-e3rg1ou",
+    "minut": 52
+   },
+   "yt": "fL8gPzR70WY"
+  },
+  {
+   "id": "byt-muzem",
+   "nazev": "Co dnes znamená být mužem?",
+   "format": "rozhovor",
+   "rada": "kafe",
+   "autor": "daniel",
+   "kdo": "Daniel Paulus a Pavel Milan Černý",
+   "temata": [
+    "dospivani",
+    "vztahy",
+    "spolecnost"
+   ],
+   "datum": "2026-11-06",
+   "minut": 136,
+   "perex": "O tom, co ženy od mužů očekávají a zda existuje specificky mužská zralost.",
+   "url": "https://www.paulus.yoga/blog/co-znamena-byt-muzem",
+   "zvuk": {
+    "url": "https://podcasters.spotify.com/pod/show/paulusyoga/episodes/Co-dnes-znamen-bt-muem---Na-kafe-s-Pavlem-Milanem-ernm-e3s5qta",
+    "minut": 136
+   },
+   "yt": "vRGbxorcPiE"
+  },
+  {
+   "id": "nakafe-uspech",
+   "nazev": "Když úspěch není všechno",
+   "format": "rozhovor",
+   "rada": "kafe",
+   "autor": "spolu",
+   "kdo": "Kristýna a Daniel Paulusovi",
+   "temata": [
+    "smysl",
+    "vztahy"
+   ],
+   "datum": "2025-08-17",
+   "perex": "Proč Kristýna omezuje spolupráci, o kterou by jiní stáli, a co to má společného s prací se stínem.",
+   "url": "https://www.paulus.yoga/blog/nakafe-uspech",
+   "obraz": "spolecny.webp",
+   "alt": "Kristýna a Daniel Paulusovi v protisvětle",
+   "yt": "U59-mQR8J7o",
+   "minut": 25
+  },
+  {
+   "id": "jung-stin",
+   "nazev": "Stín a individuace",
+   "format": "rozhovor",
+   "autor": "daniel",
+   "kdo": "Daniel Paulus a Pavel Mirovský",
+   "temata": [
+    "stin",
+    "smysl",
+    "dospivani"
+   ],
+   "datum": "2026-09-15",
+   "perex": "Proč je silné ego potřeba a proč stín neobsahuje jen to temné.",
+   "url": "https://www.paulus.yoga/blog/jung-stin-individuace",
+   "zvuk": {
+    "url": "https://podcasters.spotify.com/pod/show/paulusyoga/episodes/Krize-identity--C--G--Jung--due-rozhovor-s-Pavlem-Mirovskm--Na-kafe-e3svgq0",
+    "minut": 61
+   },
+   "minut": 61,
+   "yt": "6mfmC9Tcx30"
+  },
+  {
+   "id": "un-spiritualita",
+   "nazev": "Stačí vlastní zkušenost k rozpoznání pravdy?",
+   "format": "rozbor",
+   "rada": "un",
+   "autor": "spolu",
+   "kdo": "Kristýna Paulus a Renatka Halva",
+   "temata": [
+    "nesouhlas",
+    "joga"
+   ],
+   "datum": "2026-12-14",
+   "minut": 113,
+   "perex": "Záznam a rozbor rozhovoru. Osm klíčových momentů a ověřená tvrzení.",
+   "url": "https://www.umeninesouhlasu.cz/spiritualita",
+   "yt": "uaVoA7tTPx4"
+  },
+  {
+   "id": "un-hodny",
+   "nazev": "Hodný, nebo dobrý?",
+   "format": "rozbor",
+   "rada": "un",
+   "autor": "spolu",
+   "kdo": "Kristýna a Daniel Paulusovi",
+   "temata": [
+    "nesouhlas",
+    "odpovednost",
+    "stin"
+   ],
+   "datum": "2026-12-02",
+   "minut": 56,
+   "perex": "O rozdílu mezi hodným a dobrým člověkem, i s tím, co se nám nepovedlo.",
+   "url": "https://www.umeninesouhlasu.cz/hodni-lide",
+   "zvuk": {
+    "url": "https://podcasters.spotify.com/pod/show/paulusyoga/episodes/M-z-ns-jga-dlat-hodn-lidi--Ahimsa--tapas-a-odvaha-nesouhlasit--Umn-nesouhlasu-e3tet6i",
+    "minut": 57
+   }
+  },
+  {
+   "id": "un-kdy-nam-prestane",
+   "nazev": "Kdy nám přestane jít o poznání?",
+   "format": "rozbor",
+   "rada": "un",
+   "autor": "daniel",
+   "temata": [
+    "nesouhlas",
+    "spolecnost"
+   ],
+   "datum": "2026-11-25",
+   "minut": 8,
+   "perex": "Daniel požádal o tři argumenty pro přijetí eura a nakonec druhému napsal, že je hlupák. Co se mezi tím odehrálo?",
+   "url": "https://www.umeninesouhlasu.cz/kdy-nam-prestane-jit-o-poznani"
+  },
+  {
+   "id": "un-za-nazory",
+   "nazev": "Za svými názory si stojím, i když se můžu mýlit",
+   "format": "esej",
+   "rada": "un",
+   "autor": "daniel",
+   "temata": [
+    "nesouhlas",
+    "odpovednost"
+   ],
+   "datum": "2026-11-28",
+   "minut": 5,
+   "perex": "O odvaze nesouhlasit a odpovědnosti za to, co říkám.",
+   "url": "https://www.umeninesouhlasu.cz/za-svymi-nazory-si-stojim"
+  },
+  {
+   "id": "un-celistvy",
+   "nazev": "Raději celistvý než hodný",
+   "format": "esej",
+   "rada": "un",
+   "autor": "daniel",
+   "temata": [
+    "stin",
+    "odpovednost"
+   ],
+   "datum": "2026-11-24",
+   "minut": 4,
+   "perex": "Snaha být za všech okolností hodný může potlačit schopnost postavit se špatnému.",
+   "url": "https://www.umeninesouhlasu.cz/radeji-celistvy-nez-hodny"
+  },
+  {
+   "id": "un-empatie",
+   "nazev": "Samotná empatie nestačí",
+   "format": "zapisek",
+   "rada": "un",
+   "autor": "daniel",
+   "temata": [
+    "odpovednost",
+    "nesouhlas"
+   ],
+   "datum": "2026-11-24",
+   "minut": 1,
+   "perex": "Můžu velmi dobře rozumět tomu, proč se někdo chová špatně. Ve chvíli, kdy začne ubližovat někomu, za koho nesu odpovědnost, ho ale potřebuji zastavit.",
+   "url": "https://www.umeninesouhlasu.cz/samotna-empatie-nestaci"
+  },
+  {
+   "id": "un-tolerance",
+   "nazev": "Tolerance neznamená všechno přijímat",
+   "format": "rozbor",
+   "rada": "un",
+   "autor": "spolu",
+   "kdo": "Otevřený stůl 01",
+   "temata": [
+    "nesouhlas",
+    "spolecnost"
+   ],
+   "datum": "2026-12-06",
+   "minut": 143,
+   "perex": "Záznam a rozbor otevřeného setkání. V čem jsme se rozešli a co jsme potom doplnili.",
+   "url": "https://www.umeninesouhlasu.cz/tolerance",
+   "yt": "F28NoKmuqCw"
+  },
+  {
+   "id": "obor-joga",
+   "nazev": "Jóga",
+   "format": "obor",
+   "autor": "spolu",
+   "temata": [
+    "joga"
+   ],
+   "datum": "",
+   "perex": "Tělo, dech, mysl a vědomí jako části jednoho systému.",
+   "url": "https://www.paulus.yoga/joga",
+   "slova": " Jóga je cesta k vnitřní rovnováze, propojení těla, dechu, mysli a vědomí. Tradiční jóga jako nástroj sebepoznání, zdraví a transformace."
+  },
+  {
+   "id": "prednaska-joga",
+   "nazev": "Jóga jako celý systém",
+   "format": "zdarma",
+   "autor": "spolu",
+   "temata": [
+    "joga"
+   ],
+   "datum": "",
+   "cas": "přednáška",
+   "perex": "Bezplatná přednáška, která otevírá celý obor.",
+   "url": "https://www.paulus.yoga/joga-cely-system",
+   "slova": " Jóga je cesta k vnitřní rovnováze, propojení těla, dechu, mysli a vědomí. Tradiční jóga jako nástroj sebepoznání, zdraví a transformace."
+  },
+  {
+   "id": "obor-psychologie",
+   "nazev": "Psychologie",
+   "format": "obor",
+   "autor": "spolu",
+   "temata": [
+    "stin"
+   ],
+   "datum": "",
+   "perex": "Co působí pod hranicí vědomé vůle a jak tomu rozumět.",
+   "url": "https://www.paulus.yoga/psychologie",
+   "slova": "Hlubinná psychologie C. G. Junga srozumitelně: nevědomí, archetypy, stín a individuace a to, jak se potkávají s jógou a védskými naukami Indie."
+  },
+  {
+   "id": "prednaska-psychologie",
+   "nazev": "Hlubinná psychologie",
+   "format": "zdarma",
+   "autor": "spolu",
+   "temata": [
+    "stin"
+   ],
+   "datum": "",
+   "cas": "přednáška",
+   "perex": "Bezplatná přednáška, která otevírá celý obor.",
+   "url": "https://www.paulus.yoga/hlubinna-psychologie",
+   "slova": "Hlubinná psychologie C. G. Junga srozumitelně: nevědomí, archetypy, stín a individuace a to, jak se potkávají s jógou a védskými naukami Indie."
+  },
+  {
+   "id": "obor-meditace",
+   "nazev": "Meditace",
+   "format": "obor",
+   "autor": "spolu",
+   "temata": [
+    "joga"
+   ],
+   "datum": "",
+   "perex": "Pozornost, mysl a různé významy meditace napříč tradicemi.",
+   "url": "https://www.paulus.yoga/meditace",
+   "slova": "Co je meditace, jaké má druhy a k čemu vede. Od soustředění přes dhjánu k samádhi, jak meditaci chápe tradice jógy a tantry a jak s ní začít."
+  },
+  {
+   "id": "prednaska-meditace",
+   "nazev": "Meditace",
+   "format": "zdarma",
+   "autor": "spolu",
+   "temata": [
+    "joga"
+   ],
+   "datum": "",
+   "cas": "přednáška",
+   "perex": "Bezplatná přednáška, která otevírá celý obor.",
+   "url": "https://www.paulus.yoga/meditace-prednaska",
+   "slova": "Co je meditace, jaké má druhy a k čemu vede. Od soustředění přes dhjánu k samádhi, jak meditaci chápe tradice jógy a tantry a jak s ní začít."
+  },
+  {
+   "id": "obor-tantra",
+   "nazev": "Tantra",
+   "format": "obor",
+   "autor": "spolu",
+   "temata": [
+    "joga"
+   ],
+   "datum": "",
+   "perex": "Tradice práce s tělem, energií, vědomím a rituálem.",
+   "url": "https://www.paulus.yoga/tantra",
+   "slova": "Co je tantra a co znamená? Tradice poznání vědomí přes tělo, dech a smysly v linii Šrí Vidja a proč má se západní představou o tantře málo společného."
+  },
+  {
+   "id": "prednaska-tantra",
+   "nazev": "Tantra",
+   "format": "zdarma",
+   "autor": "spolu",
+   "temata": [
+    "joga"
+   ],
+   "datum": "",
+   "cas": "přednáška",
+   "perex": "Bezplatná přednáška, která otevírá celý obor.",
+   "url": "https://www.paulus.yoga/tantra-prednaska",
+   "slova": "Co je tantra a co znamená? Tradice poznání vědomí přes tělo, dech a smysly v linii Šrí Vidja a proč má se západní představou o tantře málo společného."
+  },
+  {
+   "id": "obor-mytologie",
+   "nazev": "Mytologie",
+   "format": "obor",
+   "autor": "spolu",
+   "temata": [
+    "myty"
+   ],
+   "datum": "",
+   "perex": "Jak příběhy a symboly vyjadřují pohyby psyché.",
+   "url": "https://www.paulus.yoga/mytologie",
+   "slova": "Co je mytologie a proč mýty dodnes vypovídají o lidské psychice. Řecké báje, severské ságy a pohádky vykládám spolu s hlubinnou psychologií C. G. Junga."
+  },
+  {
+   "id": "obor-dzjotis",
+   "nazev": "Džjotiš",
+   "format": "obor",
+   "autor": "spolu",
+   "temata": [
+    "smysl"
+   ],
+   "datum": "",
+   "perex": "Čas, životní období a tradiční indický způsob jejich výkladu.",
+   "url": "https://www.paulus.yoga/dzjotis",
+   "slova": "Džjotiš, védská astrologie: jak se počítá védský horoskop, co v něm znamenají planety, domy a nakšatry a jak z něj číst vrozené dispozice a životní cykly."
+  },
+  {
+   "id": "prednaska-dzjotis",
+   "nazev": "Džjotiš",
+   "format": "zdarma",
+   "autor": "spolu",
+   "temata": [
+    "smysl"
+   ],
+   "datum": "",
+   "cas": "přednáška",
+   "perex": "Bezplatná přednáška, která otevírá celý obor.",
+   "url": "https://www.paulus.yoga/dzjotis-prednaska",
+   "slova": "Džjotiš, védská astrologie: jak se počítá védský horoskop, co v něm znamenají planety, domy a nakšatry a jak z něj číst vrozené dispozice a životní cykly."
+  },
+  {
+   "id": "obor-ajurveda",
+   "nazev": "Ajurvéda",
+   "format": "obor",
+   "autor": "spolu",
+   "temata": [
+    "telo"
+   ],
+   "datum": "",
+   "perex": "Konstituce, nerovnováha a způsob života podle konkrétního člověka.",
+   "url": "https://www.paulus.yoga/ajurveda",
+   "slova": "Ajurvéda jako celostní nauka o zdraví těla, mysli a vědomí. Co jsou dóši, konstituce, trávicí oheň a denní rytmus a jak podle nich žít v rovnováze."
+  },
+  {
+   "id": "prednaska-ajurveda",
+   "nazev": "Ajurvéda",
+   "format": "zdarma",
+   "autor": "spolu",
+   "temata": [
+    "telo"
+   ],
+   "datum": "",
+   "cas": "přednáška",
+   "perex": "Bezplatná přednáška, která otevírá celý obor.",
+   "url": "https://www.paulus.yoga/ajurveda-prednaska",
+   "slova": "Ajurvéda jako celostní nauka o zdraví těla, mysli a vědomí. Co jsou dóši, konstituce, trávicí oheň a denní rytmus a jak podle nich žít v rovnováze."
+  },
+  {
+   "id": "zdarma-integrace",
+   "nazev": "Jóga & integrace",
+   "format": "zdarma",
+   "autor": "spolu",
+   "temata": [
+    "joga",
+    "telo"
+   ],
+   "datum": "",
+   "cas": "bezplatný program",
+   "perex": "Úvod do jógy jako celku. Tělo, dech, pozornost a mysl. Začít můžete krátkou patnáctiminutovou praxí.",
+   "url": "https://www.paulus.yoga/integrace",
+   "obraz": "prostor.webp",
+   "alt": "Kristýna a Daniel stojí proti sobě pod širokým nebem",
+   "kdo": "Daniel a Kristýna",
+   "slova": "Jóga jako práce s tělem, dechem, pozorností a vědomím. Kurzy, kde začít, a dlouhodobá živá škola Integrální cesta s Danielem Paulusem od září 2027."
+  },
+  {
+   "id": "zdarma-psyche",
+   "nazev": "Psyché & duše",
+   "format": "zdarma",
+   "autor": "daniel",
+   "temata": [
+    "stin",
+    "vztahy"
+   ],
+   "datum": "",
+   "cas": "bezplatný program",
+   "perex": "Základy hlubinné psychologie a práce s vlastními reakcemi a vztahy. Začít můžete dvanáctiminutovou lekcí.",
+   "url": "https://www.paulus.yoga/psyche",
+   "obraz": "daniel.webp",
+   "alt": "Daniel Paulus z profilu",
+   "poloha": "50% 25%",
+   "kdo": "Daniel",
+   "slova": "Jungova hlubinná psychologie a proces individuace. Cesta duše v pěti krocích, Mapa vnitřního světa a Práce se stínem živě online s Danielem Paulusem."
+  },
+  {
+   "id": "dzjotis-svetlo",
+   "nazev": "Džjotiš, světlo vědomí",
+   "format": "poslech",
+   "autor": "kristyna",
+   "temata": [
+    "smysl"
+   ],
+   "datum": "2026-08-01",
+   "minut": 136,
+   "perex": "Výklad džjotiše jako systému, který popisuje uspořádání sil a jejich načasování.",
+   "url": "https://podcasters.spotify.com/pod/show/paulusyoga/episodes/Djoti-svtlo-vdom--ivot--zdrav-e3mqbdr"
+  },
+  {
+   "id": "co-stoji-za-ajurvedou",
+   "nazev": "Co stojí za ajurvédou",
+   "format": "esej",
+   "autor": "kristyna",
+   "temata": [
+    "telo",
+    "tradice"
+   ],
+   "datum": "2026-02-24",
+   "minut": 14,
+   "perex": "Puruša, prakriti a tři guny. Filosofické základy, díky kterým dávají pravidla ajurvédy smysl.",
+   "url": "https://www.paulus.yoga/blog/co-stoji-za-ajurvedou-filozoficke-zaklady",
+   "yt": "mrTxbzQ3EWs",
+   "pilir": "zivot"
+  },
+  {
+   "id": "novoluni-kozoroh",
+   "nazev": "Novoluní v Kozorohu",
+   "format": "esej",
+   "autor": "kristyna",
+   "temata": [
+    "smysl",
+    "joga"
+   ],
+   "datum": "2026-01-14",
+   "minut": 3,
+   "perex": "Čas ztišení, naslouchání a otázky „Čemu jsem ochoten se zavázat?“",
+   "url": "https://www.paulus.yoga/blog/novoluni-v-kozorohu",
+   "pilir": "zivot"
+  },
+  {
+   "id": "proc-poznavat",
+   "nazev": "Proč má smysl poznávat sebe i svět",
+   "format": "video",
+   "autor": "spolu",
+   "temata": [
+    "smysl",
+    "dospivani"
+   ],
+   "datum": "2026-12-18",
+   "minut": 6,
+   "perex": "Daniel a Kristýna o tom, proč nám věci, kterým jsme věnovali kus života, někdy přestávají dávat smysl.",
+   "yt": "RClsD90N5w8",
+   "text": [
+    "V různých obdobích života si začínáme klást nové otázky. Proč někdy jednáme způsobem, kterému sami nerozumíme? Proč nám věci, kterým jsme věnovali velkou část života, přestávají dávat smysl? A co všechno ještě můžeme poznat a rozvinout?",
+    "Těmito otázkami se s Kristýnou dlouhodobě zabýváme. Kristýna se věnuje především tělesné praxi jógy a její metodice, vzdělávání učitelů jógy, ajurvédě a džjotiši. Já jógové filosofii a praxi, hlubinné psychologii, mytologii a otázkám vědomí. Zajímá nás člověk jako celek a to, jak se poznání promítá do našeho každodenního života."
+   ],
+   "obraz": "v-proc-poznavat.webp",
+   "alt": "Kristýna a Daniel Paulusovi",
+   "poloha": "50% 8%",
+   "slova": "otázky vztahy smysl tělo psychologie mytologie filosofie vědomí ajurvéda džjotiš astrologie emoce pudy instinkty touhy duchovní vývoj úsilí božství moudrost kořeny křesťanství tradice pravda objektivní sebepoznání zodpovědnost rodina společnost svět štěstí krása láska lásky jednota tvořit"
+  },
+  {
+   "id": "svoboda-koreny",
+   "nazev": "Stačí člověku svoboda, nebo potřebuje i kořeny?",
+   "format": "video",
+   "autor": "daniel",
+   "temata": [
+    "tradice",
+    "spolecnost",
+    "smysl"
+   ],
+   "datum": "2026-11-28",
+   "minut": 11,
+   "perex": "Proč bez vztahu k minulosti ztrácíme i výhled dopředu.",
+   "yt": "Cg7YzaGLLsI",
+   "text": [
+    "Pavel Milan Černý považuje rozvolňování tradičních rolí za dobrý vývoj. Já se ptám, co to znamená pro celou společnost a proč bez vztahu k minulosti ztrácíme i výhled dopředu.",
+    "Na konci jsou dvě moje poznámky z rozhovoru po natáčení. Jedna o tom, proč nechci zpátky do minulosti, druhá o tom, co s tím má společného krize středního věku."
+   ],
+   "obraz": "v-svoboda-koreny.webp",
+   "alt": "Daniel Paulus",
+   "poloha": "50% 25%",
+   "slova": "svoboda kořeny rodina tradice hodnoty minulost historie kontinuita budoucnost společnost odpovědnost hranice role muž žena manželka děti blahobyt rituál přechodový rituál potenciál spravedlnost pravda civilizace stín krize středního věku regres křesťanství šamanismus psychoterapie smysl náboženství generace"
+  },
+  {
+   "id": "sebepoznani",
+   "nazev": "Kdy se sebepoznání projeví v obyčejném životě?",
+   "format": "video",
+   "autor": "daniel",
+   "temata": [
+    "vztahy",
+    "odpovednost",
+    "joga"
+   ],
+   "datum": "2026-12-11",
+   "minut": 10,
+   "perex": "O práci, kterou na partnerovi často nevidíme, a o vnitřním rozvoji, který musí být vidět v obyčejném dni.",
+   "yt": "zOQm52glCJs",
+   "text": [
+    "Mluvíme o ocenění práce, kterou na partnerovi často nevidíme, a o tom, že vnitřní rozvoj musí být vidět v obyčejném dni. Pokud jsem vymeditovaný a nedokážu se postarat o děti, je to zase únik.",
+    "Výběr z rozhovoru s Pavlem Milanem Černým."
+   ],
+   "obraz": "v-sebepoznani.webp",
+   "alt": "Daniel Paulus",
+   "poloha": "50% 25%",
+   "slova": "domácnost rodina děti ocenění uznání úcta neúcta vztah vztahy partner partnerství manželství muž žena únava práce péče posvátnost odpovědnost oběť souhlas závislost kritika vulgarita stabilita spolehlivost každodennost duchovní život spiritualita meditace nespokojenost vděčnost"
+  },
+  {
+   "id": "pozornost",
+   "nazev": "Tělo je zde. Kde je pozornost?",
+   "format": "video",
+   "autor": "daniel",
+   "temata": [
+    "joga",
+    "vztahy"
+   ],
+   "datum": "2026-12-19",
+   "minut": 3,
+   "perex": "Sedíte večer s partnerem, fyzicky tam jste, ale kde jste v tu chvíli svou pozorností?",
+   "yt": "wV77ojmHnrM",
+   "text": [
+    "Sedíte večer s partnerem, fyzicky tam jste, ale kde jste v tu chvíli svou pozorností? Necelé tři minuty z úvodní přednášky s krátkým cvičením, které si můžete hned vyzkoušet.",
+    "To, co se učíme pozorovat během desetiminutové meditace, se odehrává každou chvíli našeho života. Když si všimneme, z jaké pozice jednáme a co se nás dotklo, vznikne mezi tím, co se stalo, a naší reakcí odstup."
+   ],
+   "obraz": "v-pozornost.webp",
+   "alt": "Daniel Paulus",
+   "poloha": "50% 25%",
+   "slova": "pozornost tělo práce partner vztah přítomnost odpočinek odpočívat meditace dech nádech výdech kritika únava reakce odstup všímavost každodennost poslouchat naslouchání"
+  },
+  {
+   "id": "mytologie-pohadky",
+   "nazev": "Co nám říkají mýty a pohádky",
+   "format": "video",
+   "autor": "daniel",
+   "temata": [
+    "myty",
+    "tradice"
+   ],
+   "datum": "2025-03-09",
+   "minut": 44,
+   "perex": "Rozhovor s Martinem o Prométheovi, Osirisovi a Červené karkulce.",
+   "yt": "uUpJZGXZ3KE",
+   "text": [
+    "Co je mýtus a proč mu lidé rozumějí v různých kulturách? S Martinem mluvíme o Prométheovi, Ragnaröku a Osirisovi, o Červené karkulce z pohledu hlubinné psychologie a o tom, proč jsou pohádky důležité pro děti i pro dospělé."
+   ],
+   "obraz": "v-mytologie-pohadky.webp",
+   "alt": "Daniel Paulus",
+   "poloha": "50% 25%",
+   "slova": "mýtus mýty pohádky příběh archetyp symbol hrdina matka dítě děti rodina výchova škola morálka hodnoty transformace smrt znovuzrození kříž Ježíš božstvo Bůh Genesis stvoření Prometheus Ragnarök Usir kolektivní nevědomí emoce vyprávění kořeny vykořenění tradice kultura dobro odvaha přátelství pravda rodiče prarodiče psychologie Disney Petiška evoluce psychosomatika osobnost"
+  },
+  {
+   "id": "kabir",
+   "nazev": "Kabír",
+   "format": "video",
+   "autor": "daniel",
+   "temata": [
+    "krasa",
+    "tradice",
+    "joga"
+   ],
+   "datum": "2023-09-29",
+   "minut": 24,
+   "perex": "Verše indického mystického básníka.",
+   "yt": "GSJrFY2AZqg",
+   "text": [
+    "Kabír byl indický mystický básník a světec. Jeho verše ovlivnily hnutí bhakti. Díl z řady Slova moudrých."
+   ],
+   "obraz": "v-kabir.webp",
+   "alt": "Kabír na indické malbě",
+   "poloha": "50% 25%",
+   "slova": "bůh boha duše duch láska lásky milenec milovaný guru mistr smrt život vysvobození pouta mysl pýcha hněv chtivost vášně tělo zahrada lotos brahma brahman mája nekonečno vesmír hinduisté muslimové kasta kněz bojovník svatyně katedrála synagoga pravda touha strach smutek pochybnosti světlo hudba védy avatar oddanost hledání básník mystik labuť měsíc slunce prázdnota"
+  },
+  {
+   "id": "joga-zklidneni",
+   "nazev": "Jóga pro zklidnění po náročném dni",
+   "format": "video",
+   "autor": "kristyna",
+   "temata": [
+    "telo",
+    "joga"
+   ],
+   "datum": "2026-12-21",
+   "minut": 27,
+   "perex": "Praxe s Kristýnou, která pracuje hlavně s délkou výdechu.",
+   "yt": "RtgRaUjGdZE",
+   "text": [
+    "Praxe, která vám pomůže ztišit celodenní hluk a stáhnout se do těla, abyste turbulence dne mohli ustát ve větším klidu a s větším nadhledem. Vede ji Kristýna a pracuje hlavně s délkou výdechu.",
+    "Budete potřebovat podložku, popruh nebo ručník a případně polštář pod kolena."
+   ],
+   "obraz": "v-joga-zklidneni.webp",
+   "alt": "Kristýna při cvičení venku na trávě",
+   "poloha": "50% 25%"
+  },
+  {
+   "id": "un-proc",
+   "nazev": "Nesouhlasit neznamená bojovat",
+   "format": "video",
+   "autor": "spolu",
+   "temata": [
+    "nesouhlas",
+    "vztahy"
+   ],
+   "datum": "2026-11-20",
+   "minut": 13,
+   "perex": "Proč jsme s Kristýnou založili Umění nesouhlasu.",
+   "yt": "TLUBAE16Y9E",
+   "text": [
+    "S Kristýnou rádi diskutujeme. Ne vždycky se shodneme a nevidíme v tom žádný problém. Odlišný pohled nám pomáhá prověřit vlastní názor a někdy ho i přehodnotit.",
+    "Zároveň vidíme, jak těžké je dnes vést věcný rozhovor. Jedni jsou pevně přesvědčení o své pravdě a už nenaslouchají. Druzí mají znalosti a zajímavé názory, ale neumějí je vyslovit nebo se bojí za nimi stát.",
+    "Proto vzniká Umění nesouhlasu. V tomto videu mluvíme o tom, jakou podobu mohou rozhovory mít a jak se do nich můžete zapojit."
+   ],
+   "rada": "un",
+   "slova": "nesouhlas rozhovor diskuse konflikt názor konfrontace chyba omyl vztah hranice pravda druhý člověk bublina naslouchání porozumění kontext agrese vítězství odvaha postoj integrita"
+  },
+  {
+   "id": "devadesat-procent",
+   "nazev": "90 % vaší osobnosti je skryto",
+   "format": "video",
+   "autor": "daniel",
+   "temata": [
+    "stin",
+    "odpovednost"
+   ],
+   "datum": "2026-07-24",
+   "minut": 20,
+   "perex": "Kolik svobody nám zbývá, když většinu sebe nevidíme?",
+   "yt": "BBc6uYymt4Q",
+   "text": [
+    "Mluvíme o svobodné vůli. Ale pokud většina naší osobnosti zůstává skrytá v nevědomí, kolik svobody nám ve skutečnosti zbývá?",
+    "V tomto videu se dívám na stín podle hlubinné psychologie, na personu a masky, které nosíme, a na to, jak zvědomění skrytých vzorců vrací člověku možnost skutečně se rozhodovat."
+   ],
+   "obraz": "v-devadesat-procent.webp",
+   "alt": "Daniel Paulus",
+   "poloha": "50% 25%",
+   "zvuk": {
+    "url": "https://podcasters.spotify.com/pod/show/paulusyoga/episodes/90--va-osobnosti-je-skryto--Jak-svobodn-tedy-jste---Psych--due-e3mgvtb",
+    "minut": 20
+   },
+   "slova": "svoboda vůle vědomí nevědomí stín osobnost persona maska role Jung rodiče výchova dětství autorita poslušnost hranice partner vztahy strach přijetí emoce trauma vzpomínky paměť reakce vzorce naprogramování meditace kontemplace energie potlačení práce se stínem rozhodování sebeobraz"
+  }
+ ],
+ "zacit": {
+  "programy": [
+   "zdarma-integrace",
+   "zdarma-psyche"
+  ],
+  "obory": [
+   [
+    "obor-joga",
+    "prednaska-joga"
+   ],
+   [
+    "obor-psychologie",
+    "prednaska-psychologie"
+   ],
+   [
+    "obor-meditace",
+    "prednaska-meditace"
+   ],
+   [
+    "obor-tantra",
+    "prednaska-tantra"
+   ],
+   [
+    "obor-mytologie",
+    null
+   ],
+   [
+    "obor-dzjotis",
+    "prednaska-dzjotis"
+   ],
+   [
+    "obor-ajurveda",
+    "prednaska-ajurveda"
+   ]
+  ]
+ },
+ "nejnovejsi": {
+  "pocet": 3,
+  "poznamka": "Automaticky nejnovější dílo z každé řady nebo formátu, které není ve výběru nahoře. Do \"pripnout\" lze dát id, které má být první.",
+  "pripnout": ""
+ },
+ "hlavni": [
+  "ardzuna"
+ ],
+ "archiv": {
+  "poznamka": "Trojice starších děl. Každý týden se na stránce ukáže jiná.",
+  "trojice": [
+   [
+    "zeleny-rytir",
+    "sny",
+    "co-je-ajurveda"
+   ],
+   [
+    "co-je-joga",
+    "milgram",
+    "jung-stin"
+   ],
+   [
+    "kral-rybar",
+    "trickster",
+    "co-stoji-za-ajurvedou"
+   ],
+   [
+    "vlastni-praxe",
+    "gebser",
+    "mantra"
+   ],
+   [
+    "co-je-krija",
+    "anima-animus",
+    "novoluni-kozoroh"
+   ]
+  ]
+ },
+ "knihovna": [
+  {
+   "autor": "",
+   "nazev": "Bhagavadgíta",
+   "rok": "",
+   "dila": [
+    "ardzuna",
+    "co-stoji-za-ajurvedou"
+   ]
+  },
+  {
+   "autor": "C. G. Jung",
+   "nazev": "Vzpomínky, sny, myšlenky",
+   "rok": "1962",
+   "dila": [
+    "sny"
+   ]
+  },
+  {
+   "autor": "C. G. Jung",
+   "nazev": "Moderní mýtus o věcech vídaných na nebi",
+   "rok": "1958",
+   "dila": [
+    "jung-ufo"
+   ]
+  },
+  {
+   "autor": "Robert Bly",
+   "nazev": "A Little Book on the Human Shadow",
+   "rok": "1988",
+   "dila": []
+  },
+  {
+   "autor": "Marie-Louise von Franz",
+   "nazev": "Shadow and Evil in Fairy Tales",
+   "rok": "1974",
+   "dila": [
+    "pachatele-dobra",
+    "milgram"
+   ]
+  },
+  {
+   "autor": "Erich Neumann",
+   "nazev": "Depth Psychology and a New Ethic",
+   "rok": "1949",
+   "dila": [
+    "pachatele-dobra"
+   ]
+  },
+  {
+   "autor": "Robert A. Johnson",
+   "nazev": "He",
+   "rok": "1974",
+   "dila": [
+    "kral-rybar"
+   ]
+  },
+  {
+   "autor": "Chrétien z Troyes",
+   "nazev": "Perceval neboli Příběh o grálu",
+   "rok": "kolem 1180 až 1190",
+   "dila": [
+    "kral-rybar"
+   ]
+  },
+  {
+   "autor": "Wolfram z Eschenbachu",
+   "nazev": "Parzival",
+   "rok": "kolem 1200 až 1210",
+   "dila": [
+    "kral-rybar"
+   ]
+  },
+  {
+   "autor": "Neznámý autor",
+   "nazev": "Sir Gawain and the Green Knight",
+   "rok": "konec 14. století",
+   "dila": [
+    "zeleny-rytir"
+   ]
+  },
+  {
+   "autor": "Stanley Milgram",
+   "nazev": "Obedience to Authority",
+   "rok": "1974",
+   "dila": [
+    "milgram"
+   ]
+  },
+  {
+   "autor": "Jean Gebser",
+   "nazev": "Ursprung und Gegenwart",
+   "rok": "1949 až 1953",
+   "dila": [
+    "gebser"
+   ]
+  },
+  {
+   "autor": "Georges de La Tour",
+   "nazev": "Svatý Josef tesař, obraz",
+   "rok": "kolem 1642",
+   "dila": []
+  }
+ ],
+ "formular": "",
+ "pilire": {
+  "psyche": {
+   "nazev": "Psyché & duše",
+   "barva": "#0E2A35"
+  },
+  "joga": {
+   "nazev": "Jóga & integrace",
+   "barva": "#B7844E"
+  },
+  "zivot": {
+   "nazev": "Život & zdraví",
+   "barva": "#5E6B3B"
+  }
+ },
+ "souvislosti": {
+  "vztahy": "láska milovat zamilovanost partnerství partner manželství manžel manželka rozchod rozvod žárlivost blízkost přátelství intimita sex sexualita rodiče otec matka syn dcera děti výchova samota osamělost",
+  "smysl": "vyhoření prázdnota deprese motivace poslání cíl spokojenost štěstí naděje víra bůh",
+  "stin": "hněv vztek závist žárlivost pýcha stud vina zloba nenávist trauma nevědomí projekce",
+  "odpovednost": "svědomí morálka etika rozhodnutí volba zodpovědnost poslušnost autorita",
+  "telo": "zdraví nemoc bolest únava spánek strava jídlo trávení stres dech cvičení energie",
+  "joga": "dech ásána pránájáma klid ticho koncentrace soustředění samádhi čakra kundaliní relaxace uvolnění",
+  "spolecnost": "politika kultura civilizace dav média demokracie škola",
+  "tradice": "předci kořeny náboženství křesťanství hinduismus rituál obřad guru učitel",
+  "myty": "pohádka pohádky legenda bohové hrdina archetyp symbol sen",
+  "nesouhlas": "konflikt hádka spor diskuse kritika debata názor hranice",
+  "dospivani": "dospělost stárnutí stáří mládí krize odchod domov věk smrt"
+ }
+}
