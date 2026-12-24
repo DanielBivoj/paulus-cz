@@ -256,7 +256,7 @@
  "dila": [
   {
    "id": "foto-listy",
-   "nazev": "Vzorce v přírodě",
+   "nazev": "Zblízka",
    "format": "foto",
    "autor": "daniel",
    "temata": [
@@ -264,7 +264,7 @@
    ],
    "datum": "2026-12-24",
    "minut": 1,
-   "misto": "Kostarika, prosinec 2026",
+   "misto": "Henry David Thoreau. Kostarika, prosinec 2026",
    "obraz": "vzorec-1.webp",
    "alt": "Palmový list, z osy vybíhají na obě strany pravidelné úzké lístky",
    "serie": [
@@ -281,8 +281,12 @@
      "alt": "Zelený list s hustou sítí žlutých žilek a tmavými skvrnami"
     }
    ],
-   "slova": "vzorec vzorce fraktál fraktály struktura větvení síť geometrie příroda listy list palma strom rostlina žilky zelená červená makro detail fotografie série",
-   "perex": "Od palmového listu až k síti nejjemnějších žilek."
+   "slova": "zblízka krása detail Thoreau citát pozornost vnímání vzorec vzorce fraktál struktura síť příroda listy list palma strom rostlina žilky zelená červená makro fotografie série",
+   "perex": "„Příroda snese i ten nejbližší pohled. Zve nás, abychom sklonili oči k jejímu nejmenšímu lístku…“",
+   "vers": [
+    "„Příroda snese i ten nejbližší pohled. Zve nás, abychom sklonili oči k jejímu nejmenšímu lístku…“"
+   ],
+   "podpis": "Henry David Thoreau"
   },
   {
    "id": "foto-nadeje",
