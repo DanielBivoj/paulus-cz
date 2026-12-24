@@ -41,7 +41,7 @@ VID={v[0] for v in K['vyber']}|{HL}|{x[0] for x in AKT}
 NOVE=[];_r=set();_p=K['nejnovejsi'].get('pripnout')
 for d in sorted(DILA,key=lambda d:(d['id']==_p,d.get('datum','')),reverse=True):
     k=d.get('rada') or d['format']
-    if len(NOVE)<K['nejnovejsi']['pocet'] and d['id'] not in VID and d['format'] not in('foto','obor','zdarma') and d.get('stav')!='koncept' and (k not in _r or d['id']==_p): NOVE.append(d['id']);_r.add(k)
+    if len(NOVE)<K['nejnovejsi']['pocet'] and d['id'] not in VID and (d['format'] not in('foto','obor','zdarma') or d.get('serie')) and d.get('stav')!='koncept' and (k not in _r or d['id']==_p): NOVE.append(d['id']);_r.add(k)
 rada=[];soucet=0
 for v in K['vyber']:
     if v[0] not in P or v[0]==HL: continue
@@ -105,6 +105,8 @@ def kolo():
         w+=f'<path d="M150 104L{150+92*math.cos(t):.1f} {104+92*math.sin(t):.1f}A92 92 0 0 1 {150+92*math.cos(u):.1f} {104+92*math.sin(u):.1f}Z" fill="{x}" stroke="#EFE3CF" stroke-width="2.5"/>'
     return f'<div class="kruh"><svg viewBox="0 0 300 330" aria-hidden="true"><g class="kolo">{w}</g><path d="M136 236c-5-6-10-10-9-14 7 3 14 1 25 1s18 2 25-1c1 4-4 8-9 14 27 11 49 36 49 58 0 21-25 30-65 30s-66-9-66-30c0-22 23-47 50-58z" fill="#3b2817"/><path d="M133 236c12 4 26 4 38 0" fill="none" stroke="#E0A04D" stroke-width="4" stroke-linecap="round"/></svg></div>'
 
+def fotek(d):
+    n=1+len(d.get('serie',[])); return '' if n==1 else f'{n}\u00a0fotografi'+('e' if n<5 else 'í')
 def dlazdice(d):
     f,un=d['format'],d.get('rada')=='un'
     n,s,v=VYB.get(d['id'],('',4,''))
@@ -123,7 +125,7 @@ def dlazdice(d):
     elif f=='vizual': o=f'<div class="ok">{img(" class=ob")}</div><div class="tx">{S}{H}{X}{M}</div>'
     elif f=='video': o=f'<div class="ok">{img(" class=ob")}<i class="hr"></i></div><div class="tx">{S}{H}{X}{M}</div>'
     elif f=='foto' and d.get('vzhled')=='prani': o=f'<div class="ok">{img(" class=ob")}</div><div class="tx"><blockquote>{re.sub(r"</svg>(.*?)</span></p>$",r"</svg><span>\1</span></span></p>",iniciala.odstavec("<br>".join(E(v) for v in d["vers"]),sum(map(ord,d["id"]))),flags=re.S)}<cite>{E(d["podpis"])}</cite></blockquote>{H}<p class="mi">{E(d["misto"].split(". ",1)[1])}. Foto Daniel Paulus</p>{M}</div>'
-    elif f=='foto': o=f'<div class="ok">{img(" class=ob")}</div><div class="tx">{H}{X}<p class="mi">{E(d["misto"])}</p>{M}</div>'
+    elif f=='foto': o=f'<div class="ok">{img(" class=ob")}</div><div class="tx">{H}{X}<p class="mi">{E(d["misto"])}{". "+fotek(d) if fotek(d) else ""}</p>{M}</div>'
     elif f=='otazka': o=S+H+X+M+f'<p class="pol"><a class="odk" href="{OT}#polozit">Položit vlastní otázku</a></p>'
     elif f=='rozhovor' and vlastni(d): kl+=' sv'; o=f'<div class="ok">{img(" class=ob")}<i class="hr"></i></div><div class="tx">{S}<p class="kd">{E(d["kdo"])}</p>{H}{X}{M}</div>'
     elif f=='rozhovor':
@@ -136,6 +138,7 @@ def dlazdice(d):
         if pil: sty=f'--b:{pil["barva"]};--t:{"#1B130B" if svetla(pil["barva"]) else "#F2EADC"};'
     hled=' '.join([d['nazev'],d.get('perex',''),d.get('misto',''),' '.join(k['autor']+' '+k['nazev'] for k in PRA.get(d['id'],[])),d.get('kdo',''),d.get('porad',''),AUT[d['autor']],pil['nazev'] if pil else '',FO[f]['jeden'],R.get(d.get('rada'),{}).get('nazev','')]+[T[t]['nazev'] for t in d['temata']])
     at={'id':d['id'],'f':f,'r':d.get('rada',''),'m':' '.join(d['temata']),'a':d['autor'],'minut':d.get('minut',''),'d':d.get('datum',''),'p':' '.join(filter(None,['video' if d.get('yt') else '','poslech' if d.get('zvuk') else ''])),'h':hled,'v':n,'s':s,'t':v}
+    if d.get('serie'): at['serie']=json.dumps([[otisk(x['obraz']),x['alt']] for x in d['serie']],ensure_ascii=False)
     if d.get('vers'): at.update(vers='\n'.join(d['vers']),podpis=d['podpis'])
     return f'<article class="{kl} s{s}{" "+v if v else ""}" style="{sty}--s:{s}"'+''.join(f' data-{k}="{E0(str(x))}"' for k,x in at.items())+('' if n else ' hidden')+f'>{o}</article>'
 
@@ -165,7 +168,7 @@ def skryte():
 def rejstrik():
     o=''
     for d in sorted((x for x in DILA if x['format'] not in('obor','zdarma')),key=lambda d:d['datum'],reverse=True):
-        o+=f'<details id="i-{d["id"]}"><summary><b>{E(d["nazev"])}</b><span>{(R["un"]["nazev"] if d.get("rada")=="un" else FO[d["format"]]["jeden"])}</span><span class="au">{AUT[d["autor"]]}</span><span>{cas(d) if d["format"]!="foto" else ""}</span></summary><div class="vn"><div><p>{E(d.get("perex") or d.get("misto"))}</p>{tm(d)}{pristup(d,"Otevřít").replace("<a ","<a class=odk ").replace("<button ","<button class=tl ")}</div><div>{sou(d)}{prameny(d)}</div></div></details>'
+        o+=f'<details id="i-{d["id"]}"><summary><b>{E(d["nazev"])}</b><span>{(R["un"]["nazev"] if d.get("rada")=="un" else FO[d["format"]]["jeden"])}</span><span class="au">{AUT[d["autor"]]}</span><span>{cas(d) if d["format"]!="foto" else fotek(d)}</span></summary><div class="vn"><div><p>{E(d.get("perex") or d.get("misto"))}</p>{tm(d)}{pristup(d,"Otevřít").replace("<a ","<a class=odk ").replace("<button ","<button class=tl ")}</div><div>{sou(d)}{prameny(d)}</div></div></details>'
     return o
 def kolekce():
     o=''

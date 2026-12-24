@@ -255,6 +255,35 @@
  ],
  "dila": [
   {
+   "id": "foto-listy",
+   "nazev": "Listy",
+   "format": "foto",
+   "autor": "daniel",
+   "temata": [
+    "krasa"
+   ],
+   "datum": "2026-12-24",
+   "minut": 1,
+   "misto": "Kostarika, prosinec 2026",
+   "obraz": "listy-1.webp",
+   "alt": "Tmavý list s červenými žilkami zblízka",
+   "serie": [
+    {
+     "obraz": "listy-2.webp",
+     "alt": "Tmavě zelený list se světlými žilkami"
+    },
+    {
+     "obraz": "listy-3.webp",
+     "alt": "Zelený list se žlutými žilkami a tmavými skvrnami"
+    },
+    {
+     "obraz": "listy-4.webp",
+     "alt": "Červená vláknitá pochva palmového listu v trávě"
+    }
+   ],
+   "slova": "listy list strom rostlina žilky zelená červená makro detail příroda prales zahrada palma fotografie série"
+  },
+  {
    "id": "foto-nadeje",
    "nazev": "Naděje",
    "format": "foto",
