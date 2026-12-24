@@ -256,7 +256,7 @@
  "dila": [
   {
    "id": "foto-listy",
-   "nazev": "Listy",
+   "nazev": "Vzorce v přírodě",
    "format": "foto",
    "autor": "daniel",
    "temata": [
@@ -265,23 +265,24 @@
    "datum": "2026-12-24",
    "minut": 1,
    "misto": "Kostarika, prosinec 2026",
-   "obraz": "listy-1.webp",
-   "alt": "Tmavý list s červenými žilkami zblízka",
+   "obraz": "vzorec-1.webp",
+   "alt": "Palmový list, z osy vybíhají na obě strany pravidelné úzké lístky",
    "serie": [
     {
-     "obraz": "listy-2.webp",
-     "alt": "Tmavě zelený list se světlými žilkami"
+     "obraz": "vzorec-2.webp",
+     "alt": "Zelený list, z hlavní žilky se větví menší"
     },
     {
-     "obraz": "listy-3.webp",
-     "alt": "Zelený list se žlutými žilkami a tmavými skvrnami"
+     "obraz": "vzorec-3.webp",
+     "alt": "Tmavý list s červenými žilkami zblízka"
     },
     {
-     "obraz": "listy-4.webp",
-     "alt": "Červená vláknitá pochva palmového listu v trávě"
+     "obraz": "vzorec-4.webp",
+     "alt": "Zelený list s hustou sítí žlutých žilek a tmavými skvrnami"
     }
    ],
-   "slova": "listy list strom rostlina žilky zelená červená makro detail příroda prales zahrada palma fotografie série"
+   "slova": "vzorec vzorce fraktál fraktály struktura větvení síť geometrie příroda listy list palma strom rostlina žilky zelená červená makro detail fotografie série",
+   "perex": "Od palmového listu až k síti nejjemnějších žilek."
   },
   {
    "id": "foto-nadeje",
