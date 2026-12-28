@@ -70,7 +70,7 @@ def sdil(d):
     return d['url']
 def pristup(d,obsah,up=''):
     if d['format']=='foto': return f'<button type="button" data-galerie="{d["id"]}">{obsah}</button>'
-    return f'<a href="{E0(odkaz(d,up))}">{obsah}</a>'
+    return f'<a href="{E0(odkaz(d,up))}" data-dale="{d["id"]}">{obsah}</a>'
 SR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.500S3 15.300 3 8.900A4.800 4.800 0 0 1 12 6.600 4.800 4.800 0 0 1 21 8.900c0 6.400-9 11.600-9 11.600Z"/></svg>'
 SD='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3.500M7.500 7.500 12 3l4.500 4.500M5 12v8.500h14V12"/></svg>'
 def reakce(d,up='',popis=False):
@@ -202,7 +202,7 @@ def knihovna():
 def nesouhlas():
     U=sorted((d for d in DILA if d.get('rada')=='un' and d['format']!='video'),key=lambda d:d['datum'],reverse=True);o=''
     for f,n in(('rozbor','Rozbory'),('esej','Eseje'),('zapisek','Poznámky')):
-        o+=f'<div><h3>{n}</h3><ul>'+''.join(f'<li><a href="{d["url"]}"><b>{E(d["nazev"])}</b><span>{E(", ".join(filter(None,[d.get("kdo") or AUT[d["autor"]],cas(d)])))}</span></a></li>' for d in U if d['format']==f)+'</ul></div>'
+        o+=f'<div><h3>{n}</h3><ul>'+''.join(f'<li><a href="{d["url"]}" data-dale="{d["id"]}"><b>{E(d["nazev"])}</b><span>{E(", ".join(filter(None,[d.get("kdo") or AUT[d["autor"]],cas(d)])))}</span></a></li>' for d in U if d['format']==f)+'</ul></div>'
     return o
 def archiv():
     x=''.join(dlazdice(P[x]) for t in TRO for x in t)
@@ -216,7 +216,7 @@ te=opt('','cokoli')+''.join(opt(k,t['nazev'],f' data-u="{t["studium"]["url"]}" d
 import hledani,iniciala
 SOUV=json.dumps({t:' '.join(sorted(set(hledani.slova(x)))) for t,x in K['souvislosti'].items()}); KONC=json.dumps({'k':hledani.KON,'v':hledani.VYJ})
 _h=json.load(open('hledani.json',encoding='utf-8')); open('hledani.js','w',encoding='utf-8').write('window.TVORBA_SLOVA='+json.dumps({d['id']:_h[d['id']] for d in DILA if d['id'] in _h},separators=(',',':')))
-FACES=open('pisma.css').read(); CSS=open('styl.css').read()+iniciala.CSS; JS=open('spolecne.js').read()+open('tvorba.js').read()
+FACES=open('pisma.css').read(); CSS=open('styl.css').read()+iniciala.CSS; MER=open('mereni.js').read(); JS=MER+open('spolecne.js').read()+open('tvorba.js').read()
 GTM='' if NAHLED else "<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-W7CCFJW')</script>"
 def stranka(titul,popis,telo,skript='',up='',cesta='',sdileni='',obr='og-tvorba.jpg',ld=''):
     css=(FACES+CSS+ram.CSS).replace('url(assets/','url('+up+'assets/')
@@ -233,7 +233,7 @@ hlavni=f'''<main><div class="w"><div class="uvod">{iniciala.nadpis()}
 <div class="stavv" id="vysledek" hidden aria-live="polite"><h2 id="nadpis"></h2><span id="pocet"></span><a id="studium" hidden></a><button type="button" id="zrus">Zpět na celou Tvorbu</button></div>
 {svatky()}<div class="zed" id="zed" data-trojice='{json.dumps(TRO)}' data-souv='{SOUV}' data-kon='{KONC}'>{"" if AKT else '<h2 class="hlz vh" data-v="0">Právě doporučujeme</h2>'+dlazdice(P[HL])}<h2 class="hlz" data-v="2">Nově v Tvorbě</h2>{"".join(dlazdice(P[x]) for x in NOVE)}<h2 class="hlz" data-v="19">Náš výběr</h2>{"".join(dlazdice(P[x]) for x in VYB if x not in NOVE and x!=HL and x not in {a[0] for a in AKT})}<p class="vicv" data-v="59"><button class="tl" type="button">Ukázat celý výběr</button></p><h2 class="hlz" data-v="60">Z archivu</h2>{archiv()}{"".join(dlazdice(d) for d in DILA if d["id"] not in VYB and not any(d["id"] in t for t in TRO))}{skryte()}</div><p class="dalsi"><button class="tl" id="dalsi" type="button" hidden></button></p></div>
 <div id="dal"><section class="kol" id="kolekce"><div class="w"><h2 class="hl">Kolekce</h2><div class="tri">{kolekce()}</div></div></section>
-<section class="un"><div class="w"><div class="uh"><div><h2>Umění nesouhlasu</h2><p>Myslet samostatně. Mluvit odvážně. Nesouhlasit kultivovaně.</p></div>{VES}</div><div class="ut">{nesouhlas()}</div><p class="uz"><a href="{E0(odkaz(P["un-proc"]))}">Proč projekt vznikl, video</a><a href="https://www.umeninesouhlasu.cz/">Celý projekt na umeninesouhlasu.cz</a></p></div></section>
+<section class="un"><div class="w"><div class="uh"><div><h2>Umění nesouhlasu</h2><p>Myslet samostatně. Mluvit odvážně. Nesouhlasit kultivovaně.</p></div>{VES}</div><div class="ut">{nesouhlas()}</div><p class="uz"><a href="{E0(odkaz(P["un-proc"]))}" data-dale="un-proc">Proč projekt vznikl, video</a><a href="https://www.umeninesouhlasu.cz/">Celý projekt na umeninesouhlasu.cz</a></p></div></section>
 <section class="kni" id="knihovna"><div class="w"><h2 class="hl">Knihovna</h2><p class="lead">Knihy, příběhy a obrazy, ze kterých vycházíme, a co z nich u nás vzniklo.</p>{knihovna()}</div></section>
 <section class="rejstrik w" id="vse"><h2 class="hl">Celý přehled</h2>{rejstrik()}<button class="tl" id="vic" type="button" hidden></button><p class="vse-t">Tady je výběr. Všechny psané texty najdete na stránce <a class="odk" href="https://www.paulus.yoga/blog">Eseje a články</a>.</p></section>
 <section class="zac"><div class="w"><h2>Kde začít</h2><div class="z2">{zacit()}</div></div></section></div></main><p id="toast" role="status"></p>
@@ -247,8 +247,8 @@ odp=json.load(open('odpovedi.json',encoding='utf-8')); o=''
 for a in odp:
     if a['id'] not in P: continue
     d=P[a['id']]; up='' if NAHLED else '../'
-    s=''.join(f'<li><a href="{E0(odkaz(x,up))}">{E(x["nazev"])}</a></li>' for x in souvisi(d) if x['format']!='foto')
-    o+=f'<article class="dop"><div><p>{E(a["odkud"])}</p><h2>{E(d["nazev"])}</h2></div><div class="od">{"".join(f"<p>{E(p)}</p>" for p in a["text"])}<p class="pd">{E(a["podpis"])}</p><p><a class="odk" href="{E(d["url"])}">Celá odpověď, {cas(d)}</a></p><div class="sou"><b class="so">Souvisí s tím</b><ul>{s}</ul></div></div></article>'
+    s=''.join(f'<li><a href="{E0(odkaz(x,up))}" data-dale="{x["id"]}">{E(x["nazev"])}</a></li>' for x in souvisi(d) if x['format']!='foto')
+    o+=f'<article class="dop"><div><p>{E(a["odkud"])}</p><h2>{E(d["nazev"])}</h2></div><div class="od">{"".join(f"<p>{E(p)}</p>" for p in a["text"])}<p class="pd">{E(a["podpis"])}</p><p><a class="odk" href="{E(d["url"])}" data-dale="{d["id"]}">Celá odpověď, {cas(d)}</a></p><div class="sou"><b class="so">Souvisí s tím</b><ul>{s}</ul></div></div></article>'
 ZP='index.html' if NAHLED else '../'
 ot=f'''<main><div class="w"><div class="uvod"><a class="zpet" href="{ZP}">← Zpět do Tvorby</a>{iniciala.nadpis_otazky()}<p class="veta" style="line-height:1.4">Otázky, které nám posíláte, a naše odpovědi. O józe, vztazích, poznání, zdraví, spiritualitě i obyčejném životě.</p><div class="pod"><a class="tl p" href="#polozit">Položit otázku</a></div></div>{o}</div>
 <section class="fo" id="polozit"><div class="w fg"><div class="fl"><img src="{"" if NAHLED else "../"}assets/spolecny.webp" alt="Kristýna a Daniel Paulusovi"><h2>Napište nám</h2><p>Zajímá nás, na co se ptáte a nad čím přemýšlíte. Každou zprávu si přečteme a k některým otázkám se vrátíme v textech, videích nebo rozhovorech.</p></div>
@@ -257,7 +257,7 @@ ot=f'''<main><div class="w"><div class="uvod"><a class="zpet" href="{ZP}">← Zp
 <div class="pp2"><label>Jméno<input type="text" id="jm" autocomplete="name" placeholder="nepovinné"></label><label>Váš e-mail<input type="email" id="em" autocomplete="email" required></label></div>
 <label class="zs"><input type="checkbox" id="sv"><span>Otázku i s odpovědí můžete zveřejnit, bez mého jména.</span></label><input id="we" tabindex="-1" autocomplete="off" aria-hidden="true">
 <button class="tl p" id="od">Odeslat</button><p id="hot" role="status"></p></form></div></section></main>'''
-fj=f"var URL_ODESLANI={json.dumps(K.get('formular',''))},NAHLED={str(NAHLED).lower()};"+open('otazky.js').read()
+fj=f"var URL_ODESLANI={json.dumps(K.get('formular',''))},NAHLED={str(NAHLED).lower()};"+MER+open('otazky.js').read()
 if NAHLED: open('vase-otazky.html','w',encoding='utf-8').write(stranka('Vaše otázky','Otázky čtenářů a odpovědi Daniela a Kristýny Paulusových.',ot,fj,'','vase-otazky/'))
 else:
     os.makedirs('vase-otazky',exist_ok=True); open('vase-otazky/index.html','w',encoding='utf-8').write(stranka('Vaše otázky a naše odpovědi · INFO | PAULUS','Otázky, které nám posíláte, a odpovědi Daniela a Kristýny Paulusových. O józe, vztazích, poznání, zdraví i obyčejném životě. Zeptat se můžete i vy.',ot,fj,'../','vase-otazky/','Vaše otázky · Daniel a Kristýna Paulusovi','og-otazky.jpg'))
@@ -265,11 +265,11 @@ else:
 up='' if NAHLED else '../';kt=''
 for k in KNIHY:
     b=k['kniha'];d=[x for x in k['dila'] if x in P]
-    kt+=f'<article class="kniha" id="{b["slug"]}"><div class="ko">{prebal(k,up)}</div><div class="kx"><h2>{E(k["nazev"])}</h2><p class="ka">{E(k["autor"])}, {E(k["rok"])}<br>{E(b["jazyk"])}{" <a class=odk href="+chr(34)+E0(b["odkaz"][1])+chr(34)+" target=_blank rel=noopener>"+E(b["odkaz"][0])+"</a>" if b.get("odkaz") else ""}</p>{"".join(f"<p>{E(x)}</p>" for x in b["o"])}'+(f'<p class="kc">„{E(b["citat"])}“ <span>{E(k["autor"])}, z předmluvy, vlastní překlad</span></p>' if b.get('citat') else '')+f'<h3>Co si z ní beru</h3>{"".join(f"<blockquote>{E(x)}</blockquote>" for x in b["my"])}<p class="kz">Daniel. {E(b["zdroj"])}.</p><h3>Kde začít číst</h3>{"".join(f"<p>{E(x)}</p>" for x in b["kde"])}<h3>Co z ní u nás vzniklo</h3><p>{", ".join("<a class=odk href="+chr(34)+E0(odkaz(P[x],up))+chr(34)+">"+E(P[x]["nazev"])+"</a>" for x in d)}</p></div></article>'
+    kt+=f'<article class="kniha" id="{b["slug"]}"><div class="ko">{prebal(k,up)}</div><div class="kx"><h2>{E(k["nazev"])}</h2><p class="ka">{E(k["autor"])}, {E(k["rok"])}<br>{E(b["jazyk"])}{" <a class=odk href="+chr(34)+E0(b["odkaz"][1])+chr(34)+" target=_blank rel=noopener>"+E(b["odkaz"][0])+"</a>" if b.get("odkaz") else ""}</p>{"".join(f"<p>{E(x)}</p>" for x in b["o"])}'+(f'<p class="kc">„{E(b["citat"])}“ <span>{E(k["autor"])}, z předmluvy, vlastní překlad</span></p>' if b.get('citat') else '')+f'<h3>Co si z ní beru</h3>{"".join(f"<blockquote>{E(x)}</blockquote>" for x in b["my"])}<p class="kz">Daniel. {E(b["zdroj"])}.</p><h3>Kde začít číst</h3>{"".join(f"<p>{E(x)}</p>" for x in b["kde"])}<h3>Co z ní u nás vzniklo</h3><p>{", ".join("<a class=odk href="+chr(34)+E0(odkaz(P[x],up))+chr(34)+" data-dale="+chr(34)+x+chr(34)+">"+E(P[x]["nazev"])+"</a>" for x in d)}</p></div></article>'
 kp=f'<main class="knih"><div class="w"><div class="uvod"><a class="zpet" href="{"index.html" if NAHLED else "../"}">← Zpět do Tvorby</a>{iniciala.nadpis_knihovna()}<p class="veta" style="line-height:1.4">Knihy, ke kterým se vracíme, a co si z nich bereme.</p></div>{kt}<section class="kni kdal"><h2 class="hl">Další knihy, příběhy a obrazy</h2>{zbyle(up)}</section>{"" if all(map(skutecny,KNIHY)) else "<p class=kpoz>Kreslené přebaly jsou naše vlastní, nejsou to obálky vydavatelů.</p>"}</div></main>'
-if NAHLED: open('knihovna.html','w',encoding='utf-8').write(stranka('Knihovna','Knihy, ze kterých vycházíme.',kp,'','','knihovna/'))
+if NAHLED: open('knihovna.html','w',encoding='utf-8').write(stranka('Knihovna','Knihy, ze kterých vycházíme.',kp,MER,'','knihovna/'))
 else:
-    os.makedirs('knihovna',exist_ok=True); open('knihovna/index.html','w',encoding='utf-8').write(stranka('Knihovna, knihy, ke kterým se vracíme · INFO | PAULUS','Knihy o stínu, vědomí a starých příbězích, ke kterým se Daniel a Kristýna Paulusovi vracejí. O čem jsou, co si z nich bereme a kde v nich začít číst.',kp,'','../','knihovna/','Knihovna · Daniel a Kristýna Paulusovi'))
+    os.makedirs('knihovna',exist_ok=True); open('knihovna/index.html','w',encoding='utf-8').write(stranka('Knihovna, knihy, ke kterým se vracíme · INFO | PAULUS','Knihy o stínu, vědomí a starých příbězích, ke kterým se Daniel a Kristýna Paulusovi vracejí. O čem jsou, co si z nich bereme a kde v nich začít číst.',kp,MER,'../','knihovna/','Knihovna · Daniel a Kristýna Paulusovi'))
 for d in DILA:
     if not vlastni(d): continue
     ZV='index.html' if NAHLED else '../../'; i=d['id'];up='' if NAHLED else '../../';un=d.get('rada')=='un'
@@ -279,7 +279,7 @@ for d in DILA:
     med=f'<button type="button" class="pre" id="pre" data-yt="{yt}" aria-label="Přehrát video"><img src="{up}{po}" alt=""><i class="hr"></i></button>' if yt else f'<img class="snim" src="{up}{po}" alt="{E(d.get("alt",""))}">'
     dole=f'<p class="nayt"><a class="odk" href="https://www.youtube.com/watch?v={yt}">Otevřít na YouTube</a></p>' if yt else ''
     t=f'''<main class="vi{" vun" if un else ""}"><div class="w"><a class="zpet" href="{ZV}">← Zpět do Tvorby</a><p class="st">{E(st)}</p><h1>{E(d["nazev"])}</h1>{"<p class=kdo>"+E(d["kdo"])+"</p>" if d.get("kdo") else ""}{med if yt else ""}<div class="vt"><div>{"" if yt else med}{iniciala.odstavec(E(d["text"][0]),sum(map(ord,i)))}{"".join(f"<p>{E(p)}</p>" for p in d["text"][1:])}{tm(d,up,True)}{dole}</div>{dale(d,up or "./")}</div></div></main><p id="toast" role="status"></p>'''
-    h=stranka(d['nazev']+('' if NAHLED else ' | PAULUS'),d['perex'],t,open('spolecne.js').read()+(open('video.js').read() if yt else ''),up,f'{druh(d)}/{i}/',d['nazev'],po.split('/')[1],strojove(d))
+    h=stranka(d['nazev']+('' if NAHLED else ' | PAULUS'),d['perex'],t,MER+open('spolecne.js').read()+(open('video.js').read() if yt else ''),up,f'{druh(d)}/{i}/',d['nazev'],po.split('/')[1],strojove(d))
     if NAHLED: open(f'{druh(d)}-{i}.html','w',encoding='utf-8').write(h)
     else: os.makedirs(f'{druh(d)}/{i}',exist_ok=True); open(f'{druh(d)}/{i}/index.html','w',encoding='utf-8').write(h)
 print(f'Hotovo, {len(DILA)} děl.')
