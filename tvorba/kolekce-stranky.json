@@ -1,0 +1,298 @@
+{
+ "stranky": [
+  {
+   "nazev": "Vánoce a nový rok",
+   "vzhled": "strom",
+   "barva": "#2F6B57",
+   "podtitul": "O světle v nejtemnější době roku a o tom, na co navazujeme.",
+   "uvod": "Příběh, video, krátký text a jedna fotografie.",
+   "obraz": "runge.webp",
+   "alt": "Odpočinek na útěku do Egypta, svítání nad krajinou.",
+   "popisek": "Philipp Otto Runge, Odpočinek na útěku do Egypta",
+   "zacnete_nadpis": "Příběh, kterým můžete začít",
+   "zacnete": [
+    "nez-se-voda-promeni-ve-vino"
+   ],
+   "oddily": [
+    {
+     "nazev": "Světlo a naděje",
+     "o": "Co si z minulosti bereme s sebou do nového roku?",
+     "dila": [
+      "vanoce-svetlo",
+      "na-co-navazujeme",
+      "foto-nadeje"
+     ]
+    }
+   ],
+   "knihy": []
+  },
+  {
+   "nazev": "Jak spolu žít, když se neshodujeme",
+   "vzhled": "nebe",
+   "barva": "#35617F",
+   "podtitul": "O nesouhlasu, o partnerství a o odvaze stát si za svým názorem.",
+   "uvod": "Ne vždycky se shodneme a nevidíme v tom žádný problém.",
+   "obraz": "prostor.webp",
+   "alt": "Kristýna a Daniel stojí proti sobě pod širokou oblohou.",
+   "popisek": "",
+   "zacnete_nadpis": "Kde začít",
+   "zacnete": [
+    "un-proc"
+   ],
+   "oddily": [
+    {
+     "nazev": "Když máme jiný názor",
+     "o": "Kdy ještě hledáme pravdu a kdy už chceme jen vyhrát?",
+     "dila": [
+      "un-kdy-nam-prestane",
+      "un-za-nazory"
+     ]
+    },
+    {
+     "nazev": "Když spolu žijeme",
+     "o": "Co na druhém nevidíme a co si do něj promítáme?",
+     "dila": [
+      "anima-animus",
+      "sebepoznani"
+     ]
+    }
+   ],
+   "knihy": []
+  },
+  {
+   "nazev": "Co znamená dospět",
+   "vzhled": "svice",
+   "barva": "#7A4B78",
+   "podtitul": "O odchodu z domova, o svobodě a o tom, co si s sebou neseme.",
+   "uvod": "Kdy člověk začne žít svůj vlastní život?",
+   "obraz": "pruvod.webp",
+   "alt": "Průvod v síni hradu grálu.",
+   "popisek": "",
+   "zacnete_nadpis": "Příběh, kterým můžete začít",
+   "zacnete": [
+    "kral-rybar"
+   ],
+   "oddily": [
+    {
+     "nazev": "Odchod z domova",
+     "o": "Co jsme v sobě odložili, aby nás měli rádi?",
+     "dila": [
+      "kdy-zacina-vlastni-zivot",
+      "dlouhy-vak"
+     ]
+    },
+    {
+     "nazev": "Svoboda a očekávání",
+     "o": "Co potřebujeme sami a co od nás čekají druzí?",
+     "dila": [
+      "svoboda-koreny",
+      "byt-muzem"
+     ]
+    }
+   ],
+   "knihy": [
+    "Knížka o lidském stínu"
+   ],
+   "tma": "#0A1412"
+  },
+  {
+   "nazev": "Umění obyčejného života",
+   "vzhled": "breh",
+   "barva": "#94690F",
+   "podtitul": "O rytmu dne, pozornosti a odpočinku.",
+   "uvod": "Cvičení pozornosti i večerní jógu si můžete rovnou vyzkoušet.",
+   "obraz": "ruce.webp",
+   "alt": "Ruce urovnávají látku na stole.",
+   "popisek": "",
+   "zacnete_nadpis": "Kde začít",
+   "zacnete": [
+    "pozornost"
+   ],
+   "oddily": [
+    {
+     "nazev": "Den a tělo",
+     "o": "Jak si uspořádat den a jak ho večer uzavřít?",
+     "dila": [
+      "rytmus-dne",
+      "joga-zklidneni"
+     ]
+    },
+    {
+     "nazev": "Čas pro sebe",
+     "o": "Kdy člověku stačí to, co má?",
+     "dila": [
+      "nakafe-uspech",
+      "foto-pes"
+     ]
+    }
+   ],
+   "knihy": []
+  }
+ ],
+ "mapa": {
+  "temata": {
+   "Naděje": [
+    21,
+    8
+   ],
+   "Krása": [
+    7,
+    26
+   ],
+   "Svoboda": [
+    15,
+    61
+   ],
+   "Kořeny": [
+    30,
+    66
+   ],
+   "Klid": [
+    4,
+    56
+   ],
+   "Tělo": [
+    6,
+    86
+   ],
+   "Pozornost": [
+    24,
+    93
+   ],
+   "Smysl": [
+    36,
+    22
+   ],
+   "Blízkost": [
+    46,
+    51
+   ],
+   "Odpovědnost": [
+    64,
+    90
+   ],
+   "Nesouhlas": [
+    61,
+    68
+   ],
+   "Poznání": [
+    66,
+    55
+   ],
+   "Zralost": [
+    60,
+    9
+   ],
+   "Otcové a synové": [
+    72,
+    40
+   ],
+   "Samostatnost": [
+    88,
+    55
+   ],
+   "Odvaha": [
+    84,
+    74
+   ],
+   "Síla": [
+    93,
+    93
+   ],
+   "Stín": [
+    93,
+    16
+   ]
+  },
+  "dila": {
+   "kdy-zacina-vlastni-zivot": [
+    "Otcové a synové",
+    "Samostatnost"
+   ],
+   "zeleny-rytir": [
+    "Odvaha",
+    "Odpovědnost"
+   ],
+   "ardzuna": [
+    "Odvaha",
+    "Odpovědnost"
+   ],
+   "kral-rybar": [
+    "Zralost",
+    "Smysl"
+   ],
+   "byt-muzem": [
+    "Zralost",
+    "Blízkost"
+   ],
+   "dlouhy-vak": [
+    "Zralost",
+    "Stín"
+   ],
+   "un-celistvy": [
+    "Síla",
+    "Stín"
+   ],
+   "svoboda-koreny": [
+    "Svoboda",
+    "Kořeny"
+   ],
+   "nez-se-voda-promeni-ve-vino": [
+    "Zralost",
+    "Smysl"
+   ],
+   "vanoce-svetlo": [
+    "Naděje",
+    "Smysl"
+   ],
+   "na-co-navazujeme": [
+    "Kořeny",
+    "Blízkost"
+   ],
+   "foto-nadeje": [
+    "Krása",
+    "Naděje"
+   ],
+   "un-proc": [
+    "Blízkost",
+    "Nesouhlas"
+   ],
+   "un-kdy-nam-prestane": [
+    "Nesouhlas",
+    "Poznání"
+   ],
+   "un-za-nazory": [
+    "Nesouhlas",
+    "Odvaha"
+   ],
+   "anima-animus": [
+    "Stín",
+    "Blízkost"
+   ],
+   "sebepoznani": [
+    "Blízkost",
+    "Odpovědnost"
+   ],
+   "rytmus-dne": [
+    "Tělo",
+    "Pozornost"
+   ],
+   "joga-zklidneni": [
+    "Klid",
+    "Tělo"
+   ],
+   "pozornost": [
+    "Pozornost",
+    "Blízkost"
+   ],
+   "foto-pes": [
+    "Klid",
+    "Krása"
+   ],
+   "nakafe-uspech": [
+    "Smysl",
+    "Blízkost"
+   ]
+  }
+ }
+}

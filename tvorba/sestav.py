@@ -98,7 +98,9 @@ def prameny(d,up='',karty=False):
 def list_(x,up=''):
     # celý grafický list s popiskem, menší verze <jméno>-m.webp pro telefon
     o=x['obraz'];m=o.replace('.webp','-m.webp');w,h=rozmer(o)
-    return f'<figure class="ryt"><img src="{up}assets/{o}"'+(f' srcset="{up}assets/{m} 720w, {up}assets/{o} {w}w" sizes="(max-width:720px) 92vw, 560px"' if os.path.exists('assets/'+m) else '')+f' width="{w}" height="{h}" alt="{E(x["alt"])}" loading="lazy">'+(f'<figcaption>{E(x["popis"])}</figcaption>' if x.get('popis') else '')+'</figure>'
+    v=o.replace('.webp','-velka.webp');v=v if os.path.exists('assets/'+v) else ''
+    za,zb=(f'<a class="zvet" href="{up}assets/{v}" data-zvet aria-label="Zvětšit rytinu">','</a>') if v else ('','')
+    return f'<figure class="ryt">{za}<img src="{up}assets/{o}"'+(f' srcset="{up}assets/{m} 720w, {up}assets/{o} {w}w" sizes="(max-width:720px) 92vw, 560px"' if os.path.exists('assets/'+m) else '')+f' width="{w}" height="{h}" alt="{E(x["alt"])}" loading="lazy">{zb}'+(f'<figcaption>{E(x["popis"])}</figcaption>' if x.get('popis') else '')+'</figure>'
 def rozmer(o):
     # šířka a výška webp bez cizí knihovny, aby stránka při načítání neposkakovala
     b=open('assets/'+o,'rb').read(30);t=b[12:16];n=lambda i:int.from_bytes(b[i:i+3],'little')
@@ -170,7 +172,7 @@ def strojove(d):
     if d.get('yt'):
         o.update({'@type':'VideoObject','thumbnailUrl':ob,'uploadDate':d['datum'],'embedUrl':f"https://www.youtube.com/embed/{d['yt']}",'creator':lide})
         if d.get('minut'): o['duration']=f"PT{d['minut']}M"
-    else: o.update({'@type':'Article','headline':d['nazev'],'image':ob,'datePublished':d['datum'],'author':lide})
+    else: o.update({'@type':'Article','headline':d['nazev'],'image':ob,'datePublished':d['datum'],'author':o['publisher'] if d.get('kuratorske') else lide})
     return o
 def nejnovejsi():
     # nejnovější dílo jako řádek vedle hledání, samo podle data, ručně přes nejnovejsi.pripnout
@@ -194,6 +196,10 @@ def kid(k):
     # trvalá adresa kolekce z názvu, nezmění se, když přibude jiná kolekce
     import unicodedata
     return 'kolekce-'+re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',k['nazev']).encode('ascii','ignore').decode().lower()).strip('-')
+def zpet_kol(d):
+    # diskrétní návrat z díla do jeho kolekce, vedle Zpět do Tvorby
+    k=next((k for k in K['kolekce'] if d['id'] in k['dila']),None);z='index.html' if NAHLED else '../../'
+    return f' <a class="zpet zkol" href="{z}#{kid(k)}">Kolekce {E(k["nazev"])}</a>' if k else ''
 def seznam_kolekci():
     # řádek se všemi kolekcemi hned nahoře, vede na oddíl Kolekce; stav 'koncept' ho ukáže jen v náhledu
     s=K.get('seznam_kolekci')
@@ -297,7 +303,7 @@ else:
 up='' if NAHLED else '../';kt=''
 for k in KNIHY:
     b=k['kniha'];d=[x for x in k['dila'] if x in P]
-    kt+=f'<article class="kniha" id="{b["slug"]}"><div class="ko">{prebal(k,up)}</div><div class="kx"><h2>{E(k["nazev"])}</h2><p class="ka">{E(k["autor"])}, {E(k["rok"])}<br>{E(b["jazyk"])}{" <a class=odk href="+chr(34)+E0(b["odkaz"][1])+chr(34)+" target=_blank rel=noopener>"+E(b["odkaz"][0])+"</a>" if b.get("odkaz") else ""}</p>{"".join(f"<p>{E(x)}</p>" for x in b["o"])}'+(f'<p class="kc">„{E(b["citat"])}“ <span>{E(k["autor"])}, z předmluvy, vlastní překlad</span></p>' if b.get('citat') else '')+f'<h3>{E(b["nadpis"]) if b.get("nadpis") else "Co si z ní beru"}</h3>{"".join(f"<blockquote>{E(x)}</blockquote>" for x in b["my"])}<p class="kz">Daniel. {E(b["zdroj"])}.</p><h3>Kde začít číst</h3>{"".join(f"<p>{E(x)}</p>" for x in b["kde"])}<h3>Co z ní u nás vzniklo</h3><p>{", ".join("<a class=odk href="+chr(34)+E0(odkaz(P[x],up))+chr(34)+" data-dale="+chr(34)+x+chr(34)+">"+E(P[x]["nazev"])+"</a>" for x in d)}</p></div></article>'
+    kt+=f'<article class="kniha" id="{b["slug"]}"><div class="ko">{prebal(k,up)}</div><div class="kx"><h2>{E(k["nazev"])}</h2><p class="ka">{E(k["autor"])}, {E(k["rok"])}<br>{E(b["jazyk"])}{" <a class=odk href="+chr(34)+E0(b["odkaz"][1])+chr(34)+" target=_blank rel=noopener>"+E(b["odkaz"][0])+"</a>" if b.get("odkaz") else ""}</p>{"".join(f"<p>{E(x)}</p>" for x in b["o"])}'+(f'<p class="kc">„{E(b["citat"])}“ <span>{E(k["autor"])}, z předmluvy, vlastní překlad</span></p>' if b.get('citat') else '')+f'<h3>{E(b["nadpis"]) if b.get("nadpis") else "Co si z ní beru"}</h3>{"".join(f"<blockquote>{E(x)}</blockquote>" for x in b["my"])}<p class="kz">Daniel. {E(b["zdroj"])}.</p><h3>Kde začít číst</h3>{"".join(f"<p>{E(x)}</p>" for x in b["kde"])}<h3>Co z ní u nás vzniklo</h3><p>{", ".join("<a class=odk href="+chr(34)+E0(odkaz(P[x],up))+chr(34)+" data-dale="+chr(34)+x+chr(34)+">"+E(P[x]["nazev"])+"</a>" for x in d)}</p>'+(f'<p>Souvisí s ní i '+", ".join("<a class=odk href="+chr(34)+E0(odkaz(P[x],up))+chr(34)+" data-dale="+chr(34)+x+chr(34)+">"+E(P[x]["nazev"])+"</a>" for x in b["souvisi"] if x in P)+'.</p>' if any(x in P for x in b.get("souvisi",[])) else '')+'</div></article>'
 kp=f'<main class="knih"><div class="w"><div class="uvod"><a class="zpet" href="{"index.html" if NAHLED else "../"}">← Zpět do Tvorby</a>{iniciala.nadpis_knihovna()}<p class="veta" style="line-height:1.4">Knihy, ke kterým se vracíme, a co si z nich bereme.</p></div>{kt}<section class="kni kdal"><h2 class="hl">Další knihy, příběhy a obrazy</h2>{zbyle(up)}</section>{"" if all(map(skutecny,KNIHY)) else "<p class=kpoz>Kreslené přebaly jsou naše vlastní, nejsou to obálky vydavatelů.</p>"}</div></main>'
 if NAHLED: open('knihovna.html','w',encoding='utf-8').write(stranka('Knihovna','Knihy, ze kterých vycházíme.',kp,MER,'','knihovna/'))
 else:
@@ -307,7 +313,7 @@ for d in DILA:
     ZV='index.html' if NAHLED else '../../'; i=d['id'];up='' if NAHLED else '../../';un=d.get('rada')=='un'
     st=f'Rozhovor, {d["porad"]}, {cas(d)}' if d.get('porad') else f'{R["un"]["nazev"]+", video" if un else "Slova moudrých" if d.get("rada")=="moudri" else "Video"}, {AUT[d["autor"]]}, {cas(d)}'
     po=f'assets/p-{i}.webp';yt=d.get('yt')
-    if not yt: st=', '.join(filter(None,[d.get('stitek') or FO[d['format']]['jeden'],AUT[d['autor']],cas(d)]))
+    if not yt: st=', '.join(filter(None,[d.get('stitek') or FO[d['format']]['jeden'],'' if d.get('kuratorske') else AUT[d['autor']],cas(d)]))
     med=f'<button type="button" class="pre" id="pre" data-yt="{yt}" aria-label="Přehrát video"><img src="{up}{po}" alt=""><i class="hr"></i></button>' if yt else f'<img class="snim" src="{up}{po}" alt="{E(d.get("alt",""))}">'
     if d.get('rytiny'): med=''.join(list_(x,up) for x in d['rytiny'])
     elif not yt and d.get('popis'): med=med.replace('class="snim"','class="snim spop"')+f'<p class="podc">{E(d["popis"])}</p>'
@@ -317,14 +323,15 @@ for d in DILA:
         ob='';n=0
         for x,p in zip(d['obrazovky'],d['text']):
             n+=bool(x);ob+=f'<section class="obz{" jent" if not x else "" if n%2 else " vpr"}">{list_(x,up) if x else ""}<p>{E(p)}</p></section>'
-        t=f'''<main class="vi vobz"><div class="w"><a class="zpet" href="{ZV}">← Zpět do Tvorby</a><p class="st">{E(st)}</p><h1>{E(d["nazev"])}</h1><p class="lead">{E(d["perex"])}</p>{ob}<div class="vt"><div>{pod(d)}{tm(d,up,True)}{prameny(d,up,True)}</div>{dale(d,up or "./")}</div></div></main><p id="toast" role="status"></p>'''
+        t=f'''<main class="vi vobz"><div class="w"><a class="zpet" href="{ZV}">← Zpět do Tvorby</a>{zpet_kol(d)}<p class="st">{E(st)}</p><h1>{E(d["nazev"])}</h1><p class="lead">{E(d["perex"])}</p>{ob}<div class="vt"><div>{pod(d)}{tm(d,up,True)}{prameny(d,up,True)}</div>{dale(d,up or "./")}</div></div></main><p id="toast" role="status"></p>'''
     elif d.get('rytiny') or d.get('cteni') or d.get('pod') or d.get('popis'):
         # text s rytinami nebo s popiskem, jedna rytina vedle textu, dvě vedle sebe nad ním
         jedna=len(d.get('rytiny',[]))==1;dve=len(d.get('rytiny',[]))>1
-        t=f'''<main class="vi{" vjed" if jedna else ""}"><div class="w"><a class="zpet" href="{ZV}">← Zpět do Tvorby</a><p class="st">{E(st)}</p><h1>{E(d["nazev"])}</h1><p class="lead">{E(d["perex"])}</p>{"<div class=dve>"+med+"</div>" if dve else ""}<div class="vt"><div>{"" if jedna or dve else med}{iniciala.odstavec(E(d["text"][0]),sum(map(ord,i)))}{"".join(f"<p>{E(p)}</p>" for p in d["text"][1:])}{cteni(d)}{pod(d)}{tm(d,up,True)}{prameny(d,up,True)}</div><div class="vedle">{med if jedna else ""}{dale(d,up or "./")}</div></div></div></main><p id="toast" role="status"></p>'''
+        t=f'''<main class="vi{" vjed" if jedna else ""}"><div class="w"><a class="zpet" href="{ZV}">← Zpět do Tvorby</a>{zpet_kol(d)}<p class="st">{E(st)}</p><h1>{E(d["nazev"])}</h1><p class="lead">{E(d["perex"])}</p>{"<div class=dve>"+med+"</div>" if dve else ""}<div class="vt"><div>{"" if jedna or dve else med}{iniciala.odstavec(E(d["text"][0]),sum(map(ord,i)))}{"".join(f"<p>{E(p)}</p>" for p in d["text"][1:])}{cteni(d)}{pod(d)}{tm(d,up,True)}{prameny(d,up,True)}</div><div class="vedle">{med if jedna else ""}{dale(d,up or "./")}</div></div></div></main><p id="toast" role="status"></p>'''
     else:
-        t=f'''<main class="vi{" vun" if un else ""}"><div class="w"><a class="zpet" href="{ZV}">← Zpět do Tvorby</a><p class="st">{E(st)}</p><h1>{E(d["nazev"])}</h1>{"<p class=kdo>"+E(d["kdo"])+"</p>" if d.get("kdo") else ""}{med if yt else ""}<div class="vt"><div>{"" if yt else med}{iniciala.odstavec(E(d["text"][0]),sum(map(ord,i)))}{"".join(f"<p>{E(p)}</p>" for p in d["text"][1:])}{tm(d,up,True)}{dole}</div>{dale(d,up or "./")}</div></div></main><p id="toast" role="status"></p>'''
+        t=f'''<main class="vi{" vun" if un else ""}"><div class="w"><a class="zpet" href="{ZV}">← Zpět do Tvorby</a>{zpet_kol(d)}<p class="st">{E(st)}</p><h1>{E(d["nazev"])}</h1>{"<p class=kdo>"+E(d["kdo"])+"</p>" if d.get("kdo") else ""}{med if yt else ""}<div class="vt"><div>{"" if yt else med}{iniciala.odstavec(E(d["text"][0]),sum(map(ord,i)))}{"".join(f"<p>{E(p)}</p>" for p in d["text"][1:])}{tm(d,up,True)}{dole}</div>{dale(d,up or "./")}</div></div></main><p id="toast" role="status"></p>'''
     h=stranka(d['nazev']+('' if NAHLED else ' | PAULUS'),d['perex'],t,MER+open('spolecne.js').read()+(open('video.js').read() if yt else ''),up,f'{druh(d)}/{i}/',d['nazev'],po.split('/')[1],strojove(d))
     if NAHLED: open(f'{druh(d)}-{i}.html','w',encoding='utf-8').write(h)
     else: os.makedirs(f'{druh(d)}/{i}',exist_ok=True); open(f'{druh(d)}/{i}/index.html','w',encoding='utf-8').write(h)
 print(f'Hotovo, {len(DILA)} děl.')
+if os.path.exists('kolekce-stranky.json'): exec(open('stranky_kolekci.py',encoding='utf-8').read())  # stránky kolekcí a mapa témat
