@@ -190,16 +190,20 @@ def rejstrik():
     for d in sorted((x for x in DILA if x['format'] not in('obor','zdarma')),key=lambda d:d['datum'],reverse=True):
         o+=f'<details id="i-{d["id"]}"><summary><b>{E(d["nazev"])}</b><span>{(R["un"]["nazev"] if d.get("rada")=="un" else FO[d["format"]]["jeden"])}</span><span class="au">{AUT[d["autor"]]}</span><span>{cas(d) if d["format"]!="foto" else fotek(d)}</span></summary><div class="vn"><div><p>{E(d.get("perex") or d.get("misto"))}</p>{tm(d)}{pristup(d,"Otevřít").replace("<a ","<a class=odk ").replace("<button ","<button class=tl ")}</div><div>{sou(d)}{prameny(d)}</div></div></details>'
     return o
+def kid(k):
+    # trvalá adresa kolekce z názvu, nezmění se, když přibude jiná kolekce
+    import unicodedata
+    return 'kolekce-'+re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',k['nazev']).encode('ascii','ignore').decode().lower()).strip('-')
 def seznam_kolekci():
     # řádek se všemi kolekcemi hned nahoře, vede na oddíl Kolekce; stav 'koncept' ho ukáže jen v náhledu
     s=K.get('seznam_kolekci')
     if not s or (s=='koncept' and not NAHLED): return ''
-    return '<nav class="kols" aria-label="Kolekce"><span>Kolekce</span>'+''.join(f'<a href="#kol-{i}">{E(k["nazev"])}</a>' for i,k in enumerate(K['kolekce'],1))+'</nav>'
+    return '<nav class="kols" aria-label="Kolekce"><span>Kolekce</span>'+''.join(f'<a href="#{kid(k)}">{E(k["nazev"])}</a>' for k in K['kolekce'])+'</nav>'
 def kolekce():
     o=''
-    for i,k in enumerate(K['kolekce'],1):
+    for k in K['kolekce']:
         li=''.join(f'<li>{pristup(P[x],"<b>"+E(P[x]["nazev"])+"</b><span>"+", ".join(filter(None,[FO[P[x]["format"]]["jeden"],cas(P[x]) if P[x]["format"]!="foto" else ""]))+"</span>")}</li>' for x in k['dila'] if x in P)
-        o+=f'<section'+(f' id="kol-{i}"' if K.get('seznam_kolekci') else '')+f'><img src="assets/{k["obraz"]}" alt="{E(k["alt"])}" loading="lazy"><h3>{E(k["nazev"])}</h3><ol>{li}</ol></section>'
+        o+=f'<section'+f' id="{kid(k)}"'+f'><img src="assets/{k["obraz"]}" alt="{E(k["alt"])}" loading="lazy"><h3>{E(k["nazev"])}</h3><ol>{li}</ol></section>'
     return o
 def zacit():
     Z=K['zacit'];li=''.join(f'<li><a href="{P[x]["url"]}"><b>{E(P[x]["nazev"])}</b><span>{E(P[x]["perex"])}</span></a></li>' for x in Z['programy'])
