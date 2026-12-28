@@ -217,6 +217,17 @@
  ],
  "kolekce": [
   {
+   "nazev": "Vánoce a nový rok",
+   "obraz": "runge.webp",
+   "alt": "Odpočinek na útěku do Egypta, svítání nad krajinou, Philipp Otto Runge",
+   "dila": [
+    "nez-se-voda-promeni-ve-vino",
+    "vanoce-svetlo",
+    "na-co-navazujeme",
+    "foto-nadeje"
+   ]
+  },
+  {
    "nazev": "Jak spolu žít, když se neshodujeme",
    "obraz": "dve-optiky.webp",
    "alt": "Daniel a Kristýna stojí zády k sobě, černobílá fotografie",
@@ -2625,7 +2636,13 @@
     ""
    ]
   ],
-  "do": "2027-01-06"
+  "do": "2027-01-06",
+  "sezonni": [
+   "nez-se-voda-promeni-ve-vino",
+   "vanoce-svetlo",
+   "na-co-navazujeme",
+   "foto-nadeje"
+  ]
  },
  "navazuje": {
   "kral-rybar": "parsifal",
@@ -2684,5 +2701,6 @@
   "joga-nidra": "co-je-meditace",
   "prana": "co-je-krija",
   "zraneni-genius": "kral-rybar"
- }
+ },
+ "seznam_kolekci": true
 }

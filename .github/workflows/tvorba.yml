@@ -2,6 +2,8 @@
 name: Tvorba
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '10 0 7 1 *' # 7. ledna, den po konci vánoční kolekce, přestane být zvýrazněná
   push:
     branches: [main]
     paths: ['tvorba/*.json', 'tvorba/*.py', 'tvorba/*.css', 'tvorba/*.js', 'tvorba/assets/**', '!tvorba/hledani.js']
