@@ -38,7 +38,7 @@
     "Co znamená dobře žít?",
     "Umění obyčejného života"
    ],
-   "klipy_nadpis": "Krátká videa",
+   "klipy_nadpis": "Danielovými slovy",
    "klipy_o": "Dvanáct míst z jeho vyprávění, vždy s titulky.",
    "klipy": [
     {
@@ -130,23 +130,60 @@
     "schvaleno": true,
     "nadpis": "Jak jsme se poznali",
     "text": [
-     "S Danielem mě seznámil Ondřej, veterinář, který se věnuje léčbě onkologicky nemocných zvířat. Daniel byl tehdy v posledním ročníku studia veterinární medicíny a sám se potýkal s rakovinou.",
-     "Obdivoval jsem jeho odvahu, odhodlání a obrovskou vnitřní sílu, s níž si i v tak těžké životní situaci dokázal zachovat pozitivní přístup k životu.",
-     "Daniel věřil, že jeho zkušenost může být pro druhé cenná, a přál si, aby naše rozhovory pomohly co nejvíce lidem. Slíbil jsem mu proto, že je v co největší míře zveřejním.",
-     "Věřím, že jeho slova mohou být pro někoho inspirací i za pět nebo deset let.",
-     "Přál bych si, aby tato kolekce byla oslavou jeho života a zároveň naplněním jeho přání pomáhat druhým."
+     "S Danielem mě seznámil Ondřej. Ozval se mi v době, kdy Daniel procházel vážným onemocněním, a poprosil mě, jestli bych s ním mohl začít meditovat a přiblížit mu něco z filosofie jógy. Souhlasil jsem a s Ondřejem jsme tak Danielovi dali společný dárek. Tehdy jsem ho ještě neznal.",
+     "Začali jsme si volat a postupně jsme společně procházeli filosofií a praxí jógy, meditacemi i psychologií. Povídali jsme si o tom, jak se můžeme učit dívat na sebe a na svět i jinak, než jsme byli dosud zvyklí. Zpočátku se zdálo, že já mám něco předat Danielovi. Nakonec toho mnohem víc předal on mně.",
+     "Obdivoval jsem jeho obrovskou sílu, odhodlání a vůli žít. Rakovina zasáhla i jeho kosti a byly chvíle, kdy ho bolelo už jen ležet. V jeho vyprávění jsem si znovu a znovu uvědomoval, jak cenné jsou věci, které většinou považujeme za samozřejmé. Že se můžeme bez bolesti nadechnout, lehnout si, studovat nebo pracovat.",
+     "Daniel dokázal s velkou radostí vyprávět o tom, že mohl jít s přáteli na večeři, že mu jeho žena udělala masáž nebo že se spolu mohli dívat na televizi a povídat si. Každá chvíle, kdy necítil bolest nebo kdy mohl svou pozornost obrátit někam jinam, pro něj byla vzácná. Meditace a práce s dechem mu v těchto chvílích velmi pomáhaly.",
+     "Přestože byl smířený s tím, co ho potkalo, do poslední chvíle se nevzdával života. Dokázal prožívat radost, laskavost, úžas a krásu i v období, které pro něj bylo nesmírně těžké.",
+     "Velmi brzy jsme se spřátelili a těšili jsme se na každé další setkání. I když už byl Daniel v nemocnici, dýchání pro něj bylo nesmírně obtížné a při našich rozhovorech už většinou jen poslouchal, bylo pro nás velkým darem, že spolu můžeme ještě strávit nějaký čas."
     ],
-    "podpis": "Daniel Paulus"
+    "podpis": "Daniel Paulus",
+    "foto": [
+     "zeidl-portret.webp",
+     "Daniel Zeidl"
+    ]
    },
    "slovo_zaver": {
     "schvaleno": true,
     "nadpis": "Na závěr",
     "text": [
-     "Otázka, kdo vlastně jsme, nás provází celým životem. Často se jí ale začneme skutečně zabývat až ve chvíli, kdy přicházíme o něco, s čím jsme se celý život ztotožňovali.",
-     "Danielova slova pro nás mohou být příležitostí položit si tuto otázku už dnes, uprostřed života, který právě žijeme.",
-     "A možná i díky tomu začít některé věci ve svém životě vnímat jinak."
+     "Teprve teď, po roce a půl, jsem schopen splnit jedno z Danielových přání. Chtěl, aby co nejvíce z našich rozhovorů, jeho myšlenek a vhledů bylo přístupných dalším lidem. I uprostřed vlastní bolesti přemýšlel o tom, jak by mohl pomoci druhým. A i kdyby to mělo pomoci jedinému člověku, považoval to za důležité.",
+     "Chtěl bych, aby tato kolekce byla oslavou života. Nechci do ní příliš vstupovat. Rád bych vám dal možnost slyšet Danielův hlas, vidět jeho tvář a číst jeho slova v té otevřenosti a autentičnosti, s jakou je sdílel.",
+     "Daniel mi připomněl, kolik je v životě krásy, nad kterou můžeme žasnout a které si mnohdy ani nevšimneme. Nemáme v moci všechno, co nás v životě potká. Můžeme se ale učit vnímat to dobré, co v něm stále je, a přemýšlet o tom, co dobrého můžeme udělat pro druhé.",
+     "Přál bych si, aby pro vás bylo setkání s Danielem podobnou inspirací, jakou bylo pro mě. Aby vám jeho slova připomněla, jak veliký dar je to, že můžeme žít."
     ],
     "podpis": "Daniel Paulus"
+   },
+   "zpravy": {
+    "schvaleno": true,
+    "nadpis": "Ze zpráv, které mi psal",
+    "o": "Několik vět mezi únorem a červnem 2025.",
+    "vety": [
+     [
+      "25. února",
+      "Ahoj Danieli, pokud si dobře pamatuji, tak sezení máme mít zítra, jelikož dnes se žením."
+     ],
+     [
+      "16. dubna",
+      "Dnes je mi docela špatně, ale věřím, že zítra mi bude zase mnohem lépe."
+     ],
+     [
+      "4. května",
+      "Dnes ráno jsem měl možnost se dostat do meditace a mám více dní, kdy nemám bolesti."
+     ],
+     [
+      "15. května",
+      "Vše nabírá v celé té tmě světlý nádech. Upřímně řeknu, že jsem z toho všeho brečel. Radostí, vděčností a únavou."
+     ],
+     [
+      "27. května",
+      "Věnuji se učení na státnici, jelikož se na to nechci vykašlat a ten poslední školní boj ještě vyhrát."
+     ],
+     [
+      "5. června",
+      "Tak jsme oba s manželkou doktoři."
+     ]
+    ]
    }
   },
   {
