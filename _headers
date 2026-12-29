@@ -99,3 +99,11 @@
   Cache-Control: public, max-age=300
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
+
+/kdo-jsem/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/kdo-jsem/*
+  Cache-Control: public, max-age=300
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

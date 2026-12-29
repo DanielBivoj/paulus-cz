@@ -41,7 +41,7 @@ def obrd(x,c=''):
 def karta(x):
     if x not in P: return f'<li class="kd plan"><p class="st">{E(PL[x][1])}</p><h3>{E(PL[x][0])}</h3><p class="px">Připravujeme</p></li>'
     d=P[x];o=obrd(x)
-    if not o and x in OBR: o=f'<img src="{U}assets/{OBR[x][0]}" alt="{E(OBR[x][1])}" loading="lazy">'  # obrázek jen pro stránku kolekce
+    if x in OBR: o=f'<img src="{U}assets/{OBR[x][0]}" alt="{E(OBR[x][1])}" loading="lazy">'  # obrázek jen pro stránku kolekce
     return f'<li class="kd{" sob" if o else ""}">{f"<div class=ok>{o}</div>" if o else ""}<div><p class="st">{E(druhd(x))}</p><h3>{pris(d,E(d["nazev"]))}</h3><p class="px">{E(d.get("perex") or d.get("misto",""))}</p></div></li>'
 def temata_kol(s): return {t for x in vdile(s) if x in MA['dila'] for t in MA['dila'][x]}
 def spolecna(a,b): return [t for t in MA['temata'] if t in temata_kol(a)&temata_kol(b)]
@@ -49,6 +49,13 @@ def cesky(l): return l[0] if len(l)==1 else ', '.join(l[:-1])+' a '+l[-1]
 def kniha_v(n):
     k=next(k for k in K['knihovna'] if k['nazev']==n)
     return f'<li><a href="{U}{KN}#{k["kniha"]["slug"]}">{prebal(k,U)}<b>{E(n)}</b><span>{E(k["autor"])}</span></a></li>'
+def klipy(s):
+    # krátká videa z YouTube přímo na stránce, přehrávač se načte až po kliknutí; bez yt se video na webu neukáže
+    l=[k for k in s.get('klipy',[]) if k['yt'] or NAHLED]
+    if not l: return ''
+    li=''.join(f'<li><button type="button" class="kvi" data-yt="{k["yt"]}" data-k="{k["id"]}" aria-label="Přehrát video {E0(k["nazev"])}"><img src="{U}assets/klip-{k["id"]}.webp" alt="" loading="lazy" width="800" height="450"><i class="hr"></i><span>{k["delka"]}</span></button><div><h3>{E(k["nazev"])}</h3><p>{E(k["o"])}</p></div></li>' for k in l)
+    return f'<section class="kod kkl"><header><h2>{E(s["klipy_nadpis"])}</h2><p>{E(s["klipy_o"])}</p></header><ol>{li}</ol></section>'
+KLJS="""document.querySelectorAll('.kvi').forEach(function(b){b.onclick=function(){if(!/(^|\\.)paulus\\.yoga$/.test(location.hostname)){window.open('https://www.youtube.com/watch?v='+b.dataset.yt,'_blank','noopener');return}document.querySelectorAll('.kkl iframe').forEach(function(x){x.replaceWith(x.zpet);x.zpet.closest('li').classList.remove('hraje')});var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0&playsinline=1&hl=cs&cc_load_policy=1&cc_lang_pref=cs';f.referrerPolicy='strict-origin-when-cross-origin';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title=b.getAttribute('aria-label').slice(14);f.zpet=b;b.closest('li').classList.add('hraje');b.replaceWith(f);T.mer('video','klip-'+b.dataset.k)}});"""
 U='' if NAHLED else '../../'
 # přechod mezi kolekcemi: pás nahoře se všemi a dole dlaždice těch, které nejsou v Kam dál; pořadí jako na hlavní stránce
 PORADI=[q for k in K['kolekce'] for q in KS['stranky'] if q['nazev']==k['nazev']];PORADI+=[q for q in KS['stranky'] if q not in PORADI]
@@ -66,15 +73,15 @@ for s in KS['stranky']:
     kp=''.join(f'<li class="plan"><b>{E(n)}</b><span>{E(a)}</span><i>Připravujeme</i></li>' for n,a in s.get('knihy_planovane',[]))
     kn=f'<section class="kkn"><header><h2>Knihy k dalšímu čtení</h2></header><ul>{"".join(map(kniha_v,s["knihy"]))}{kp}</ul></section>' if s['knihy'] or kp else ''
     j='';uz=[]
-    for t,b in sorted(((spolecna(s,b),b) for b in KS['stranky'] if b is not s),key=lambda q:-len(q[0]))[:2]:
-        if t: uz.append(b['nazev']);j+=f'<a class="kjina" style="--jina:{b.get("plocha","#080C0C")}" href="{soub(b["nazev"])}"><img src="{U}assets/{b.get("obraz_stranky",b["obraz"])}" alt="" class="j-{b.get("svet","")}" loading="lazy"><span><i>Kolekce</i><b>{E(b["nazev"])}</b><em>{"Společná témata jsou" if len(t)>1 else "Společné téma je"} {E(cesky([x.lower() for x in t[:3]]))}.</em></span></a>'
+    for t,b in sorted(((spolecna(s,b),b) for b in KS['stranky'] if b is not s and b['nazev'] in s.get('dal',[b['nazev']])),key=lambda q:-len(q[0]))[:2]:
+        if t or s.get('dal'): uz.append(b['nazev']);j+=f'<a class="kjina" style="--jina:{b.get("plocha","#080C0C")}" href="{soub(b["nazev"])}"><img src="{U}assets/{b.get("obraz_stranky",b["obraz"])}" alt="" class="j-{b.get("svet","")}" loading="lazy"><span><i>Kolekce</i><b>{E(b["nazev"])}</b>{f'<em>{"Společná témata jsou" if len(t)>1 else "Společné téma je"} {E(cesky([x.lower() for x in t[:3]]))}.</em>' if t else f"<em>{E(b['podtitul'])}</em>"}</span></a>'
     t=f'''<main class="kstr k-{s["vzhled"]} s-{s.get("svet","")}" style="--k:{s.get("akcent",s["barva"])};--tma:{s.get("tma","#120B07")}">{pas(s)}<header class="kh"><div class="kob"><img src="{U}assets/{s.get("obraz_stranky",s["obraz"])}" alt="{E(s.get("alt_stranky",s["alt"]))}" fetchpriority="high"></div><div class="w ktx"><a class="zpet" href="{HLAV()}">← Zpět do Tvorby</a><p class="kst">Kolekce</p><h1>{E(s["nazev"])}</h1><p class="kpo">{E(s["podtitul"])}</p><p class="kuv">{E(s["uvod"])}</p></div>{f'<p class="kpk">{E(s["popisek"])}</p>' if s["popisek"] else ""}</header>
-<div class="w"><section class="kzac{" bez" if d.get("obraz")==s["obraz"] else " ctv" if s.get("ctverec") else ""}">{"" if d.get("obraz")==s["obraz"] else f"<div class=ok>{obrd(z,1)}</div>"}<div><h2>{E(s["zacnete_nadpis"])}</h2><p class="st">{E(druhd(z))}</p><h3>{pris(d,E(d["nazev"]))}</h3><p class="px">{E(d.get("perex") or d.get("misto",""))}</p></div></section>{od}
+<div class="w"><section class="kzac{" bez" if d.get("obraz")==s["obraz"] else " ctv" if s.get("ctverec") else ""}">{"" if d.get("obraz")==s["obraz"] else f"<div class=ok>{obrd(z,1)}</div>"}<div><h2>{E(s["zacnete_nadpis"])}</h2><p class="st">{E(druhd(z))}</p><h3>{pris(d,E(d["nazev"]))}</h3><p class="px">{E(d.get("perex") or d.get("misto",""))}</p></div></section>{od}{klipy(s)}
 {kn}
 <section class="kdl"><h2>Kam dál</h2><div>{j}<a class="kmp" href="{MAPA()}#{slug(s["nazev"])}"><i>Mapa témat</i><b>Podívejte se, co s čím souvisí</b></a></div>{ostatni(s,uz)}</section></div></main><p id="toast" role="status"></p><script>(function(){{var a=document.querySelector(".kpas [aria-current]"),u=a.closest("ul");f=function(){{u.scrollLeft=a.offsetLeft-20}};f();document.fonts&&document.fonts.ready.then(f)}})()</script>'''
     ad='kolekce/'+slug(s['nazev'])[8:]+'/'
     ld={'@context':'https://schema.org','@type':'CollectionPage','name':s['nazev'],'description':s['podtitul'],'inLanguage':'cs','url':WEB+ad,'hasPart':[{'@type':'CreativeWork','name':P[x]['nazev'],'url':sdil(P[x])} for x in vdile(s) if x in P],'publisher':{'@type':'Organization','name':'PAULUS','url':'https://www.paulus.yoga/'}}
-    h=stranka(s['nazev']+('' if NAHLED else ' | PAULUS'),s['podtitul'],t,MER+open('spolecne.js',encoding='utf-8').read(),U,ad,s['nazev'],s['obraz'],ld).replace('</style></head>',KCSS+'</style></head>',1)
+    h=stranka(s['nazev']+('' if NAHLED else ' | PAULUS'),s['podtitul'],t,MER+open('spolecne.js',encoding='utf-8').read()+(KLJS if s.get('klipy') else ''),U,ad,s['nazev'],s['obraz'],ld).replace('</style></head>',KCSS+'</style></head>',1)
     zapis(soub(s['nazev']),ad,h)
 U='' if NAHLED else '../'
 # mapa témat, slova jsou témata, každá čára je jedno dílo

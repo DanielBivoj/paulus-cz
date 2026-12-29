@@ -1,6 +1,133 @@
 {
  "stranky": [
   {
+   "nazev": "Daniel Zeidl",
+   "vzhled": "ptaci",
+   "barva": "#7A3A20",
+   "podtitul": "Jeho příběh, jeho slova a celý rozhovor.",
+   "uvod": "„Já doufám, že to fakt někomu pomůže.“",
+   "obraz": "zeidl-ptaci.webp",
+   "alt": "Akvarel. Hejno ptáků krouží kolem slunce nad krajinou, dole na obzoru stojí malé postavy lidí.",
+   "popisek": "",
+   "zacnete_nadpis": "Jeho příběh",
+   "zacnete": [
+    "kdo-jsem"
+   ],
+   "oddily": [
+    {
+     "nazev": "Celý rozhovor",
+     "o": "Daniel Zeidl a Daniel Paulus, 57 minut.",
+     "dila": [
+      "zeidl"
+     ]
+    }
+   ],
+   "knihy": [],
+   "ctverec": true,
+   "svet": "zivot",
+   "akcent": "#7A3A20",
+   "plocha": "#2F4B45",
+   "tma": "#2A3B36",
+   "obrazky": {
+    "zeidl": [
+     "zeidl-rozhovor.webp",
+     "Rozhovor Nikdy se nevzdat"
+    ]
+   },
+   "dal": [
+    "Co znamená dobře žít?",
+    "Umění obyčejného života"
+   ],
+   "klipy_nadpis": "Krátká videa",
+   "klipy_o": "Dvanáct míst z jeho vyprávění, vždy s titulky.",
+   "klipy": [
+    {
+     "id": "04",
+     "nazev": "Ráno se probudit",
+     "o": "Za co byl vděčný v těžké nemoci",
+     "delka": "0:30",
+     "yt": ""
+    },
+    {
+     "id": "03",
+     "nazev": "Krátké cíle",
+     "o": "Proč neplánoval roky, ale týdny a dny",
+     "delka": "0:48",
+     "yt": ""
+    },
+    {
+     "id": "02",
+     "nazev": "Mandala v hlavě",
+     "o": "Jak si skládal vzpomínky, když mu nebylo dobře",
+     "delka": "1:03",
+     "yt": ""
+    },
+    {
+     "id": "01",
+     "nazev": "Nesrovnávejte se se mnou",
+     "o": "Proč nechtěl, aby lidé zmenšovali svoje trápení",
+     "delka": "0:39",
+     "yt": ""
+    },
+    {
+     "id": "08",
+     "nazev": "Ta mysl je volná",
+     "o": "Co se posouvalo, i když byl hlavně doma",
+     "delka": "0:51",
+     "yt": ""
+    },
+    {
+     "id": "07",
+     "nazev": "Jako normální člověk",
+     "o": "Odkud bral sílu a energii",
+     "delka": "0:32",
+     "yt": ""
+    },
+    {
+     "id": "09",
+     "nazev": "Pár skutečných kamarádů",
+     "o": "Co si v nemoci uvědomil o přátelství",
+     "delka": "0:29",
+     "yt": ""
+    },
+    {
+     "id": "11",
+     "nazev": "Pan doktor přijel",
+     "o": "Jak ho přivítali v nemocnici, kde se léčil",
+     "delka": "0:32",
+     "yt": ""
+    },
+    {
+     "id": "10",
+     "nazev": "Už bych jenom vstal",
+     "o": "O fénixovi, kterého nosil na krku",
+     "delka": "0:26",
+     "yt": ""
+    },
+    {
+     "id": "05",
+     "nazev": "Rozsvítit si světlo",
+     "o": "Co by poradil lidem v těžkém období",
+     "delka": "0:59",
+     "yt": ""
+    },
+    {
+     "id": "06",
+     "nazev": "Dokud na mě budou myslet",
+     "o": "Jak si představoval, co bude potom",
+     "delka": "0:27",
+     "yt": ""
+    },
+    {
+     "id": "12",
+     "nazev": "Čekám na jednoho člověka",
+     "o": "Proč vyprávěl svůj příběh",
+     "delka": "0:21",
+     "yt": ""
+    }
+   ]
+  },
+  {
    "nazev": "Co znamená dobře žít?",
    "vzhled": "rytina",
    "barva": "#5E6B2E",
@@ -10,7 +137,9 @@
    "alt": "Zlaté světlo nad mraky mezi zalesněnými hřebeny hor.",
    "popisek": "",
    "zacnete_nadpis": "Kde začít",
-   "zacnete": [],
+   "zacnete": [
+    "kdo-jsem"
+   ],
    "oddily": [
     {
      "nazev": "Hra a práce",
@@ -378,6 +507,10 @@
    ]
   },
   "dila": {
+   "kdo-jsem": [
+    "Smysl",
+    "Blízkost"
+   ],
    "ve-ctyri-svlekli-saka": [
     "Svoboda",
     "Hra"

@@ -49,7 +49,7 @@
   "Identita": {
    "okruh": "smysl",
    "otazka": "Kdo jsme, když odložíme role, které hrajeme v práci, doma nebo před ostatními?",
-   "zacnete": null,
+   "zacnete": "kdo-jsem",
    "hloub": "progresstalk"
   },
   "Hra": {
@@ -198,6 +198,10 @@
   }
  },
  "dila": {
+  "kdo-jsem": [
+   "Identita",
+   "Blízkost"
+  ],
   "zeidl": [
    "Blízkost",
    "Naděje"

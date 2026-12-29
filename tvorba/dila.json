@@ -221,11 +221,21 @@
    "obraz": "jung-a-kameny.webp",
    "alt": "Řeka v džungli teče mezi velkými kameny porostlými mechem.",
    "dila": [
+    "kdo-jsem",
     "ve-ctyri-svlekli-saka",
     "jung-a-kameny",
     "kdy-zacneme-hrat",
     "sedm-dni-ticha",
     "proc-hledame-chybu"
+   ]
+  },
+  {
+   "nazev": "Daniel Zeidl",
+   "obraz": "zeidl-ptaci.webp",
+   "alt": "Akvarel. Hejno ptáků krouží kolem slunce nad krajinou, dole na obzoru stojí malé postavy lidí.",
+   "dila": [
+    "kdo-jsem",
+    "zeidl"
    ]
   },
   {
@@ -937,6 +947,23 @@
    "misto": "Vltava a Hrad",
    "obraz": "praha.webp",
    "alt": "Vltava s Pražským hradem"
+  },
+  {
+   "id": "kdo-jsem",
+   "nazev": "Kdo jsem?",
+   "format": "vizual",
+   "autor": "daniel",
+   "temata": [
+    "smysl",
+    "vztahy"
+   ],
+   "datum": "2026-12-29",
+   "minut": 5,
+   "perex": "Daniel Zeidl odpověděl na otázku, kdo je. Jeho slova, jeho věty a mandala, kterou si maloval v hlavě.",
+   "url": "https://cz.paulus.yoga/kdo-jsem/",
+   "obraz": "kdo-jsem.webp",
+   "alt": "Akvarelová mandala z dvanácti okvětních lístků, v každém je malá krajina",
+   "slova": "nemoc rakovina smrt umírání vzpomínky vděčnost manželství přátelství identita srovnávání oběť naděje"
   },
   {
    "id": "dlouhy-vak",
@@ -2901,7 +2928,7 @@
  "nejnovejsi": {
   "pocet": 3,
   "poznamka": "Automaticky nejnovější dílo z každé řady nebo formátu, které není ve výběru nahoře. Do \"pripnout\" lze dát id, které má být první.",
-  "pripnout": ""
+  "pripnout": "kdo-jsem"
  },
  "hlavni": [
   "nez-se-voda-promeni-ve-vino",
@@ -3292,6 +3319,7 @@
   ]
  },
  "navazuje": {
+  "kdo-jsem": "zeidl",
   "kral-rybar": "parsifal",
   "zeleny-rytir": "ganesa-sloni-hlava",
   "ardzuna": "co-je-joga",
