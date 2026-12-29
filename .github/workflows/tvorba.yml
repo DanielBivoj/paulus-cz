@@ -3,7 +3,9 @@ name: Tvorba
 on:
   workflow_dispatch:
   schedule:
-    - cron: '10 0 7 1 *' # 7. ledna, den po konci vánoční kolekce, přestane být zvýrazněná
+    - cron: '10 0 * * 4' # každý čtvrtek, hlavní kolekce se mění jednou za 14 dní (dila.json, stridani)
+    - cron: '10 0 1 12 *' # začátek vánoční kolekce
+    - cron: '10 0 7 1 *' # den po konci vánoční kolekce
   push:
     branches: [main]
     paths: ['tvorba/*.json', 'tvorba/*.py', 'tvorba/*.css', 'tvorba/*.js', 'tvorba/assets/**', '!tvorba/hledani.js']

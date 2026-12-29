@@ -3043,6 +3043,150 @@
   "na-co-navazujeme",
   "ardzuna"
  ],
+ "stridani": {
+  "od": "2027-01-07",
+  "dni": 14,
+  "obdobi": [
+   {
+    "nazev": "Vánoce a nový rok",
+    "od": "12-01",
+    "do": "01-06",
+    "hlavni": "nez-se-voda-promeni-ve-vino",
+    "dila": [
+     [
+      "vanoce-svetlo",
+      7,
+      ""
+     ],
+     [
+      "na-co-navazujeme",
+      5,
+      ""
+     ],
+     [
+      "foto-nadeje",
+      12,
+      ""
+     ]
+    ]
+   }
+  ],
+  "poradi": [
+   {
+    "nazev": "Proč vlastně cvičíme?",
+    "hlavni": "proc-tu-pozici-delam",
+    "dila": [
+     [
+      "vlastni-praxe",
+      7,
+      ""
+     ],
+     [
+      "joga-zklidneni",
+      5,
+      "vysoka"
+     ]
+    ]
+   },
+   {
+    "nazev": "Symbolický život",
+    "hlavni": "ganesa-sloni-hlava",
+    "dila": [
+     [
+      "symbol-spojuje",
+      7,
+      ""
+     ],
+     [
+      "hranice-nebo-zed",
+      5,
+      ""
+     ]
+    ]
+   },
+   {
+    "nazev": "Co znamená dobře žít?",
+    "hlavni": "proc-hledame-chybu",
+    "dila": [
+     [
+      "sedm-dni-ticha",
+      5,
+      ""
+     ],
+     [
+      "ve-ctyri-svlekli-saka",
+      7,
+      ""
+     ]
+    ]
+   },
+   {
+    "nazev": "Stát se mužem",
+    "hlavni": "zeleny-rytir",
+    "dila": [
+     [
+      "jesterka-v-ohni",
+      7,
+      ""
+     ],
+     [
+      "otec-ktereho-jsme-nedostali",
+      5,
+      ""
+     ]
+    ]
+   },
+   {
+    "nazev": "Co znamená dospět",
+    "hlavni": "kral-rybar",
+    "dila": [
+     [
+      "dlouhy-vak",
+      5,
+      "vysoka"
+     ],
+     [
+      "svoboda-koreny",
+      7,
+      ""
+     ]
+    ]
+   },
+   {
+    "nazev": "Jak spolu žít, když se neshodujeme",
+    "hlavni": "un-proc",
+    "obraz": "dve-optiky.webp",
+    "dila": [
+     [
+      "un-kdy-nam-prestane",
+      7,
+      ""
+     ],
+     [
+      "anima-animus",
+      5,
+      ""
+     ]
+    ]
+   },
+   {
+    "nazev": "Umění obyčejného života",
+    "hlavni": "pozornost",
+    "dila": [
+     [
+      "rytmus-dne",
+      5,
+      ""
+     ],
+     [
+      "foto-pes",
+      7,
+      ""
+     ]
+    ]
+   }
+  ]
+ },
  "archiv": {
   "poznamka": "Trojice starších děl. Každý týden se na stránce ukáže jiná.",
   "trojice": [
@@ -3398,33 +3542,6 @@
   "myty": "pohádka pohádky legenda bohové hrdina archetyp symbol sen",
   "nesouhlas": "konflikt hádka spor diskuse kritika debata názor hranice",
   "dospivani": "dospělost stárnutí stáří mládí krize odchod domov věk smrt"
- },
- "aktualne": {
-  "nazev": "Vánoce a nový rok",
-  "dila": [
-   [
-    "vanoce-svetlo",
-    7,
-    ""
-   ],
-   [
-    "na-co-navazujeme",
-    5,
-    ""
-   ],
-   [
-    "foto-nadeje",
-    12,
-    ""
-   ]
-  ],
-  "do": "2027-01-06",
-  "sezonni": [
-   "nez-se-voda-promeni-ve-vino",
-   "vanoce-svetlo",
-   "na-co-navazujeme",
-   "foto-nadeje"
-  ]
  },
  "navazuje": {
   "kdo-jsem": "zeidl",

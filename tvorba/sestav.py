@@ -40,7 +40,19 @@ K['kolekce']=[k for k in K['kolekce'] if NAHLED or k.get('stav')!='koncept']
 DILA=[d for d in K['dila'] if NAHLED or d.get('stav')!='koncept']; P={d['id']:d for d in DILA}
 FOTO=[d for d in DILA if d['format']=='foto']
 DNES=__import__('os').environ.get('TVORBA_DNES') or __import__('datetime').date.today().isoformat()  # TVORBA_DNES=2027-01-07 ukáže podobu v jiný den
-AK=K.get('aktualne') or {};SKON=DNES>AK.get('do','9')
+def stridani():
+    # hlavní kolekce se střídá sama: stridani.obdobi platí každý rok v daných dnech, jinak se po stridani.dni jde podle stridani.poradi
+    s=K.get('stridani');md=DNES[5:]
+    if not s: return None
+    for o in s.get('obdobi',[]):
+        if o['od']<=md<=o['do'] or o['od']>o['do'] and (md>=o['od'] or md<=o['do']): return o
+    d=__import__('datetime').date.fromisoformat
+    return s['poradi'][(d(DNES)-d(s['od'])).days//s['dni']%len(s['poradi'])]
+AK=K.get('aktualne') or {}
+if DNES>AK.get('do','9') or not AK:
+    AK=stridani() or AK
+    if AK.get('hlavni'): K['hlavni']=[AK['hlavni']]+K['hlavni'];AK={k:v for k,v in AK.items() if k!='do'}
+SKON=DNES>AK.get('do','9')
 HL=next(x for x in K['hlavni'] if x in P and not (SKON and x in AK.get('sezonni',[])))  # po konci kolekce se její díla nahoře nezvýrazňují
 AKT=[] if SKON else [x for x in AK.get('dila',[]) if x[0] in P and x[0]!=HL]
 VID={v[0] for v in K['vyber']}|{HL}|{x[0] for x in AKT}
@@ -50,7 +62,7 @@ for d in sorted(DILA,key=lambda d:(d['id']==_p,d.get('datum','')),reverse=True):
     if len(NOVE)<K['nejnovejsi']['pocet'] and d['id'] not in VID and (d['format'] not in('foto','obor','zdarma') or d.get('serie')) and d.get('stav')!='koncept' and (k not in _r or d['id']==_p): NOVE.append(d['id']);_r.add(k)
 rada=[];soucet=0
 for v in K['vyber']:
-    if v[0] not in P or v[0]==HL: continue
+    if v[0] not in P or v[0]==HL or v[0] in {x[0] for x in AKT}: continue
     if soucet+v[1]>12: rada[-1][1]+=12-soucet;soucet=0
     rada.append(list(v));soucet=(soucet+v[1])%12
 if soucet: rada[-1][1]+=12-soucet
@@ -138,7 +150,7 @@ def kolo():
 
 def fotek(d):
     n=1+len(d.get('serie',[])); return '' if n==1 else f'{n}\u00a0fotografi'+('e' if n<5 else 'í')
-def dlazdice(d):
+def dlazdice(d,velka=''):  # velka = obraz pro velkou dlaždici hlavní kolekce, stejnou pro všechny formáty
     f,un=d['format'],d.get('rada')=='un'
     n,s,v=VYB.get(d['id'],('',4,''))
     st=(R['un']['nazev']+', '+FO[f]['jeden'].lower()) if un else ('Slova moudrých' if d.get('rada')=='moudri' else FO[f]['jeden'])+(' Na kafe' if d.get('rada')=='kafe' else '')+(', '+d['porad'] if d.get('porad') else '')
@@ -149,7 +161,8 @@ def dlazdice(d):
     pil=K['pilire'].get(d.get('pilir')); S=(f'<p class="st"><b class="pi">{E(pil["nazev"])}</b>{E(st)}{kon}</p>' if pil else f'<p class="st">{E(st)}{kon}</p>'); H=f'<h3>{pristup(d,E(d["nazev"]))}</h3>'; X=f'<p class="px">{E(d["perex"])}</p>' if d.get('perex') else ''; M=tm(d)
     img=lambda c='':f'<img{c} src="assets/{otisk(d["obraz"])}" alt="{E(d.get("alt",""))}" loading="lazy"'+(f' style="object-position:{d["poloha"]}"' if d.get('poloha') else '')+'>' if d.get('obraz') else ''
     kl=f'd t-{f}'+(' r-un' if un else '')+(f' v-{d["vzhled"]}' if d.get('vzhled') else ''); sty=''
-    if un and f!='zapisek': o=VES+S+H+(f'<p class="kd">{E(d["kdo"])}</p>' if d.get('kdo') else '')+X+M
+    if velka: kl='d t-pribeh'; o=f'<img src="assets/{otisk(velka)}" alt="{E(d.get("alt",""))}" loading="lazy"'+(f' style="object-position:{d["poloha"]}"' if d.get('poloha') else '')+'>'+S+H+X+M
+    elif un and f!='zapisek': o=VES+S+H+(f'<p class="kd">{E(d["kdo"])}</p>' if d.get('kdo') else '')+X+M
     elif f=='pribeh': o=img()+S+H+X+M
     elif d.get('vzhled')=='vak': o=S+H+X+kolo()+M
     elif d.get('vzhled')=='snimek': kl+=' im'; o=f'<div class="ok">{img(" class=ob")}</div><div class="tx">{S}{H}{X}{M}</div>'
@@ -192,7 +205,13 @@ def nejnovejsi():
 def svatky():
     # aktuální kolekce na vlastním podkladu nad přehledem, po datu aktualne.do zmizí
     if not AKT: return ''
-    return f'<section class="svat" id="svat" aria-labelledby="svat-n"><p>Aktuální kolekce</p><h2 id="svat-n">{E(AK["nazev"])}</h2><div class="zed">{dlazdice(P[HL]).replace('loading="lazy"','fetchpriority="high"'+(' srcset="assets/runge-m.webp 860w, assets/runge.webp 1500w" sizes="(max-width:720px) 420px, 1200px"' if P[HL].get('obraz')=='runge.webp' else ''),1)}{"".join(dlazdice(P[x[0]]) for x in AKT)}</div></section>'
+    st=next((x for x in json.load(open('kolekce-stranky.json',encoding='utf-8'))['stranky'] if x['nazev']==AK['nazev']),{})
+    van=P[HL].get('obraz')=='runge.webp'  # Vánoce mají vlastní zelený podklad a menší obraz pro mobil
+    h=dlazdice(P[HL]) if van else dlazdice(P[HL],AK.get('obraz') or (f'p-{HL}.webp' if os.path.exists(f'assets/p-{HL}.webp') else P[HL]['obraz']))
+    h=h.replace('loading="lazy"','fetchpriority="high"'+(' srcset="assets/runge-m.webp 860w, assets/runge.webp 1500w" sizes="(max-width:720px) 420px, 1200px"' if van else ''),1)
+    i=kid(AK);u=f'{i}.html' if NAHLED else f'kolekce/{i[8:]}/'
+    ba='' if van or not st.get('plocha') else f' style="--sv:{st["plocha"]}"'
+    return f'<section class="svat{" van" if van else ""}" id="svat"{ba} aria-labelledby="svat-n"><p>Aktuální kolekce</p><h2 id="svat-n">{E(AK["nazev"])}</h2>{"" if van or not st else f"<p class=svp>{E(st["podtitul"])}</p>"}<div class="zed">{h}{"".join(dlazdice(P[x[0]]) for x in AKT)}</div>{"" if van or not st else f"<p class=svo><a href=\"{u}\">Otevřít celou kolekci</a></p>"}</section>'
 def skryte():
     # kopie děl z kolekce, aby je v přehledu našlo hledání a výběr
     if not AKT: return ''
