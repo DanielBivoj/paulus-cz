@@ -164,6 +164,7 @@ def dlazdice(d):
     elif f in('obor','zdarma'): o=(f'<div class="ok">{img(" class=ob")}</div>' if d.get('obraz') else '')+f'<div class="tx">{S}{H}{X}{M}</div>'
     else:
         o=S+H+f'<div>{X}{M}</div>' if f in('esej','poslech') else S+X+H+M
+        if f=='esej' and d.get('obraz'): kl+=' eo'; o=f'<div class="ok">{img(" class=ob")}</div><div class="tx">{S}{H}{X}{M}</div>'  # esej s vlastním obrazem ho ukáže i na dlaždici
         if pil: sty=f'--b:{pil["barva"]};--t:{"#1B130B" if svetla(pil["barva"]) else "#F2EADC"};'
     hled=' '.join([d['nazev'],d.get('perex',''),d.get('misto',''),' '.join(k['autor']+' '+k['nazev'] for k in PRA.get(d['id'],[])),d.get('kdo',''),d.get('porad',''),AUT[d['autor']],pil['nazev'] if pil else '',FO[f]['jeden'],R.get(d.get('rada'),{}).get('nazev','')]+[T[t]['nazev'] for t in d['temata']])
     at={'id':d['id'],'f':f,'r':d.get('rada',''),'m':' '.join(d['temata']),'a':d['autor'],'minut':d.get('minut',''),'mv':d.get('minut_video') or (d.get('minut','') if d.get('yt') else ''),'mp':d.get('zvuk',{}).get('minut') or (d.get('minut','') if f=='poslech' else ''),'d':d.get('datum',''),'p':' '.join(filter(None,['video' if d.get('yt') else '','poslech' if d.get('zvuk') else ''])),'h':hled,'v':n,'s':s,'t':v}

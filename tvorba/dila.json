@@ -135,17 +135,32 @@
  },
  "vyber": [
   [
-   "dlouhy-vak",
-   5,
-   "vysoka"
-  ],
-  [
-   "foto-mraky",
+   "ganesa-sloni-hlava",
    7,
    "vysoka"
   ],
   [
-   "pribeh-paulus",
+   "joga-zklidneni",
+   5,
+   "vysoka"
+  ],
+  [
+   "otec-ktereho-jsme-nedostali",
+   4,
+   "vysoka"
+  ],
+  [
+   "kral-rybar",
+   4,
+   "vysoka"
+  ],
+  [
+   "jung-a-kameny",
+   4,
+   "vysoka"
+  ],
+  [
+   "proc-poznavat",
    5,
    ""
   ],
@@ -155,64 +170,39 @@
    ""
   ],
   [
-   "otazka-maso",
-   5,
-   "vysoka"
-  ],
-  [
-   "proc-poznavat",
-   7,
-   "vysoka"
-  ],
-  [
-   "rytmus-dne",
-   4,
-   "vysoka"
-  ],
-  [
-   "kdy-zacina-vlastni-zivot",
-   4,
-   "vysoka"
-  ],
-  [
    "co-je-meditace",
    4,
    "vysoka"
   ],
   [
-   "nestaci-mit-vsechno",
-   7,
+   "sedm-dni-ticha",
+   4,
    "vysoka"
   ],
   [
-   "svoboda-koreny",
-   5,
-   "vysoka"
-  ],
-  [
-   "joga-zklidneni",
-   7,
-   "vysoka"
-  ],
-  [
-   "foto-heliconie",
-   5,
+   "fitness007-joga",
+   4,
    "vysoka"
   ],
   [
    "nakafe-uspech",
-   8,
+   7,
    ""
   ],
   [
-   "dzjotis-svetlo",
-   4,
+   "otazka-maso",
+   5,
    ""
   ],
   [
-   "foto-pes",
-   12,
-   "pruh"
+   "foto-mraky",
+   7,
+   "vysoka"
+  ],
+  [
+   "dlouhy-vak",
+   5,
+   "vysoka"
   ]
  ],
  "kolekce": [
@@ -3017,7 +3007,7 @@
     "jung-stin"
    ],
    [
-    "kral-rybar",
+    "pribeh-paulus",
     "trickster",
     "co-stoji-za-ajurvedou"
    ],
