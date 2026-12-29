@@ -71,8 +71,8 @@
 
 /* Proč vlastně cvičíme?: papírová koláž */
 .s-papir{--papir:#F5EFE3;--papir2:#EBDFCB;--txt:#2B3638;--teal:#081E27;--tise:#4C585B;--linka:#DCCBAF;background:var(--papir)}
-.s-papir .kh{position:relative;background:#EFE2CC;overflow:hidden}.s-papir .kob img{display:block;width:100%;height:min(720px,78vh);object-fit:cover;object-position:0 60%}
-.s-papir .ktx{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-left:max(54%,20px);padding-bottom:84px}.s-papir .ktx .zpet{position:absolute;right:24px;top:26px;margin:0}.s-papir h1{font-size:clamp(44px,5.6vw,92px);line-height:1.02}.s-papir .kst{color:var(--k)}.s-papir .kpo{max-width:19em}.s-papir .kuv{max-width:22em}
+.s-papir .kh{position:relative;background:#EFE2CC;overflow:hidden}.s-papir .kob img{display:block;width:100%;height:min(50vw,1040px);object-fit:cover;object-position:0 18%}
+.s-papir .ktx{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;max-width:none;margin:0;padding:clamp(64px,6.6vw,140px) 24px 0 57%}.s-papir .ktx .zpet{position:absolute;right:max(20px,calc((100% - 1160px)/2));top:24px;margin:0}.s-papir h1{font-size:clamp(44px,5.6vw,92px);line-height:1.02;max-width:7.5em}.s-papir .kst{color:var(--k)}.s-papir .kpo{max-width:19em}.s-papir .kuv{max-width:22em}
 .s-papir .kzac{grid-template-columns:repeat(2,minmax(0,1fr));gap:0;padding:0;background:var(--papir2);margin-block:clamp(40px,5vw,80px)}.s-papir .kzac .ok{margin:0;height:100%}.s-papir .kzac .ok img{aspect-ratio:auto;display:block;width:100%;height:100%;object-fit:cover}.s-papir .kzac>div:last-child{padding:clamp(24px,4vw,68px)}
 .s-papir .kd .ok img{aspect-ratio:3/2;object-fit:cover}.s-papir .kd.plan{border-top:5px solid var(--k);padding-top:22px}
 @media(max-width:1100px){.s-papir .kob img{height:auto;aspect-ratio:1.3;object-position:22% 60%}.s-papir .ktx{position:static;padding:22px 20px 34px}.s-papir .ktx .zpet{position:static;margin-bottom:18px}.s-papir .kzac{grid-template-columns:minmax(0,1fr)}}
