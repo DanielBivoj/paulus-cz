@@ -111,6 +111,8 @@ def rozmer(o):
     if t==b'VP8X': return n(24)+1,n(27)+1
     if t==b'VP8L': v=int.from_bytes(b[21:25],'little');return (v&0x3fff)+1,(v>>14&0x3fff)+1
     return int.from_bytes(b[26:28],'little')&0x3fff,int.from_bytes(b[28:30],'little')&0x3fff
+# video_od: video k textu, které se samo ukáže až v daný čas (videood.js). Do té doby je oddíl skrytý a prázdný, adresa textu se nemění
+vod=lambda d,up:f'<section class="vod" hidden data-od="{d["video_od"]["od"]}" data-yt="{d["video_od"]["yt"]}" data-obr="{up}assets/{d["video_od"]["obraz"]}"></section>' if d.get('video_od') else ''
 pod=lambda d:'<div class="podc">'+''.join(f'<p>{E(x)}</p>' for x in d['pod'])+'</div>' if d.get('pod') else ''
 cteni=lambda d:'<div class="cte"><h2>K dalšímu čtení</h2><ul>'+''.join(f'<li>{E(x)}</li>' for x in d['cteni'])+'</ul></div>' if d.get('cteni') else ''
 def sou(d,up=''): return '<div class="sou"><b class="so">Souvisí s tím</b><ul>'+''.join(f'<li>{pristup(x,E(x["nazev"]),up)}</li>' for x in souvisi(d) if not(up and x['format']=='foto'))+'</ul></div>'
@@ -331,14 +333,14 @@ for d in DILA:
         ob='';n=0
         for x,p in zip(d['obrazovky'],d['text']):
             n+=bool(x);ob+=f'<section class="obz{" jent" if not x else "" if n%2 else " vpr"}">{list_(x,up) if x else ""}<p>{E(p)}</p></section>'
-        t=f'''<main class="vi vobz"><div class="w"><a class="zpet" href="{ZV}">← Zpět do Tvorby</a>{zpet_kol(d)}<p class="st">{E(st)}</p><h1>{E(d["nazev"])}</h1><p class="lead">{E(d["perex"])}</p>{ob}{kurz(d["kurz"]) if d.get("kurz") else ""}<div class="vt"><div>{pod(d)}{tm(d,up,True)}{prameny(d,up,True)}</div>{dale(d,up or "./")}</div></div></main><p id="toast" role="status"></p>'''
+        t=f'''<main class="vi vobz"><div class="w"><a class="zpet" href="{ZV}">← Zpět do Tvorby</a>{zpet_kol(d)}<p class="st">{E(st)}</p><h1>{E(d["nazev"])}</h1><p class="lead">{E(d["perex"])}</p>{ob}{kurz(d["kurz"]) if d.get("kurz") else ""}<div class="vt"><div>{vod(d,up)}{pod(d)}{tm(d,up,True)}{prameny(d,up,True)}</div>{dale(d,up or "./")}</div></div></main><p id="toast" role="status"></p>'''
     elif d.get('rytiny') or d.get('cteni') or d.get('pod') or d.get('popis'):
         # text s rytinami nebo s popiskem, jedna rytina vedle textu, dvě vedle sebe nad ním
         jedna=len(d.get('rytiny',[]))==1;dve=len(d.get('rytiny',[]))>1
-        t=f'''<main class="vi{" vjed" if jedna else ""}"><div class="w"><a class="zpet" href="{ZV}">← Zpět do Tvorby</a>{zpet_kol(d)}<p class="st">{E(st)}</p><h1>{E(d["nazev"])}</h1><p class="lead">{E(d["perex"])}</p>{"<div class=dve>"+med+"</div>" if dve else ""}<div class="vt"><div>{"" if jedna or dve else med}{iniciala.odstavec(E(d["text"][0]),sum(map(ord,i)))}{"".join(f"<p>{E(p)}</p>" for p in d["text"][1:])}{cteni(d)}{pod(d)}{tm(d,up,True)}{prameny(d,up,True)}</div><div class="vedle">{med if jedna else ""}{dale(d,up or "./")}</div></div></div></main><p id="toast" role="status"></p>'''
+        t=f'''<main class="vi{" vjed" if jedna else ""}"><div class="w"><a class="zpet" href="{ZV}">← Zpět do Tvorby</a>{zpet_kol(d)}<p class="st">{E(st)}</p><h1>{E(d["nazev"])}</h1><p class="lead">{E(d["perex"])}</p>{"<div class=dve>"+med+"</div>" if dve else ""}<div class="vt"><div>{"" if jedna or dve else med}{iniciala.odstavec(E(d["text"][0]),sum(map(ord,i)))}{"".join(f"<p>{E(p)}</p>" for p in d["text"][1:])}{cteni(d)}{vod(d,up)}{pod(d)}{tm(d,up,True)}{prameny(d,up,True)}</div><div class="vedle">{med if jedna else ""}{dale(d,up or "./")}</div></div></div></main><p id="toast" role="status"></p>'''
     else:
         t=f'''<main class="vi{" vun" if un else ""}"><div class="w"><a class="zpet" href="{ZV}">← Zpět do Tvorby</a>{zpet_kol(d)}<p class="st">{E(st)}</p><h1>{E(d["nazev"])}</h1>{"<p class=kdo>"+E(d["kdo"])+"</p>" if d.get("kdo") else ""}{med if yt else ""}<div class="vt"><div>{"" if yt else med}{iniciala.odstavec(E(d["text"][0]),sum(map(ord,i)))}{"".join(f"<p>{E(p)}</p>" for p in d["text"][1:])}{tm(d,up,True)}{dole}</div>{dale(d,up or "./")}</div></div></main><p id="toast" role="status"></p>'''
-    h=stranka(d['nazev']+('' if NAHLED else ' | PAULUS'),d['perex'],t,MER+open('spolecne.js').read()+(open('video.js').read() if yt else ''),up,f'{druh(d)}/{i}/',d['nazev'],po.split('/')[1],strojove(d))
+    h=stranka(d['nazev']+('' if NAHLED else ' | PAULUS'),d['perex'],t,MER+open('spolecne.js').read()+(open('video.js').read() if yt else '')+(open('videood.js',encoding='utf-8').read() if d.get('video_od') else ''),up,f'{druh(d)}/{i}/',d['nazev'],po.split('/')[1],strojove(d))
     if NAHLED: open(f'{druh(d)}-{i}.html','w',encoding='utf-8').write(h)
     else: os.makedirs(f'{druh(d)}/{i}',exist_ok=True); open(f'{druh(d)}/{i}/index.html','w',encoding='utf-8').write(h)
 print(f'Hotovo, {len(DILA)} děl.')

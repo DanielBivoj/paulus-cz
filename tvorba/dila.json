@@ -406,7 +406,12 @@
    ],
    "obraz": "symbol-spojuje.webp",
    "alt": "Dva zlatí ptáci proti sobě na tmavé desce, kterou rozděluje prasklina.",
-   "slova": "symbol symbolon ďábel diabolos symbolický život jung analýza celek detail nevědomí sen jákobův žebřík matematika věda medicína kvalita"
+   "slova": "symbol symbolon ďábel diabolos symbolický život jung analýza celek detail nevědomí sen jákobův žebřík matematika věda medicína kvalita",
+   "video_od": {
+    "yt": "mUsVhkR9PjE",
+    "od": "2027-01-27T06:00:00+01:00",
+    "obraz": "symb-schody.webp"
+   }
   },
   {
    "id": "ganesa-sloni-hlava",
@@ -435,7 +440,12 @@
    ],
    "obraz": "ganesa-sloni-hlava.webp",
    "alt": "Oko slona zblízka, tmavá vrásčitá kůže se zlatým světlem.",
-   "slova": "gawain zelený rytíř ganéša ganesh ganeša slon šiva párvatí šakti práh dveře pravidla příkaz úsudek poslušnost mýtus indie hinduismus"
+   "slova": "gawain zelený rytíř ganéša ganesh ganeša slon šiva párvatí šakti práh dveře pravidla příkaz úsudek poslušnost mýtus indie hinduismus",
+   "video_od": {
+    "yt": "nvg3X7ZWECw",
+    "od": "2027-01-13T06:00:00+01:00",
+    "obraz": "symb-trun.webp"
+   }
   },
   {
    "id": "miska-ryze",
@@ -480,7 +490,12 @@
    ],
    "obraz": "miska-ryze.webp",
    "alt": "Hromada zlatých mincí v paprsku světla.",
-   "slova": "ganéša ganesh kubera hostina bohatství dostatek míra rýže myš smysly břicho příběh mýtus indie"
+   "slova": "ganéša ganesh kubera hostina bohatství dostatek míra rýže myš smysly břicho příběh mýtus indie",
+   "video_od": {
+    "yt": "o4di3BkrT18",
+    "od": "2027-02-10T06:00:00+01:00",
+    "obraz": "symb-poklad.webp"
+   }
   },
   {
    "id": "hranice-nebo-zed",
