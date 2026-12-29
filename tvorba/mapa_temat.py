@@ -28,8 +28,8 @@ def mt_html(te,di,V,kol,uvod,nad=''):
         gra+=f'<linearGradient id="g{i}" gradientUnits="userSpaceOnUse" x1="{x1:.0f}" y1="{y1:.0f}" x2="{x2:.0f}" y2="{y2:.0f}"><stop offset=".15" stop-color="{OK[te[a]["okruh"]]}"/><stop offset=".85" stop-color="{OK[te[b]["okruh"]]}"/></linearGradient>'
         car+=f'<path{" class=pl" if all(V[x]["plan"] for x in l) else ""} data-i="{i}" data-t="{E0(a)}|{E0(b)}" data-k="{kx(l)}" data-d="{" ".join(l)}" stroke="url(#g{i})" stroke-width="{min(1.5+1.3*(len(l)-1),6):.1f}" d="M{x1:.0f} {y1:.0f}Q{cx:.0f} {cy:.0f} {x2:.0f} {y2:.0f}"/>'
         if len(l)>1:
-            bod+=f'<button type="button" class="mbo" data-i="{i}" data-jdi="s{i}" style="left:{(x1+2*cx+x2)/4/W_*100:.1f}%;top:{(y1+2*cy+y2)/4/H_*100:.1f}%" aria-label="{E0(a)} a {E0(b)}, {len(l)} {"díla" if len(l)<5 else "děl"}" hidden>{len(l)}</button>'
-            sek+=f'<section data-p="s{i}" data-t="{E0(a)}|{E0(b)}" hidden><h2>{E(a)} a {E(b)}</h2><p class="mot">Díla, která tato dvě témata spojují.</p>{mt_rady(l,V,3)}{mt_dal([(a,0),(b,0)],"Pokračovat k tématu")}</section>'
+            bod+=f'<button type="button" class="mbo" data-i="{i}" data-jdi="s{i}" style="left:{(x1+2*cx+x2)/4/W_*100:.1f}%;top:{(y1+2*cy+y2)/4/H_*100:.1f}%" aria-label="{E0(a)} a {E0(b)}, společné příspěvky: {len(l)}" hidden>{len(l)}</button>'
+            sek+=f'<section data-p="s{i}" data-t="{E0(a)}|{E0(b)}" hidden><h2>{E(a)} a {E(b)}</h2><p class="mot">Co tato dvě témata spojuje.</p>{mt_rady(l,V,3)}{mt_dal([(a,0),(b,0)],"Pokračovat k tématu")}</section>'
     skv=''.join(f'<g fill="{c}">'+''.join(f'<circle cx="{X[t][0]:.0f}" cy="{X[t][1]:.0f}" r="{88 if hustota else 105}"/>' for t in te if te[t]['okruh']==o)+'</g>' for o,c in OK.items())
     vel=lambda t:1+(len(ma[t])>2)+(len(ma[t])>3)+(len(ma[t])>5) if not hustota else 1+(len(ma[t])>14)+(len(ma[t])>20)
     tl=''.join(f'<div class="mo" style="--o:{c}">'+''.join(f'<button type="button" class="mt v{vel(t)}{" vp" if te[t]["x"]>84 else " vl" if te[t]["x"]<13 else ""}" data-t="{E0(t)}" aria-pressed="false" aria-controls="mp" style="left:{te[t]["x"]}%;top:{te[t]["y"]}%">{E(t)}</button>' for t in te if te[t]['okruh']==o)+'</div>' for o,c in OK.items())
@@ -40,16 +40,16 @@ def mt_html(te,di,V,kol,uvod,nad=''):
         so={}
         for (a,b),q in par.items():
             if t in(a,b): so[b if a==t else a]=len(q)
-        sek+=f'<section data-p="{E0(t)}" id="p-{tslug(t)}" style="--o:{OK[v["okruh"]]}" hidden><h2>{E(t)}</h2><p class="mot">{E(v["otazka"])}</p>{mt_velka(z,V,"Začněte zde")}{f"<h3 class=mn>Jít hlouběji</h3><ul class=mr>{mt_rada(h,V)}</ul>" if h else ""}{mt_dal(sorted(so.items(),key=lambda q:-q[1])[:8],"Pokračovat k tématu")}{f"<h3 class=mn>Další díla</h3>{mt_rady(zb,V,4)}" if zb else ""}</section>'
+        sek+=f'<section data-p="{E0(t)}" id="p-{tslug(t)}" style="--o:{OK[v["okruh"]]}" hidden><h2>{E(t)}</h2><p class="mot">{E(v["otazka"])}</p>{mt_velka(z,V,"Začněte zde")}{f"<h3 class=mn>Jít hlouběji</h3><ul class=mr>{mt_rada(h,V)}</ul>" if h else ""}{mt_dal(sorted(so.items(),key=lambda q:-q[1])[:8],"Pokračovat k tématu")}{f"<h3 class=mn>Také sem patří</h3>{mt_rady(zb,V,4)}" if zb else ""}</section>'
     for i,k in enumerate(kol):
         l=[x for x in k['dila'] if x in di]
         sek+=f'<section data-p="k{i}" data-h="{slug(k["nazev"])}" style="--o:{k["barva"]}" hidden><p class="mn">Kolekce</p><h2>{E(k["nazev"])}</h2><p class="mot">{E(k["podtitul"])}</p>{f"""<p><a class="odk" href="{k["soubor"]}">Otevřít kolekci</a></p>""" if k["soubor"] else ""}{mt_rady(l,V,6)}</section>'
     uv=''.join(f'<li style="--o:{OK[te[t]["okruh"]]}"><button type="button" data-jdi="{E0(t)}">{E(te[t]["otazka"])}</button></li>' for t in uvod if t in te)
     ko=''.join(f'<option value="k{i}">{E(k["nazev"])}</option>' for i,k in enumerate(kol))
-    pl='<p class="mpz">Přerušovaná čára vede k dílům, která teprve připravujeme.</p>' if any(v['plan'] for v in V.values()) else ''
+    pl='<p class="mpz">Přerušovaná čára vede k tomu, co teprve připravujeme.</p>' if any(v['plan'] for v in V.values()) else ''
     js=json.dumps({x:[V[x]['n'],di[x][0]] for x in di},ensure_ascii=False).replace('</','<\\/')
     ad=json.dumps({'tema-'+tslug(t):t for t in te}|{slug(k['nazev']):f'k{i}' for i,k in enumerate(kol)},ensure_ascii=False)
-    return f'''<main class="mapa2{" husta" if hustota else ""}"><div class="w"><a class="zpet" href="{HLAV()}">← Zpět do Tvorby</a>{nad}<header class="mh"><h1>Mapa témat</h1><p>Vyberte téma, které vás zajímá, a objevujte souvislosti mezi příběhy, eseji, rozhovory, obrazy a praxí. Na mapě je výběr z Tvorby, úplný přehled najdete v části <a class="odk" href="{HLAV()}#vse">Všechna díla</a>.</p></header>
+    return f'''<main class="mapa2{" husta" if hustota else ""}"><div class="w"><a class="zpet" href="{HLAV()}">← Zpět do Tvorby</a>{nad}<header class="mh"><h1>Mapa témat</h1><p>Vyberte téma, které vás zajímá, a objevujte souvislosti mezi příběhy, eseji, rozhovory, obrazy a praxí. Na mapě je jen výběr, všechno najdete v části <a class="odk" href="{HLAV()}#vse">Celá Tvorba</a>.</p></header>
 <div class="mg"><div class="ml"><div class="mp"><svg viewBox="0 0 {W_} {H_}" aria-hidden="true"><defs><filter id="mr" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="34"/></filter>{gra}</defs><g class="msk" filter="url(#mr)">{skv}</g>{car}</svg>{tl}{bod}</div><div class="mz"><label>Zvýraznit kolekci <select id="mk"><option value="">žádnou</option>{ko}</select></label>{pl}</div></div>
 <div class="mpan" id="mp"><div class="mno"><button type="button" id="mzp" hidden>← Všechna témata</button><nav id="mce" aria-label="Vaše cesta po mapě" hidden></nav></div><p id="mod" hidden></p><div aria-live="polite"><section data-p=""><h2>Začněte otázkou</h2><ul class="mq">{uv}</ul></section>{sek}</div></div></div></div></main><script type="application/json" id="mdi">{js}</script><script type="application/json" id="mad">{ad}</script><p id="toast" role="status"></p>'''
 def mt_velka(x,V,n):
@@ -62,7 +62,7 @@ def mt_rady(l,V,n):
 def mt_dal(l,n):
     return f'<h3 class="mn">{n}</h3><p class="mso">'+''.join(f'<button type="button" data-jdi="{E0(t)}">{E(t)}</button>' for t,_ in l)+'</p>'
 def mt_stranka(soubor,adresa,titul,telo):
-    h=stranka(titul if NAHLED else 'Mapa témat, jak spolu díla souvisejí | PAULUS','Jak spolu souvisejí témata, díla a kolekce v Tvorbě.',telo,MER+open('spolecne.js',encoding='utf-8').read()+open('mapa-temat.js',encoding='utf-8').read(),U,adresa,'Mapa témat · Tvorba').replace('</style></head>',KCSS+open('mapa-temat.css',encoding='utf-8').read()+'</style></head>',1)
+    h=stranka(titul if NAHLED else 'Mapa témat, co s čím souvisí | PAULUS','Podívejte se, jak spolu v Tvorbě souvisejí témata, příběhy, eseje, rozhovory a kolekce.',telo,MER+open('spolecne.js',encoding='utf-8').read()+open('mapa-temat.js',encoding='utf-8').read(),U,adresa,'Mapa témat · Tvorba').replace('</style></head>',KCSS+open('mapa-temat.css',encoding='utf-8').read()+'</style></head>',1)
     zapis(soubor,adresa,h)
 def mt_sestav():
     te,di=mt_data();V={x:mt_dilo(x) for x in di}
@@ -86,7 +86,7 @@ def mt_odkazy(di):
         f=next((f for f in ((f'text-{x}.html',f'video-{x}.html') if NAHLED else (f'text/{x}/index.html',f'video/{x}/index.html')) if os.path.exists(f)),None)
         if not f: continue
         m='mapa-temat.html' if NAHLED else '../../mapa-temat/';h=open(f,encoding='utf-8').read()
-        o='<nav class="mzd" aria-label="Témata na mapě" style="border-top:1px solid var(--linka);margin-top:clamp(36px,4vw,60px);padding-top:22px;display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline;font-size:18px"><span>Objevte, s čím toto dílo souvisí</span>'+''.join(f'<a style="font:500 24px/1.6 var(--pf);color:var(--teal);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px" href="{m}#tema-{tslug(q)}">{E(q)}</a>' for q in t)+f'<a class="odk" href="{m}#dilo-{x}">Ukázat na mapě</a></nav>'
+        o='<nav class="mzd" aria-label="Témata na mapě" style="border-top:1px solid var(--linka);margin-top:clamp(36px,4vw,60px);padding-top:22px;display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline;font-size:18px"><span>Objevte, co s tím souvisí</span>'+''.join(f'<a style="font:500 24px/1.6 var(--pf);color:var(--teal);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px" href="{m}#tema-{tslug(q)}">{E(q)}</a>' for q in t)+f'<a class="odk" href="{m}#dilo-{x}">Ukázat na mapě</a></nav>'
         i=h.rfind('</div></main>');assert i>0,f
         open(f,'w',encoding='utf-8').write(h[:i]+o+h[i:])
 te_,di_=mt_sestav();mt_zkouska();mt_odkazy(di_)
