@@ -39,12 +39,28 @@
    "zacnete": null,
    "hloub": "progresstalk"
   },
+  "Utrpení": {
+   "okruh": "smysl",
+   "x": 28,
+   "y": 45,
+   "otazka": "Co můžeme udělat pro člověka, který trpí?",
+   "zacnete": "sedm-dni-ticha",
+   "hloub": "proc-hledame-chybu"
+  },
+  "Hra": {
+   "okruh": "svoboda",
+   "x": 50,
+   "y": 8,
+   "otazka": "Kolik místa necháváme tomu, co děláme jen proto, že nás to těší?",
+   "zacnete": "jung-a-kameny",
+   "hloub": "ve-ctyri-svlekli-saka"
+  },
   "Svoboda": {
    "okruh": "svoboda",
    "x": 70,
    "y": 7,
    "otazka": "Co potřebujeme sami a co od nás čekají druzí?",
-   "zacnete": null,
+   "zacnete": "ve-ctyri-svlekli-saka",
    "hloub": "svoboda-koreny"
   },
   "Kořeny": {
@@ -92,7 +108,7 @@
    "x": 35,
    "y": 67,
    "otazka": "Co se změní, když druhého necháme domluvit?",
-   "zacnete": null,
+   "zacnete": "sedm-dni-ticha",
    "hloub": "un-proc"
   },
   "Nesouhlas": {
@@ -124,7 +140,7 @@
    "x": 61,
    "y": 65,
    "otazka": "Jak se sebepoznání projeví v obyčejném životě?",
-   "zacnete": null,
+   "zacnete": "jung-a-kameny",
    "hloub": "sebepoznani"
   },
   "Síla": {
@@ -157,7 +173,7 @@
    "y": 81,
    "otazka": "Za co odpovídáme my sami a co už není v naší moci?",
    "zacnete": "ardzuna",
-   "hloub": null
+   "hloub": "proc-hledame-chybu"
   },
   "Krása": {
    "okruh": "telo",
@@ -165,7 +181,7 @@
    "y": 51,
    "otazka": "Čeho si všimneme, když na chvíli nikam nespěcháme?",
    "zacnete": "foto-nadeje",
-   "hloub": null
+   "hloub": "kdy-zacneme-hrat"
   },
   "Klid": {
    "okruh": "telo",
@@ -200,6 +216,28 @@
   "progresstalk": [
    "Identita",
    "Sebepoznání"
+  ],
+  "ve-ctyri-svlekli-saka": [
+   "Svoboda",
+   "Hra"
+  ],
+  "jung-a-kameny": [
+   "Hra",
+   "Smysl",
+   "Sebepoznání"
+  ],
+  "kdy-zacneme-hrat": [
+   "Hra",
+   "Krása"
+  ],
+  "sedm-dni-ticha": [
+   "Naslouchání",
+   "Utrpení"
+  ],
+  "proc-hledame-chybu": [
+   "Utrpení",
+   "Odpovědnost",
+   "Smysl"
   ],
   "kdy-zacina-vlastni-zivot": [
    "Samostatnost",

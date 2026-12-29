@@ -139,6 +139,10 @@
     7,
     26
    ],
+   "Hra": [
+    21,
+    42
+   ],
    "Svoboda": [
     15,
     61
@@ -166,6 +170,10 @@
    "Blízkost": [
     46,
     51
+   ],
+   "Utrpení": [
+    40,
+    85
    ],
    "Odpovědnost": [
     64,
@@ -205,6 +213,26 @@
    ]
   },
   "dila": {
+   "ve-ctyri-svlekli-saka": [
+    "Svoboda",
+    "Hra"
+   ],
+   "jung-a-kameny": [
+    "Hra",
+    "Smysl"
+   ],
+   "kdy-zacneme-hrat": [
+    "Krása",
+    "Hra"
+   ],
+   "sedm-dni-ticha": [
+    "Blízkost",
+    "Utrpení"
+   ],
+   "proc-hledame-chybu": [
+    "Utrpení",
+    "Odpovědnost"
+   ],
    "kdy-zacina-vlastni-zivot": [
     "Otcové a synové",
     "Samostatnost"
