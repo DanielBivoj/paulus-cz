@@ -49,6 +49,12 @@ def kniha_v(n):
     k=next(k for k in K['knihovna'] if k['nazev']==n)
     return f'<li><a href="{U}{KN}#{k["kniha"]["slug"]}">{prebal(k,U)}<b>{E(n)}</b><span>{E(k["autor"])}</span></a></li>'
 U='' if NAHLED else '../../'
+# přechod mezi kolekcemi: pás nahoře se všemi a dole dlaždice těch, které nejsou v Kam dál; pořadí jako na hlavní stránce
+PORADI=[q for k in K['kolekce'] for q in KS['stranky'] if q['nazev']==k['nazev']];PORADI+=[q for q in KS['stranky'] if q not in PORADI]
+def pas(s): return '<nav class="kpas" aria-label="Kolekce"><ul class="w">'+''.join(f'<li><a href="{soub(b["nazev"])}"'+(' aria-current="page"' if b is s else '')+f'>{E(b["nazev"])}</a></li>' for b in PORADI)+'</ul></nav>'
+def ostatni(s,uz):
+    l=[b for b in PORADI if b is not s and b['nazev'] not in uz]
+    return f'<h3 class="kosn">Další kolekce</h3><ul class="kost">'+''.join(f'<li><a href="{soub(b["nazev"])}"><img src="{U}assets/{b.get("obraz_stranky",b["obraz"])}" alt="" class="j-{b.get("svet","")}" loading="lazy"><b>{E(b["nazev"])}</b></a></li>' for b in l)+'</ul>' if l else ''
 for s in KS['stranky']:
     z=next(x for x in s['zacnete'] if x in P);d=P[z];od=''
     for o in s['oddily']:
@@ -56,13 +62,13 @@ for s in KS['stranky']:
         if l: od+=f'<section class="kod"><header><h2>{E(o["nazev"])}</h2><p>{E(o["o"])}</p></header><ul class="n{len(l)}">{"".join(map(karta,l))}</ul></section>'
     kp=''.join(f'<li class="plan"><b>{E(n)}</b><span>{E(a)}</span><i>Připravujeme</i></li>' for n,a in s.get('knihy_planovane',[]))
     kn=f'<section class="kkn"><header><h2>Knihy k dalšímu čtení</h2></header><ul>{"".join(map(kniha_v,s["knihy"]))}{kp}</ul></section>' if s['knihy'] or kp else ''
-    j=''
+    j='';uz=[]
     for t,b in sorted(((spolecna(s,b),b) for b in KS['stranky'] if b is not s),key=lambda q:-len(q[0]))[:2]:
-        if t: j+=f'<a class="kjina" style="--jina:{b.get("plocha","#080C0C")}" href="{soub(b["nazev"])}"><img src="{U}assets/{b.get("obraz_stranky",b["obraz"])}" alt="" class="j-{b.get("svet","")}" loading="lazy"><span><i>Kolekce</i><b>{E(b["nazev"])}</b><em>{"Společná témata jsou" if len(t)>1 else "Společné téma je"} {E(cesky([x.lower() for x in t[:3]]))}.</em></span></a>'
-    t=f'''<main class="kstr k-{s["vzhled"]} s-{s.get("svet","")}" style="--k:{s.get("akcent",s["barva"])};--tma:{s.get("tma","#120B07")}"><header class="kh"><div class="kob"><img src="{U}assets/{s.get("obraz_stranky",s["obraz"])}" alt="{E(s.get("alt_stranky",s["alt"]))}" fetchpriority="high"></div><div class="w ktx"><a class="zpet" href="{HLAV()}">← Zpět do Tvorby</a><p class="kst">Kolekce</p><h1>{E(s["nazev"])}</h1><p class="kpo">{E(s["podtitul"])}</p><p class="kuv">{E(s["uvod"])}</p></div>{f'<p class="kpk">{E(s["popisek"])}</p>' if s["popisek"] else ""}</header>
+        if t: uz.append(b['nazev']);j+=f'<a class="kjina" style="--jina:{b.get("plocha","#080C0C")}" href="{soub(b["nazev"])}"><img src="{U}assets/{b.get("obraz_stranky",b["obraz"])}" alt="" class="j-{b.get("svet","")}" loading="lazy"><span><i>Kolekce</i><b>{E(b["nazev"])}</b><em>{"Společná témata jsou" if len(t)>1 else "Společné téma je"} {E(cesky([x.lower() for x in t[:3]]))}.</em></span></a>'
+    t=f'''<main class="kstr k-{s["vzhled"]} s-{s.get("svet","")}" style="--k:{s.get("akcent",s["barva"])};--tma:{s.get("tma","#120B07")}">{pas(s)}<header class="kh"><div class="kob"><img src="{U}assets/{s.get("obraz_stranky",s["obraz"])}" alt="{E(s.get("alt_stranky",s["alt"]))}" fetchpriority="high"></div><div class="w ktx"><a class="zpet" href="{HLAV()}">← Zpět do Tvorby</a><p class="kst">Kolekce</p><h1>{E(s["nazev"])}</h1><p class="kpo">{E(s["podtitul"])}</p><p class="kuv">{E(s["uvod"])}</p></div>{f'<p class="kpk">{E(s["popisek"])}</p>' if s["popisek"] else ""}</header>
 <div class="w"><section class="kzac{" bez" if d.get("obraz")==s["obraz"] else " ctv" if s.get("ctverec") else ""}">{"" if d.get("obraz")==s["obraz"] else f"<div class=ok>{obrd(z,1)}</div>"}<div><h2>{E(s["zacnete_nadpis"])}</h2><p class="st">{E(druhd(z))}</p><h3>{pris(d,E(d["nazev"]))}</h3><p class="px">{E(d.get("perex") or d.get("misto",""))}</p></div></section>{od}
 {kn}
-<section class="kdl"><h2>Kam dál</h2><div>{j}<a class="kmp" href="{MAPA()}#{slug(s["nazev"])}"><i>Mapa témat</i><b>Podívejte se, co s čím souvisí</b></a></div></section></div></main><p id="toast" role="status"></p>'''
+<section class="kdl"><h2>Kam dál</h2><div>{j}<a class="kmp" href="{MAPA()}#{slug(s["nazev"])}"><i>Mapa témat</i><b>Podívejte se, co s čím souvisí</b></a></div>{ostatni(s,uz)}</section></div></main><p id="toast" role="status"></p><script>(function(){{var a=document.querySelector(".kpas [aria-current]"),u=a.closest("ul");f=function(){{u.scrollLeft=a.offsetLeft-20}};f();document.fonts&&document.fonts.ready.then(f)}})()</script>'''
     ad='kolekce/'+slug(s['nazev'])[8:]+'/'
     ld={'@context':'https://schema.org','@type':'CollectionPage','name':s['nazev'],'description':s['podtitul'],'inLanguage':'cs','url':WEB+ad,'hasPart':[{'@type':'CreativeWork','name':P[x]['nazev'],'url':sdil(P[x])} for x in vdile(s) if x in P],'publisher':{'@type':'Organization','name':'PAULUS','url':'https://www.paulus.yoga/'}}
     h=stranka(s['nazev']+('' if NAHLED else ' | PAULUS'),s['podtitul'],t,MER+open('spolecne.js',encoding='utf-8').read(),U,ad,s['nazev'],s['obraz'],ld).replace('</style></head>',KCSS+'</style></head>',1)
