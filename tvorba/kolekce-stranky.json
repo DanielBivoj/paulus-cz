@@ -35,6 +35,7 @@
      "nazev": "Charakter",
      "o": "Co uděláme se svou silou",
      "dila": [
+      "co-dela-muz-se-silou",
       "zeleny-rytir",
       "byt-muzem",
       "ardzuna"
@@ -56,6 +57,8 @@
     }
    ],
    "knihy": [
+    "Železný Jan",
+    "Men and the Water of Life",
     "Knížka o lidském stínu",
     "Sir Gawain a zelený rytíř"
    ],
@@ -320,6 +323,10 @@
    ],
    "ardzuna": [
     "Odvaha",
+    "Odpovědnost"
+   ],
+   "co-dela-muz-se-silou": [
+    "Síla",
     "Odpovědnost"
    ],
    "kral-rybar": [

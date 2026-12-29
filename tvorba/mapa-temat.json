@@ -149,7 +149,7 @@
    "y": 61,
    "otazka": "Kdy je správné postavit se na odpor?",
    "zacnete": "un-celistvy",
-   "hloub": null
+   "hloub": "co-dela-muz-se-silou"
   },
   "Odvaha": {
    "okruh": "charakter",
@@ -259,6 +259,10 @@
   "dedecek-a-ocean": [
    "Otcové a synové",
    "Blízkost"
+  ],
+  "co-dela-muz-se-silou": [
+   "Síla",
+   "Odpovědnost"
   ],
   "zeleny-rytir": [
    "Odvaha",

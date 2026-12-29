@@ -236,6 +236,7 @@
     "kdy-neuposlechnout",
     "otec-ktereho-jsme-nedostali",
     "dedecek-a-ocean",
+    "co-dela-muz-se-silou",
     "zeleny-rytir"
    ]
   },
@@ -692,6 +693,33 @@
    "alt": "Oceán po západu slunce, u vody několik malých postav a pes.",
    "popis": "Foto Daniel Paulus, Kostarika, 2025.",
    "slova": "dědeček vnuk oceán moře vlasy locika bly stáří předávání muž mužství"
+  },
+  {
+   "id": "co-dela-muz-se-silou",
+   "nazev": "Co dělá muž se svou silou?",
+   "format": "esej",
+   "autor": "daniel",
+   "datum": "2026-12-29",
+   "temata": [
+    "odpovednost",
+    "dospivani",
+    "vztahy"
+   ],
+   "minut": 3,
+   "perex": "V autobuse mi cizí muž kopal do sedačky a nadával mi. Vedle mě spal můj syn.",
+   "pilir": "psyche",
+   "text": [
+    "Vraceli jsme se s mladším synem z koncertu starým autobusem a cesta trvala přes šest hodin. Muž za mnou se opíral o mou sedačku a mlátil mě přitom do hlavy. Asi po půl hodině jsem ho poprosil, aby toho nechal. Potom začal do sedačky kopat a sprostě mi nadával, protože jsem ji podle něj měl moc sklopenou. Vysvětloval jsem mu, že je rozbitá a posouvá se sama. Nikdo v autobuse se mě nezastal, a když ten muž nakonec vystupoval, strčil mi rukou do obličeje.",
+    "Nevrátil jsem mu to, i když člověka v takové chvíli jako první napadne vstát a dostat toho druhého pod kontrolu. Byl jsem připravený se bránit, protože nikoho nenechám, aby mému synovi ublížil. Kdybych se s ním ale začal prát v cizí zemi a v plném autobuse, mohlo se něco stát mně nebo synovi. A toho muže bych jen utvrdil v tom, že má pravdu.",
+    "Syn si všiml, že se něco děje, a na zastávce v půlce cesty se mě ptal, co se stalo. Řekl jsem mu, že jsou chvíle, kdy je potřeba síla bojovníka. Nemyslím tím hrdinu, který jde bojovat za každou cenu, ale člověka, který ví, kdy to má smysl a kdy ne. Byl jsem tam se synem a musel jsem ochránit jeho.",
+    "Když jsme si s Pavlem Milanem Černým povídali o tom, co dnes znamená být mužem, řešili jsme, jestli se dá být rozhodný a zároveň citlivý. Zní to, jako by se to vylučovalo. Jenže když umím rozhodovat, neznamená to, že musím být necitlivý, a když umím naslouchat, nebudu kvůli tomu slabý. Zralost je podle mě v tom, že člověk pozná, co z toho je v které situaci potřeba.",
+    "Naštěstí většinou nejde o žádnou rvačku. Jde o to dodržet slovo, všimnout si, co je doma potřeba udělat, a postarat se o děti, aby žena neměla po práci ještě druhou směnu. V příbězích se hrdina ze své cesty nakonec vrací a to, co získal, přinese domů. Když jsem krásně vymeditovaný, ale nejsem schopný přišroubovat žárovku a postarat se o děti, je to k ničemu a je to zase jenom únik.",
+    "Muž potřebuje páteř a odvahu stát za svými hodnotami, i když ho to něco stojí. Bez srdce by to ale nešlo, protože by nepoznal, co je dobré a co špatné, a nevěděl by, proč to dělá a pro koho."
+   ],
+   "obraz": "co-dela-muz-se-silou.webp",
+   "alt": "Černobílá fotografie. Sedící muž má předloktí opřená o kolena a ruce volně složené.",
+   "popis": "Foto EVAR, srpen 2026.",
+   "slova": "síla bojovník hrdina autobus syn otec odpovědnost rozhodnost citlivost páteř srdce strach rvačka muž mužství"
   },
   {
    "id": "foto-mraky",
@@ -2801,6 +2829,64 @@
    }
   },
   {
+   "autor": "Robert Bly",
+   "nazev": "Železný Jan",
+   "rok": "1990",
+   "dila": [
+    "kdy-neuposlechnout"
+   ],
+   "kniha": {
+    "slug": "zelezny-jan",
+    "jazyk": "Česky Argo 2005. V originále Iron John: A Book About Men.",
+    "o": [
+     "Americký básník Robert Bly v ní prochází jedinou pohádku bratří Grimmů od začátku do konce a zastavuje se u jejích obrazů. Princ ukradne matce klíč a pustí z klece divokého muže, odejde s ním do lesa, pracuje v královské kuchyni a na zahradě, vyjede do boje a na konci se ožení. Bly v tom vidí postupné kroky, kterými se z chlapce stává muž, a ptá se, co se stane, když ho jimi nemá kdo provést.",
+     "Divoký muž u něj není hrubián ani násilník. Je to síla, ke které se chlapec musí dostat, aby mohl dospět, a potřebuje k tomu starší muže, protože od vrstevníků se to nenaučí. Je to výklad básníka, ne vědecká studie, a jeho tvrzení o biologii a dějinách je dobré číst s odstupem."
+    ],
+    "nadpis": "Co k tomu říkám",
+    "my": [
+     "Kdo něco takového udělá, necítí se v tu chvíli jako hrdina. Cítí se jako zrádce, protože má pocit, že ubližuje někomu, kdo ho miluje.",
+     "Určité nepohodlí je podle mě podmínkou každé změny."
+    ],
+    "zdroj": "Esej Kdy neuposlechnout rodiče? z Tvorby",
+    "kde": [
+     "U klíče pod matčiným polštářem."
+    ],
+    "souvisi": [
+     "jesterka-v-ohni",
+     "otec-ktereho-jsme-nedostali"
+    ]
+   }
+  },
+  {
+   "autor": "Michael Meade",
+   "nazev": "Men and the Water of Life",
+   "rok": "1993",
+   "dila": [
+    "jesterka-v-ohni"
+   ],
+   "kniha": {
+    "slug": "water-of-life",
+    "jazyk": "Celý název Men and the Water of Life: Initiation and the Tempering of Men, HarperSanFrancisco 1993. Anglicky, české vydání jsme nenašli.",
+    "o": [
+     "Robert Bly se v Železném Janovi drží jedné pohádky. Michael Meade, který s ním vedl setkání mužů, vypráví příběhů víc, z Afriky, z keltské tradice i z dalších částí Evropy, a doplňuje je příhodami z vlastního života. Zajímá ho, co se zraňuje mezi otci a syny, jak se syn oddělí od matky a kdo mu při tom pomůže.",
+     "O příběhu s ještěrkou, který Meade vyprávěl v pořadu On Being a Man, říká, že dospět znamená vstoupit do ohně a nechat se životem proměnit. Slovo tempering v podtitulu knihy se v angličtině používá i pro tepelné zpracování kovu a my ho čteme jako stejný obraz."
+    ],
+    "nadpis": "Co k tomu říkám",
+    "my": [
+     "Chlapec dnes podle něj čeká, že mu otec sám zastoupí celý svět dospělých mužů, a to ještě žádný otec nedokázal."
+    ],
+    "zdroj": "Z eseje Otec, kterého jsme nedostali",
+    "kde": [
+     "Nejdřív u Železného Jana. Tato kniha je pro toho, kdo ho už zná a chce jít v příbězích dál."
+    ],
+    "souvisi": [
+     "kdy-neuposlechnout",
+     "otec-ktereho-jsme-nedostali"
+    ],
+    "nadpis_del": "Co s ní u nás souvisí"
+   }
+  },
+  {
    "autor": "Neznámý autor",
    "nazev": "Sir Gawain a zelený rytíř",
    "rok": "konec 14. století",
@@ -3068,7 +3154,8 @@
   "jung-a-kameny": "sny",
   "jesterka-v-ohni": "kdy-neuposlechnout",
   "kdy-neuposlechnout": "kdy-zacina-vlastni-zivot",
-  "otec-ktereho-jsme-nedostali": "dedecek-a-ocean"
+  "otec-ktereho-jsme-nedostali": "dedecek-a-ocean",
+  "co-dela-muz-se-silou": "zeleny-rytir"
  },
  "seznam_kolekci": true
 }
