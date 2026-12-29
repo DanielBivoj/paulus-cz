@@ -8,7 +8,7 @@ function pole(){return{co:$('co').value,tema:$('tema').value,cas:$('cas').value,
 var lib='';function moje(){var n=D.filter(function(d){return T.ma(d.dataset.id)}).length;$('moje').hidden=!n;$('moje').textContent='Co se mi líbí ('+n+')'}
 $('moje').onclick=function(){zrus();lib='1';kresli(1)};
 (function(){var t=JSON.parse(zed.dataset.trojice);if(!t.length)return;var k=t[Math.floor(Date.now()/6048e5)%t.length];k.forEach(function(i,n){var d=zed.querySelector('[data-id="'+i+'"]');d.dataset.v=61+n;d.dataset.s=12/k.length;d.dataset.t='';V.push(d)});V.sort(function(a,b){return a.dataset.v-b.dataset.v})})();
-function sedi(d,f){var x=d.dataset,m=+x.minut;
+function sedi(d,f){var x=d.dataset,m=+(f.co==='video'?x.mv:f.co==='poslech'?x.mp:x.minut);
  if(f.lib&&!T.ma(x.id))return 0;
  if(f.co&&f.co!==x.f&&f.co!=='rada:'+x.r&&x.p.split(' ').indexOf(f.co)<0)return 0;
  if(f.tema&&x.m.split(' ').indexOf(f.tema)<0)return 0;

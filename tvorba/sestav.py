@@ -22,6 +22,7 @@ for d in K['dila']:
     videl.add(i)
     for p in('nazev','format','autor','temata')+(() if d.get('format')=='foto' else ('perex',))+(('yt','text') if d.get('format')=='video' else ())+(() if d.get('format') in('obor','zdarma') else ('datum',)):
         if not d.get(p): chyby.append(f'{i}: chybí {p}')
+    if d.get('yt') and d.get('format') in('esej','pribeh','vizual','otazka') and not d.get('minut_video'): chyby.append(f'{i}: chybí minut_video, délka videa vedle délky čtení')
     if d.get('format') not in FO: chyby.append(f'{i}: neznámý formát')
     if d.get('autor') not in AUT: chyby.append(f'{i}: neznámý autor')
     if d.get('format')=='esej' and d.get('rada')!='un' and d.get('pilir') not in K['pilire']: chyby.append(f'{i}: esej potřebuje pilir ('+', '.join(K['pilire'])+')')
@@ -65,6 +66,9 @@ def cas(d):
     if not m: return ''
     if m>=60: return f'{m//60}\u00a0h\u00a0{m%60}\u00a0min'
     return f'{m}\u00a0min'
+def casy(d):
+    # dílo ke čtení, které má i video, ukazuje obě délky
+    return f"{cas(d)} čtení, video {d['minut_video']}\u00a0min" if d.get('minut_video') and cas(d) else cas(d)
 def odkaz(d,up=''):
     if vlastni(d): return f"{up}{druh(d)}-{d['id']}.html" if NAHLED else f"{up}{druh(d)}/{d['id']}/"
     return (NAHLED and d.get('nahled')) or d.get('url')
@@ -135,7 +139,7 @@ def dlazdice(d):
     st=(R['un']['nazev']+', '+FO[f]['jeden'].lower()) if un else ('Slova moudrých' if d.get('rada')=='moudri' else FO[f]['jeden'])+(' Na kafe' if d.get('rada')=='kafe' else '')+(', '+d['porad'] if d.get('porad') else '')
     if d.get('stitek'): st=d['stitek']
     if f in('esej','vizual','video','poslech') and not un: st+=', '+AUT[d['autor']]
-    if cas(d) and f not in('foto','otazka','zapisek'): st+=', '+cas(d)
+    if cas(d) and f not in('foto','otazka','zapisek'): st+=', '+casy(d)
     kon='<span class="kon">Návrh</span>' if d.get('stav')=='koncept' else ''
     pil=K['pilire'].get(d.get('pilir')); S=(f'<p class="st"><b class="pi">{E(pil["nazev"])}</b>{E(st)}{kon}</p>' if pil else f'<p class="st">{E(st)}{kon}</p>'); H=f'<h3>{pristup(d,E(d["nazev"]))}</h3>'; X=f'<p class="px">{E(d["perex"])}</p>' if d.get('perex') else ''; M=tm(d)
     img=lambda c='':f'<img{c} src="assets/{otisk(d["obraz"])}" alt="{E(d.get("alt",""))}" loading="lazy"'+(f' style="object-position:{d["poloha"]}"' if d.get('poloha') else '')+'>' if d.get('obraz') else ''
@@ -159,7 +163,7 @@ def dlazdice(d):
         o=S+H+f'<div>{X}{M}</div>' if f in('esej','poslech') else S+X+H+M
         if pil: sty=f'--b:{pil["barva"]};--t:{"#1B130B" if svetla(pil["barva"]) else "#F2EADC"};'
     hled=' '.join([d['nazev'],d.get('perex',''),d.get('misto',''),' '.join(k['autor']+' '+k['nazev'] for k in PRA.get(d['id'],[])),d.get('kdo',''),d.get('porad',''),AUT[d['autor']],pil['nazev'] if pil else '',FO[f]['jeden'],R.get(d.get('rada'),{}).get('nazev','')]+[T[t]['nazev'] for t in d['temata']])
-    at={'id':d['id'],'f':f,'r':d.get('rada',''),'m':' '.join(d['temata']),'a':d['autor'],'minut':d.get('minut',''),'d':d.get('datum',''),'p':' '.join(filter(None,['video' if d.get('yt') else '','poslech' if d.get('zvuk') else ''])),'h':hled,'v':n,'s':s,'t':v}
+    at={'id':d['id'],'f':f,'r':d.get('rada',''),'m':' '.join(d['temata']),'a':d['autor'],'minut':d.get('minut',''),'mv':d.get('minut_video') or (d.get('minut','') if d.get('yt') else ''),'mp':d.get('zvuk',{}).get('minut') or (d.get('minut','') if f=='poslech' else ''),'d':d.get('datum',''),'p':' '.join(filter(None,['video' if d.get('yt') else '','poslech' if d.get('zvuk') else ''])),'h':hled,'v':n,'s':s,'t':v}
     if d.get('serie'): at['serie']=json.dumps([[otisk(x['obraz']),x['alt']] for x in d['serie']],ensure_ascii=False)
     if d.get('vers'): at.update(vers='\n'.join(d['vers']),podpis=d['podpis'])
     return f'<article class="{kl} s{s}{" "+v if v else ""}" style="{sty}--s:{s}"'+''.join(f' data-{k}="{E0(str(x))}"' for k,x in at.items())+('' if n else ' hidden')+f'>{o}</article>'

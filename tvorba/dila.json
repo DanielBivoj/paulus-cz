@@ -481,6 +481,7 @@
    ],
    "datum": "2026-11-10",
    "minut": 12,
+   "minut_video": 32,
    "perex": "Co dělat, když nejde udělat všechno správně?",
    "url": "https://cz.paulus.yoga/zeleny-rytir/",
    "obraz": "p-zeleny-rytir.webp",
@@ -504,6 +505,7 @@
    ],
    "datum": "2026-10-06",
    "minut": 12,
+   "minut_video": 14,
    "perex": "Rána, se kterou se dá dál fungovat.",
    "url": "https://cz.paulus.yoga/kral-rybar/",
    "obraz": "p-kral-rybar.webp",
@@ -604,6 +606,7 @@
    ],
    "datum": "2026-07-05",
    "minut": 13,
+   "minut_video": 27,
    "perex": "Banánovník také nejí maso, a není proto duchovnější než lev. Ale poctivý, vědomý vztah ke stravě je dobrý začátek, pokud zůstane začátkem a nestane se cílem, kterým se měříte proti druhým.",
    "url": "https://www.paulus.yoga/blog/vegetarianstvi-duchovni-cesta",
    "yt": "S2dOMIQ_qJc"
@@ -619,6 +622,7 @@
    ],
    "datum": "2026-06-18",
    "minut": 15,
+   "minut_video": 23,
    "perex": "Krize smyslu se ozývá nejčastěji ve chvíli, kdy člověk dosáhl všeho, co chtěl.",
    "url": "https://www.paulus.yoga/blog/nestaci-mit-vsechno",
    "zvuk": {
@@ -640,6 +644,7 @@
    ],
    "datum": "2026-05-03",
    "minut": 9,
+   "minut_video": 13,
    "perex": "Když se ctnost stane závislostí.",
    "url": "https://www.paulus.yoga/blog/pachatel-dobra-ctnost-zavislost-stin",
    "zvuk": {
@@ -660,6 +665,7 @@
    ],
    "datum": "2026-09-18",
    "minut": 16,
+   "minut_video": 53,
    "perex": "Šašek a podvodník z mýtů, který rozbíjí příliš pevný řád a někdy tím otevře novou možnost.",
    "url": "https://www.paulus.yoga/blog/trickster-archetyp-sibala",
    "zvuk": {
@@ -695,6 +701,7 @@
    ],
    "datum": "2026-05-13",
    "minut": 13,
+   "minut_video": 16,
    "perex": "Proč nás druhý člověk tolik zasáhne a co znamená stáhnout vnitřní obraz zpět k sobě.",
    "url": "https://www.paulus.yoga/blog/anima-animus-skryta-architektura-vztahu",
    "zvuk": {
@@ -716,6 +723,7 @@
    ],
    "datum": "2026-07-10",
    "minut": 12,
+   "minut_video": 25,
    "perex": "O třech instinktech, které v sobě většina lidí odmítá, a přitom právě na nich celý vnitřní život stojí.",
    "url": "https://www.paulus.yoga/blog/strach-touha-ego-prvni-tri-cakry-v-psychologii",
    "yt": "EPui3O_EDsI",
@@ -746,6 +754,7 @@
    ],
    "datum": "2026-09-24",
    "minut": 16,
+   "minut_video": 36,
    "perex": "O zvukové podobě, významu, způsobu použití a předání v rámci linie.",
    "url": "https://www.paulus.yoga/blog/mantra-definice-tradice",
    "zvuk": {
@@ -798,6 +807,7 @@
    ],
    "datum": "2025-06-23",
    "minut": 7,
+   "minut_video": 17,
    "perex": "Filosof, který popsal pět struktur lidského vědomí a psal o krizi celého lidstva.",
    "url": "https://www.paulus.yoga/blog/jean-gebser",
    "yt": "X1RCDqzn2k0",
@@ -827,6 +837,7 @@
    ],
    "datum": "2026-01-12",
    "minut": 10,
+   "minut_video": 15,
    "perex": "Co ajurvéda skutečně představuje, odkud pochází a proč jí věnovat pozornost.",
    "url": "https://www.paulus.yoga/blog/co-je-ajurveda",
    "zvuk": {
@@ -1272,6 +1283,7 @@
    ],
    "datum": "2026-02-24",
    "minut": 14,
+   "minut_video": 12,
    "perex": "Puruša, prakriti a tři guny. Filosofické základy, díky kterým dávají pravidla ajurvédy smysl.",
    "url": "https://www.paulus.yoga/blog/co-stoji-za-ajurvedou-filozoficke-zaklady",
    "yt": "mrTxbzQ3EWs",
