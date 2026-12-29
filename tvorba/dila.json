@@ -253,6 +253,7 @@
     "savasana",
     "pozornost",
     "co-je-joga",
+    "existuje-joga-na-hormony",
     "nastav-dusi",
     "fitness007-joga"
    ]
@@ -1339,6 +1340,40 @@
    "url": "https://www.paulus.yoga/blog/strach-touha-ego-prvni-tri-cakry-v-psychologii",
    "yt": "EPui3O_EDsI",
    "pilir": "joga"
+  },
+  {
+   "id": "existuje-joga-na-hormony",
+   "nazev": "Existuje jóga na hormony?",
+   "format": "esej",
+   "datum": "2026-12-29",
+   "autor": "spolu",
+   "temata": [
+    "joga",
+    "telo"
+   ],
+   "minut": 3,
+   "pilir": "joga",
+   "perex": "Co je hormonální jóga za sestavu, co se o ní ví a proč bychom jí tak neříkali?",
+   "text": [
+    "Často se nás ptáte, co si myslíme o hormonální józe. Rozumíme tomu, proč láká. Slibuje, že když budete pravidelně cvičit jednu sestavu, začne tělo znovu samo tvořit hormony, kterých mu v menopauze ubývá.",
+    "Sestavila ji Brazilka Dinah Rodrigues, která se menopauzou začala zabývat v roce 1992. Na svém webu píše, že její cviky přímo probouzejí podvěsek mozkový, štítnou žlázu, nadledviny a vaječníky. Sestava se skládá z ásan, práce s dechem, vědomého stažení některých svalů, kterému se říká bandhy, a z jóga nidry, tedy vedené relaxace. Přidává k nim tibetskou energetickou techniku a rady, jak zacházet se stresem. Většinu z toho v józe najdete i bez slova hormonální.",
+    "Dá se ale cvičit jen pro hormony? Stejně dobře bychom mohli učit krevní jógu nebo jógu na štítnou žlázu. Když cvičíte, dýcháte a potom odpočíváte, děje se to celému tělu a hormony k němu patří. Jóga, která by působila jen na ně, podle nás není, a proto nám ten název připadá zavádějící.",
+    "A co se podařilo změřit? Dinah Rodrigues je spoluautorkou zprávy o dvou ženách po menopauze, které čtyři měsíce cvičily jógu. Hladina estrogenu jim neobvykle stoupla a žilo se jim lépe. Je to zajímavé, jenže dvě ženy jsou málo na to, abychom něco takového slíbili ostatním. Podílela se i na studii se čtyřiačtyřiceti ženami, které trpěly nespavostí. Tam se po čtyřech měsících spánek nejvíc zlepšil těm, které cvičily jógu.",
+    "V jiné studii bylo osmdesát osm žen po menopauze. Jedna skupina dvanáct týdnů cvičila běžnou hathajógu, druhá se věnovala jinému cvičení a třetí necvičila. Ženám s jógou se ulevilo nejvíc. Hladiny dvou hormonů, kterými podvěsek mozkový řídí vaječníky, jim klesly, ale klesly i ženám, které cvičily něco jiného. A když odborníci dali dohromady třináct studií s více než 1 300 ženami, vyšlo jim, že jóga potíže v menopauze zmírňuje přinejmenším stejně dobře jako jiné cvičení.",
+    "Jóga vám tedy v menopauze může ulevit. Z toho, že se po praxi cítíte lépe, ale ještě nepoznáte, že vaše vaječníky začaly znovu pracovat. Klidnější den nebo lepší spánek přitom stojí za to samy o sobě.",
+    "Jestli vám sestava hormonální jógy dělá dobře, klidně v ní pokračujte. Jen se ptejte, kdo vás učí, odkud to ví a co vám slibuje. Když vás trápí menopauza nebo potíže s cyklem, když se vám nedaří otěhotnět nebo máte za sebou nádor citlivý na hormony, proberte to nejdřív s lékařem. Jóga vám přitom může být oporou, vyšetření ani léčbu ale nenahradí."
+   ],
+   "cteni": [
+    "Dinah Rodrigues o své metodě, dinahrodrigues.com.br/what-is-hyt",
+    "Zpráva o dvou ženách, časopis Menopause 2016, pubmed.ncbi.nlm.nih.gov/26926324",
+    "Studie o józe a nespavosti, časopis Menopause 2012, pubmed.ncbi.nlm.nih.gov/22048261",
+    "Studie s 88 ženami po menopauze, 2016, pubmed.ncbi.nlm.nih.gov/27261993",
+    "Přehled o menopauze od amerického úřadu NCCIH, nccih.nih.gov/health/menopausal-symptoms-in-depth"
+   ],
+   "obraz": "existuje-joga-na-hormony.webp",
+   "alt": "Papírová koláž. Člověk sedí se zkříženýma nohama na podložce, za ním jsou barevné kopce.",
+   "popis": "Obraz z prezentace ke kurzu Jóga od začátku do konce.",
+   "slova": "hormonální jóga hormony menopauza přechod klimakterium estrogen vaječníky štítná žláza dinah rodrigues cyklus otěhotnění nespavost návaly žena studie"
   },
   {
    "id": "sny",
@@ -3446,7 +3481,8 @@
   "ganesa-sloni-hlava": "zeleny-rytir",
   "miska-ryze": "ganesa-sloni-hlava",
   "co-dela-muz-se-silou": "zeleny-rytir",
-  "proc-tu-pozici-delam": "joga-zklidneni"
+  "proc-tu-pozici-delam": "joga-zklidneni",
+  "existuje-joga-na-hormony": "co-je-joga"
  },
  "seznam_kolekci": true
 }
