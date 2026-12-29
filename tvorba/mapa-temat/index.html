@@ -201,7 +201,7 @@ function ukaz(t,o){o=o||{};ted=t;var kol=/^k\d+$/.test(t),spo=/^s\d+$/.test(t),s
  bo.forEach(function(x){var z=c.filter(function(y){return y.dataset.i===x.dataset.i})[0];x.hidden=!z.classList.contains('zap')||kol;x.classList.toggle('on','s'+x.dataset.i===t)});
  p.forEach(function(x){x.hidden=x.dataset.p!==t});ko.value=kol?t:'';zp.hidden=!t;
  if(t&&!kol&&!spo&&cesta[cesta.length-1]!==t)cesta.push(t);if(!t)cesta=[];krok();
- var d=o.dilo&&D[o.dilo];mod.hidden=!d;if(d){mod.textContent='Přicházíte od díla '+d[0]+'. Na mapě je jeho čára silnější.'}znac(d?o.dilo:'');
+ var d=o.dilo&&D[o.dilo];mod.hidden=!d;if(d){mod.textContent='Přicházíte od díla „'+d[0]+'“.'+(innerWidth>759?' Na mapě je jeho čára silnější.':'')}znac(d?o.dilo:'');
  if(o.klik){if(!spo){try{var h=t?'#'+R[t]:location.pathname+location.search;history.pushState(null,'',h)}catch(e){}}
   if(t&&!kol&&!spo&&window.T&&T.mer)T.mer('mapa_tema',R[t].replace('tema-',''));
   if(innerWidth<1000){var e=t?g('mp'):m;if(t||innerWidth<760)e.scrollIntoView({behavior:klid.matches?'auto':'smooth',block:'start'})}}}
