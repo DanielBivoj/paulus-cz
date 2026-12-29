@@ -217,6 +217,18 @@
  ],
  "kolekce": [
   {
+   "nazev": "Co znamená dobře žít?",
+   "obraz": "jung-a-kameny.webp",
+   "alt": "Řeka v džungli teče mezi velkými kameny porostlými mechem.",
+   "dila": [
+    "ve-ctyri-svlekli-saka",
+    "jung-a-kameny",
+    "kdy-zacneme-hrat",
+    "sedm-dni-ticha",
+    "proc-hledame-chybu"
+   ]
+  },
+  {
    "nazev": "Symbolický život",
    "obraz": "symb-schody.webp",
    "alt": "Kamenné schody mezi oblouky pod hvězdným nebem.",
@@ -3096,7 +3108,29 @@
    "rok": "1952",
    "dila": [
     "proc-hledame-chybu"
-   ]
+   ],
+   "kniha": {
+    "slug": "odpoved-na-joba",
+    "jazyk": "Česky přeložil Karel Plocek, Vyšehrad 2024, ISBN 978-80-7601-917-1. V originále Antwort auf Hiob.",
+    "o": [
+     "Útlá a velmi osobní kniha. Jung v ní čte biblický příběh o Jóbovi jako psycholog a ptá se, jaký obraz Boha ukazuje příběh, ve kterém Bůh nechá trpět člověka, který nic neprovedl. Nepíše odborný výklad Bible, ale osobní odpověď čtenáře."
+    ],
+    "my": [
+     "Když druhému vysvětluji, proč ho potkalo neštěstí, často tím uklidňuji hlavně sám sebe.",
+     "Jób neví, proč trpí, ale ví, co neudělal, a přiznat se k tomu odmítne."
+    ],
+    "zdroj": "Z eseje Proč hledáme chybu v tom, kdo trpí",
+    "kde": [
+     "Nejdřív si přečtěte samotnou knihu Jób, stačí kapitoly 1 až 8, 21, 22 a 38 až 42. Ve 21. kapitole Jób namítá, že se zlým lidem často vede dobře, a ve 22. ho Elífaz obviní z konkrétních hříchů. Potom si přečtěte Jungův úvod, ve kterém vysvětluje, proč a jak tu knihu píše."
+    ],
+    "odkaz": [
+     "Nakladatelství Vyšehrad",
+     "https://www.albatrosmedia.cz/tituly/90281523/odpoved-na-joba/"
+    ],
+    "souvisi": [
+     "sedm-dni-ticha"
+    ]
+   }
   },
   {
    "autor": "",
@@ -3114,7 +3148,27 @@
    "dila": [
     "sny",
     "jung-a-kameny"
-   ]
+   ],
+   "kniha": {
+    "slug": "vzpominky",
+    "jazyk": "Zaznamenala a uspořádala Aniela Jaffé. Česky přeložil Karel Plocek, vyšlo pod názvem Vzpomínky, sny, myšlenky C. G. Junga, Atlantis 1998, znovu Portál 2015. V originále Erinnerungen, Träume, Gedanken von C. G. Jung.",
+    "o": [
+     "Jungovo vyprávění o vlastním životě, které v jeho posledních letech zaznamenala a uspořádala spolupracovnice Aniela Jaffé. Víc než o událostech mluví o snech, o obrazech z nevědomí a o tom, co s nimi Jung dělal. Kniha vyšla až po jeho smrti."
+    ],
+    "my": [
+     "Jung nebyl jen badatel, který nevědomí pozoroval zvenčí. Byl to člověk, který do něj sám sestoupil.",
+     "Tvořit je něco jiného než vyrábět něco kvůli výsledku."
+    ],
+    "zdroj": "Z přednášky o hlubinné psychologii a z poznámky Jung a kameny",
+    "kde": [
+     "Kapitolou Střetnutí s nevědomím. Jung v ní popisuje roky po rozchodu s Freudem i to, jak si začal znovu hrát s kameny."
+    ],
+    "odkaz": [
+     "Databáze knih",
+     "https://www.databazeknih.cz/prehled-knihy/vzpominky-sny-myslenky-c-g-junga-54608"
+    ],
+    "nadpis": "Co k tomu říkám"
+   }
   },
   {
    "autor": "C. G. Jung",
