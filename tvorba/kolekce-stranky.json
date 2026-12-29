@@ -1,6 +1,67 @@
 {
  "stranky": [
   {
+   "nazev": "Stát se mužem",
+   "vzhled": "svice",
+   "barva": "#A8502A",
+   "podtitul": "O otcích, synech, odvaze a zralosti.",
+   "uvod": "Co se člověk musí naučit a čeho se musí vzdát, aby mohl žít svůj vlastní život a nést za něj odpovědnost?",
+   "obraz": "hero.webp",
+   "alt": "Svatý Josef vrtá do dřeva a malý Ježíš mu svítí svíčkou, obraz Georgese de La Tour.",
+   "popisek": "Georges de La Tour, Svatý Josef tesař, výřez",
+   "zacnete_nadpis": "Příběh, kterým můžete začít",
+   "zacnete": [
+    "jesterka-v-ohni",
+    "zeleny-rytir"
+   ],
+   "oddily": [
+    {
+     "nazev": "Kořeny",
+     "o": "Co jsme dostali",
+     "dila": [
+      "otec-ktereho-jsme-nedostali"
+     ]
+    },
+    {
+     "nazev": "Odloučení",
+     "o": "Vstoupit do života",
+     "dila": [
+      "jesterka-v-ohni",
+      "kdy-neuposlechnout",
+      "kdy-zacina-vlastni-zivot"
+     ]
+    },
+    {
+     "nazev": "Charakter",
+     "o": "Co uděláme se svou silou",
+     "dila": [
+      "zeleny-rytir",
+      "byt-muzem",
+      "ardzuna"
+     ]
+    },
+    {
+     "nazev": "Zralost",
+     "o": "Když se mění naše otázky",
+     "dila": [
+      "kral-rybar"
+     ]
+    },
+    {
+     "nazev": "Předávání",
+     "o": "Co po nás zůstává",
+     "dila": [
+      "dedecek-a-ocean"
+     ]
+    }
+   ],
+   "knihy": [
+    "Knížka o lidském stínu",
+    "Sir Gawain a zelený rytíř"
+   ],
+   "tma": "#120B07"
+  },
+  {
    "nazev": "Vánoce a nový rok",
    "vzhled": "strom",
    "barva": "#2F6B57",
@@ -233,9 +294,25 @@
     "Utrpení",
     "Odpovědnost"
    ],
+   "jesterka-v-ohni": [
+    "Samostatnost",
+    "Odvaha"
+   ],
+   "kdy-neuposlechnout": [
+    "Samostatnost",
+    "Odpovědnost"
+   ],
    "kdy-zacina-vlastni-zivot": [
     "Otcové a synové",
     "Samostatnost"
+   ],
+   "otec-ktereho-jsme-nedostali": [
+    "Otcové a synové",
+    "Zralost"
+   ],
+   "dedecek-a-ocean": [
+    "Otcové a synové",
+    "Blízkost"
    ],
    "zeleny-rytir": [
     "Odvaha",

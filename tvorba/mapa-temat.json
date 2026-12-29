@@ -84,15 +84,15 @@
    "x": 83,
    "y": 36,
    "otazka": "Co si neseme od svých otců a co předáme dál?",
-   "zacnete": null,
-   "hloub": null
+   "zacnete": "dedecek-a-ocean",
+   "hloub": "otec-ktereho-jsme-nedostali"
   },
   "Samostatnost": {
    "okruh": "svoboda",
    "x": 88,
    "y": 48,
    "otazka": "Kdy člověk začne žít svůj vlastní život?",
-   "zacnete": null,
+   "zacnete": "jesterka-v-ohni",
    "hloub": "kdy-zacina-vlastni-zivot"
   },
   "Blízkost": {
@@ -157,7 +157,7 @@
    "y": 75,
    "otazka": "Kdy má smysl jít do něčeho, co nemusí dopadnout dobře?",
    "zacnete": "zeleny-rytir",
-   "hloub": null
+   "hloub": "jesterka-v-ohni"
   },
   "Svědomí": {
    "okruh": "charakter",
@@ -239,10 +239,26 @@
    "Odpovědnost",
    "Smysl"
   ],
+  "jesterka-v-ohni": [
+   "Samostatnost",
+   "Odvaha"
+  ],
+  "kdy-neuposlechnout": [
+   "Samostatnost",
+   "Odpovědnost"
+  ],
   "kdy-zacina-vlastni-zivot": [
    "Samostatnost",
    "Otcové a synové",
    "Zralost"
+  ],
+  "otec-ktereho-jsme-nedostali": [
+   "Otcové a synové",
+   "Zralost"
+  ],
+  "dedecek-a-ocean": [
+   "Otcové a synové",
+   "Blízkost"
   ],
   "zeleny-rytir": [
    "Odvaha",

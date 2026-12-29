@@ -109,6 +109,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://cz.paulus.yoga/tvorba/kolekce/stat-se-muzem/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://cz.paulus.yoga/tvorba/kolekce/umeni-obycejneho-zivota/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -152,6 +158,30 @@
   </url>
   <url>
     <loc>https://cz.paulus.yoga/tvorba/text/na-co-navazujeme/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cz.paulus.yoga/tvorba/text/jesterka-v-ohni/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cz.paulus.yoga/tvorba/text/kdy-neuposlechnout/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cz.paulus.yoga/tvorba/text/otec-ktereho-jsme-nedostali/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cz.paulus.yoga/tvorba/text/dedecek-a-ocean/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

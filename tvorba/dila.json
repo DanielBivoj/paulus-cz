@@ -228,6 +228,18 @@
    ]
   },
   {
+   "nazev": "Stát se mužem",
+   "obraz": "hero.webp",
+   "alt": "Svatý Josef vrtá do dřeva a malý Ježíš mu svítí svíčkou, obraz Georgese de La Tour.",
+   "dila": [
+    "jesterka-v-ohni",
+    "kdy-neuposlechnout",
+    "otec-ktereho-jsme-nedostali",
+    "dedecek-a-ocean",
+    "zeleny-rytir"
+   ]
+  },
+  {
    "nazev": "Jak spolu žít, když se neshodujeme",
    "obraz": "dve-optiky.webp",
    "alt": "Daniel a Kristýna stojí zády k sobě, černobílá fotografie",
@@ -540,6 +552,146 @@
    "alt": "Kristýna a Daniel Paulusovi",
    "poloha": "50% 30%",
    "slova": "vánoce štědrý den křesťanství kořeny kontinuita rodina vděčnost evropa kostarika děti výchova tradice generace"
+  },
+  {
+   "id": "jesterka-v-ohni",
+   "nazev": "Ještěrka v ohni",
+   "format": "vizual",
+   "autor": "daniel",
+   "datum": "2026-12-29",
+   "temata": [
+    "dospivani",
+    "vztahy",
+    "myty"
+   ],
+   "minut": 2,
+   "perex": "Otec varoval syna, že zemře, když si lehne vedle dívky. A měl pravdu.",
+   "text": [
+    "Jeden otec řekl svému synovi, že pokud si někdy lehne vedle dívky, zemře. Potom ho nechal vyrůstat samotného v buši, daleko od lidí. Z chlapce tam vyrostl mladý muž.",
+    "Jednoho dne ho v buši našla dívka. Řekla mu, že mu tu takhle samotnému musí být smutno, a nabídla se, že za ním bude každý den chodit. Mladík měl radost, ale pověděl jí i o otcově varování. Dívka řekla, že v tom případě už nikdy nepřijde, protože mu nechce ublížit. On ji ale prosil, aby druhý den přišla. Nakonec souhlasila. Řekla mu, že jestli zemře, možná to nebude navždy a ona ho třeba dokáže přivést zpátky k životu. Druhý den přišla, lehli si k sobě a mladík zemřel, přesně jak řekl jeho otec.",
+    "Mrtvého odnesli do vesnice, kde nad ním jeho rodiče plakali. Dívka šla hluboko do buše za starým lovcem a všechno mu pověděla. Lovec řekl, že to není nic těžkého a že bude potřebovat jen oheň a ještěrku. Ve vesnici nechal navršit dřevo a zapálit ho, a když plameny šlehaly vysoko, položil do nich ještěrku. Řekl, že jestli ještěrka shoří, mladík zůstane mrtvý, a jestli ji někdo z ohně vytáhne, mladík ožije.",
+    "První šla k ohni matka, ale žár ji zahnal zpátky. Po ní to zkusil otec a ani on se k ještěrce nedostal. Dívka skočila rovnou do ohně, popadla ještěrku a vyskočila s ní ven. V tu chvíli mladík ožil.",
+    "Tím to ale neskončilo. Lovec řekl, že když bude ještěrka žít dál, zemře dívka. Když ještěrku zabijí, dívka bude žít, ale zemře mladíkova matka. Co byste udělali vy?"
+   ],
+   "obrazovky": [
+    {
+     "obraz": "jest-mesic.webp",
+     "alt": "Obraz. Měsíc nad pustou krajinou s vodou, vlevo několik tmavých stromů.",
+     "popis": "Ralph Albert Blakelock, Měsíční svit, 1886 až 1895. National Gallery of Art, Washington."
+    },
+    null,
+    {
+     "obraz": "jest-ohen.webp",
+     "alt": "Detail obrazu. Hořící vysoká tráva a nad ní tmavý kouř.",
+     "popis": "George Catlin, Hořící prérie, detail, 1861 až 1869. National Gallery of Art, Washington."
+    },
+    {
+     "obraz": "jest-mlok.webp",
+     "alt": "Lept. Zvíře podobné ještěrce s dlouhým ocasem kráčí mezi plameny.",
+     "popis": "Jacques Callot, Mlok v plamenech, 1628. National Gallery of Art, Washington."
+    },
+    {
+     "obraz": "jest-jesterky.webp",
+     "alt": "Akvarel na pergamenu. Dvě ještěrky v oválném rámu, nad nimi a pod nimi latinský text.",
+     "popis": "Joris Hoefnagel, Dvě ještěrky obecné, asi 1575 až 1590. National Gallery of Art, Washington."
+    }
+   ],
+   "pod": [
+    "Jednu z doložených verzí tohoto příběhu zaznamenal u Nupeů v dnešní Nigérii německý etnolog Leo Frobenius. Anglicky vyšla ve sbírce African Genesis, kterou připravil s Douglasem C. Foxem. Tady příběh vyprávíme podle Michaela Meadea, který ho vyprávěl v pořadu On Being a Man z roku 1989."
+   ],
+   "obraz": "jesterka-v-ohni.webp",
+   "alt": "Akvarel. Dvě ještěrky na světlém pergamenu.",
+   "slova": "ještěrka oheň otec syn matka dívka iniciace afrika nupe meade bly dospělost volba příběh pohádka muž mužství",
+   "poradi": 1
+  },
+  {
+   "id": "kdy-neuposlechnout",
+   "nazev": "Kdy neuposlechnout rodiče?",
+   "format": "esej",
+   "autor": "daniel",
+   "datum": "2026-12-29",
+   "temata": [
+    "dospivani",
+    "vztahy",
+    "odpovednost"
+   ],
+   "minut": 4,
+   "perex": "Když člověk udělá první krok do vlastního života, často se u toho cítí jako zrádce.",
+   "pilir": "psyche",
+   "text": [
+    "Člověk se chce přestěhovat do jiného města, odejít z rodinné firmy nebo si vzít někoho, kdo se doma nelíbí. Ví, co chce, a přesto to odkládá, protože si dokáže představit, jak to jeho rodiče zamrzí. A když to nakonec udělá, nemá z toho takovou radost, jakou čekal. Má pocit, že ublížil někomu, kdo ho má rád.",
+    "V pohádce bratří Grimmů o Železném Janovi je pro to velmi přesný obraz. Malému princi spadne zlatý míč do klece, ve které je zavřený divoký muž. Divoký muž mu ho vrátí, jen když chlapec klec odemkne. Klíč má ale jeho matka královna pod polštářem a princ jí ho musí potají vzít.",
+    "Americký básník Robert Bly, který o té pohádce napsal celou knihu, upozorňuje na to, že klíč je potřeba ukrást, protože královna ho sama nedá. Není to tím, že by byla zlá. V Blyově výkladu má v té pohádce za úkol dítě chránit, a kdyby mu klíč podala, šla by proti své přirozenosti. Nejde o to, jaké jsou skutečné mámy. Královna v tom obrazu představuje všechno, co nám dává bezpečí. V práci to bývá podobné. Ani šéf mi nepřidá, dokud si o to neřeknu.",
+    "Chlapec se celý život učil poslouchat, a tak je pro něj krádež klíče nemyslitelná. Kdo něco takového udělá, necítí se v tu chvíli jako hrdina. Cítí se jako zrádce, protože má pocit, že ubližuje někomu, kdo ho miluje. Myslím, že tady to většina lidí vzdá. Člověk ale musí v životě někoho zklamat, jinak by zklamal svou vlastní duši.",
+    "V africkém příběhu o ještěrce v ohni řekne otec synovi, že zemře, když si lehne vedle dívky. Syn ho neposlechne a opravdu zemře, dívka ho ale potom přivede zpátky k životu. Americký vypravěč Michael Meade, od kterého ten příběh známe, k tomu říká, že otec měl pravdu, ale nebyla to pravda pro jeho syna v té chvíli. Aby syn mohl vstoupit do života, musel jít proti otcově radě. Smrt v tom příběhu Meade nebere doslova. Umírá v něm ten, kým byl syn doposud.",
+    "Samostatný člověk ale nemusí dělat opak toho, co mu říkají rodiče. Kdo jedná jen ze vzdoru, ten se jimi pořád řídí, jenom obráceně. Dospělost podle mě poznáme spíš podle toho, že rodičům nepotřebujeme nic dokazovat. Můžeme je vyslechnout, vážit si jejich názoru a potom se rozhodnout sami, někdy i stejně, jak by nám poradili oni. Jejich zkušenost nám navíc může ušetřit spoustu trápení, protože jenom blbec se učí jenom ze svých chyb.",
+    "Rodiče nás přitom varují před dvěma různými věcmi. Něco je skutečně nebezpečné a něco je jen nepohodlné. Když jsme si o odchodu z domova povídali se synem Matějem v podcastu Na kafe, otevřeně řekl, že se netěší na všechno, protože doma má všechno zajištěné. A přesto to bere jako něco, co je prostě potřeba udělat. Určité nepohodlí je podle mě podmínkou každé změny.",
+    "Dítě se na to nepřipraví ze dne na den. Potřebuje, aby ho někdo chránil, a potřebuje také, aby mu někdo ve správnou chvíli dovolil riziko, které zvládne. Může vylézt na strom nebo si ořezat klacek nožem, i když se přitom třeba řízne nebo spadne. V Železném Janovi drží klíč matka, ale v příběhu o ještěrce schovává syna před světem otec. I ve skutečné rodině dítě někdy víc hlídá máma a jindy táta, a proto oba potřebují umět i to druhé, tedy nechat ho jít.",
+    "Princ v pohádce klec odemkne, skřípne si při tom prst a ze strachu, že dostane doma výprask, odejde s divokým mužem do lesa. Dlouho o něm doma nic nevědí. Na konci pohádky, když už je dospělý, přijedou otec s matkou na jeho svatbu a mají velkou radost, protože už nedoufali, že svého syna ještě někdy uvidí."
+   ],
+   "cteni": [
+    "Bratři Grimmové, Železný Jan (Der Eisenhans, KHM 136).",
+    "Robert Bly, Železný Jan, Argo 2005.",
+    "Kdy začíná vlastní život?, rozhovor s Matějem v podcastu Na kafe."
+   ],
+   "obraz": "kdy-neuposlechnout.webp",
+   "alt": "Obraz. Cesta vede otevřenou dřevěnou brankou kolem suchého stromu.",
+   "popis": "Pieter Molijn, Krajina s otevřenou brankou, asi 1630 až 1635. National Gallery of Art, Washington.",
+   "slova": "rodiče vina zrada odchod z domova železný jan bly grimm klíč samostatnost vzdor syn matka otec muž mužství"
+  },
+  {
+   "id": "otec-ktereho-jsme-nedostali",
+   "nazev": "Otec, kterého jsme nedostali",
+   "format": "esej",
+   "autor": "daniel",
+   "datum": "2026-12-29",
+   "temata": [
+    "vztahy",
+    "dospivani"
+   ],
+   "minut": 3,
+   "perex": "Muži, ke kterým jsem vzhlížel, mě nakonec zklamali. Potom mi došlo proč.",
+   "pilir": "psyche",
+   "text": [
+    "Americký básník Robert Bly chtěl veselého otce, který by se s ním smál a uměl se pro něco nadchnout. Dostal vážného a rozhodného muže, který ho naučil, že jsou hranice, za které se nesmí, a o většině ostatních věcí mlčel. Blye to zklamalo tak, že se o otci v básních vůbec nezmiňoval. Začal o něm psát, až když bylo otci osmdesát a žil v domově pro seniory. Báseň pak psal při každé návštěvě.",
+    "U mě to bylo jinak. Já jsem silného otce moc neměl, a proto mě vždycky fascinovali muži, kteří měli odvahu, něco vybudovali nebo byli moudří. Doma si někdy stěžuju, že jsem se narodil o padesát let později, protože všichni, které obdivuju, už umřeli a nemůžu se s nimi potkat.",
+    "Vzhlížel jsem i k lidem kolem sebe, k učitelům nebo k šéfovi ve firmě, a ze všech jsem byl nakonec zklamaný. Potom jsem zjistil, že jsem vlastně zklamaný sám ze sebe, protože sám nejsem tím příkladem, podle kterého bych chtěl žít. Tím moudrým mužem, který stojí za svými hodnotami a ke kterému bych mohl vzhlížet, se musím stát já. Neříkám, že jím jsem. Chci se jím postupně stávat.",
+    "Od otce často čekáme sílu, moudrost a jistotu a k tomu ještě, že na nás bude mít čas. Je to, jako bychom už předem věděli, jaký má otec být, i když jsme takového nikdy nepoznali. Carl Gustav Jung tomu říká archetyp a přirovnává ho ke starému korytu řeky. Koryto tu bylo dávno před námi a určuje, kudy voda poteče. Já tomu rozumím tak, že teprve vlastní zkušenost do něj přivede vodu. Nejdřív to bývá skutečný táta, takový, jaký je, a potom i další lidé, příběhy a doba, ve které vyrůstáme. Problém nastává, když si do jednoho člověka promítneme celý ten obraz a potom se na něj zlobíme, že mu neodpovídá. Tolik žádný člověk neunese.",
+    "Podobně mluví vypravěč Michael Meade. Chlapec dnes podle něj čeká, že mu otec sám zastoupí celý svět dospělých mužů, a to ještě žádný otec nedokázal.",
+    "Bly k tomu přidává jednu myšlenku, kterou slyšel od psychologa Jamese Hillmana. Některé věci jsme od otce dostali, aniž bychom o ně stáli, a možná jsme si jich ani nevšimli, protože jsme hledali něco jiného. Bly v jedné básni svému otci říká, že má po něm v sobě starého bojovníka, který umí vydržet a přežít, a že ho neodmítá.",
+    "Někteří lidé od svého otce mnoho dobrého nedostali a nemusejí to ani zpětně hledat. Co jste od svého otce dostali vy, i když jste třeba chtěli něco jiného? A co jste museli najít u někoho jiného?"
+   ],
+   "obraz": "otec-ktereho-jsme-nedostali.webp",
+   "alt": "Černobílá fotografie otevřené dlaně s hlubokými vráskami.",
+   "popis": "Foto Daniel Paulus, 2026.",
+   "slova": "otec táta syn vzor zklamání archetyp jung bly meade hillman učitel šéf muž mužství"
+  },
+  {
+   "id": "dedecek-a-ocean",
+   "nazev": "Dědeček a oceán",
+   "format": "zapisek",
+   "vzhled": "snimek",
+   "autor": "daniel",
+   "datum": "2026-12-29",
+   "temata": [
+    "vztahy",
+    "dospivani"
+   ],
+   "minut": 1,
+   "perex": "Patnáctiletého kluka dala rodina ostříhat, i když nechtěl. Dědeček hned pochopil, co se stalo, a vzal ho k oceánu.",
+   "text": [
+    "Americký básník Robert Bly jednou na Valentýna vyprávěl pohádku o Locice, dívce s dlouhými zlatými vlasy. Potom se zeptal lidí v publiku, kolik jim bylo, když jim někdo ustřihl jejich zlaté vlasy, a všichni prý hned věděli, na co se ptá.",
+    "Později za ním přišel mladý muž, který se před ostatními styděl ozvat. Vyprávěl mu, že když mu bylo patnáct, měl dlouhé zlaté vlasy a rodina mu řekla, že si je musí nechat ostříhat. Odmítl a oni ho stejně ostříhali. Plakal a mlátil pěstmi do podlahy, když do pokoje přišel jeho dědeček a hned pochopil, co se stalo.",
+    "Bydleli na Long Islandu u New Yorku. Dědeček vzal kluka k oceánu a řekl mu: „Vidíš ten oceán? Je tvůj, ať máš vlasy dlouhé, nebo krátké. A pořád tu bude.“",
+    "Kluk potom z domova odešel a asi čtyři roky byl pryč. Když se vrátil, oceán tam pořád byl. Blyovi řekl, že dědeček měl pravdu a že mu ten oceán skutečně dal."
+   ],
+   "pod": [
+    "Příběh vyprávěl Robert Bly v pořadu On Being a Man z roku 1989."
+   ],
+   "obraz": "dedecek-a-ocean.webp",
+   "alt": "Oceán po západu slunce, u vody několik malých postav a pes.",
+   "popis": "Foto Daniel Paulus, Kostarika, 2025.",
+   "slova": "dědeček vnuk oceán moře vlasy locika bly stáří předávání muž mužství"
   },
   {
    "id": "foto-mraky",
@@ -2913,7 +3065,10 @@
   "sedm-dni-ticha": "proc-hledame-chybu",
   "kdy-zacneme-hrat": "jung-a-kameny",
   "ve-ctyri-svlekli-saka": "nestaci-mit-vsechno",
-  "jung-a-kameny": "sny"
+  "jung-a-kameny": "sny",
+  "jesterka-v-ohni": "kdy-neuposlechnout",
+  "kdy-neuposlechnout": "kdy-zacina-vlastni-zivot",
+  "otec-ktereho-jsme-nedostali": "dedecek-a-ocean"
  },
  "seznam_kolekci": true
 }
