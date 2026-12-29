@@ -127,6 +127,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://cz.paulus.yoga/tvorba/kolekce/proc-vlastne-cvicime/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://cz.paulus.yoga/tvorba/kolekce/stat-se-muzem/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -146,6 +152,12 @@
   </url>
   <url>
     <loc>https://cz.paulus.yoga/tvorba/kolekce/vanoce-a-novy-rok/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cz.paulus.yoga/tvorba/text/proc-tu-pozici-delam/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

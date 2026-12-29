@@ -443,6 +443,67 @@
    "svet": "den",
    "akcent": "#5F6851",
    "plocha": "#4C5545"
+  },
+  {
+   "nazev": "Proč vlastně cvičíme?",
+   "vzhled": "papir",
+   "svet": "papir",
+   "barva": "#A04A26",
+   "akcent": "#A04A26",
+   "plocha": "#24494F",
+   "podtitul": "O ásánové praxi, tedy o jógových pozicích. Odkud se vzaly a co v nich hledáme?",
+   "uvod": "Můžete si tu hned zacvičit s Kristýnou Paulus.",
+   "obraz": "asana-uvod.webp",
+   "alt": "Papírová koláž. Postava v pozici bojovníka se zvednutými pažemi, pod ní se vlní barevné pruhy.",
+   "popisek": "",
+   "zacnete_nadpis": "Kde začít",
+   "zacnete": [
+    "proc-tu-pozici-delam"
+   ],
+   "oddily": [
+    {
+     "nazev": "Na podložku",
+     "o": "Celá praxe s Kristýnou a potom chvíle v klidu.",
+     "dila": [
+      "joga-zklidneni",
+      "savasana"
+     ]
+    },
+    {
+     "nazev": "Co k józe patří",
+     "o": "Komu praxe slouží, odkud se vzala a co k ní patří kromě pozic?",
+     "dila": [
+      "co-je-joga",
+      "fitness007-joga"
+     ]
+    }
+   ],
+   "kurz": {
+    "nadpis": "Nahlédněte do kurzu",
+    "o": "Tři snímky z druhého týdne kurzu Jóga od začátku do konce.",
+    "snimky": [
+     [
+      "kurz-dve-tela.webp",
+      "Snímek Stejná pozice, dvě těla. Jedna postava má v předklonu rovné nohy a ruce na zemi, druhá pokrčená kolena a ruce na bloku.",
+      "Kdo z nich dělá předklon správně?"
+     ],
+     [
+      "kurz-podoby.webp",
+      "Snímek Tři podoby ásány. Patanžali a sed k meditaci, hathajóga a příprava na práci s dechem, dnešní lekce pro zdraví a kondici.",
+      "Jak se ze sedu k meditaci stala lekce plná pohybu?"
+     ],
+     [
+      "kurz-bolest.webp",
+      "Snímek Námaha, nepohodlí a bolest. Při námaze pokračuju, při nepohodlí pozici upravím, při bolesti odejdu.",
+      "Jak poznám, že je toho v pozici moc?"
+     ]
+    ]
+   },
+   "knihy": [],
+   "dal": [
+    "Umění obyčejného života",
+    "Symbolický život"
+   ]
   }
  ],
  "mapa": {

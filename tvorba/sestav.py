@@ -114,6 +114,9 @@ def rozmer(o):
 pod=lambda d:'<div class="podc">'+''.join(f'<p>{E(x)}</p>' for x in d['pod'])+'</div>' if d.get('pod') else ''
 cteni=lambda d:'<div class="cte"><h2>K dalšímu čtení</h2><ul>'+''.join(f'<li>{E(x)}</li>' for x in d['cteni'])+'</ul></div>' if d.get('cteni') else ''
 def sou(d,up=''): return '<div class="sou"><b class="so">Souvisí s tím</b><ul>'+''.join(f'<li>{pristup(x,E(x["nazev"]),up)}</li>' for x in souvisi(d) if not(up and x['format']=='foto'))+'</ul></div>'
+def kurz(kde):
+    # odkaz na kurz Jóga od začátku do konce, věta se začátkem po 19. 1. 2027 sama zmizí
+    return f'<aside class="kurz"><div><h2>Jóga od začátku do konce</h2><p>Dvanáct týdnů živě online s Danielem a Kristýnou Paulus. Každou techniku vám nejdřív vysvětlíme a potom ji vyzkoušíte.<span data-do="2027-01-19T19:00:00+01:00" hidden> Začínáme 19. ledna 2027.</span></p></div><a class="tl p" data-dale="kurz-{kde}" href="https://www.paulus.yoga/joga-od-zacatku?utm_source=tvorba&amp;utm_medium=web&amp;utm_campaign=jzdk&amp;utm_content={kde}">Prohlédnout kurz</a></aside><script>document.querySelectorAll("[data-do]").forEach(function(x){{x.hidden=new Date()>new Date(x.dataset.do)}})</script>'
 def dale(d,up=''):
     # jedno ručně vybrané pokračování, dila.json pole navazuje
     x=P.get(K['navazuje'].get(d['id']))
@@ -327,7 +330,7 @@ for d in DILA:
         ob='';n=0
         for x,p in zip(d['obrazovky'],d['text']):
             n+=bool(x);ob+=f'<section class="obz{" jent" if not x else "" if n%2 else " vpr"}">{list_(x,up) if x else ""}<p>{E(p)}</p></section>'
-        t=f'''<main class="vi vobz"><div class="w"><a class="zpet" href="{ZV}">← Zpět do Tvorby</a>{zpet_kol(d)}<p class="st">{E(st)}</p><h1>{E(d["nazev"])}</h1><p class="lead">{E(d["perex"])}</p>{ob}<div class="vt"><div>{pod(d)}{tm(d,up,True)}{prameny(d,up,True)}</div>{dale(d,up or "./")}</div></div></main><p id="toast" role="status"></p>'''
+        t=f'''<main class="vi vobz"><div class="w"><a class="zpet" href="{ZV}">← Zpět do Tvorby</a>{zpet_kol(d)}<p class="st">{E(st)}</p><h1>{E(d["nazev"])}</h1><p class="lead">{E(d["perex"])}</p>{ob}{kurz(d["kurz"]) if d.get("kurz") else ""}<div class="vt"><div>{pod(d)}{tm(d,up,True)}{prameny(d,up,True)}</div>{dale(d,up or "./")}</div></div></main><p id="toast" role="status"></p>'''
     elif d.get('rytiny') or d.get('cteni') or d.get('pod') or d.get('popis'):
         # text s rytinami nebo s popiskem, jedna rytina vedle textu, dvě vedle sebe nad ním
         jedna=len(d.get('rytiny',[]))==1;dve=len(d.get('rytiny',[]))>1

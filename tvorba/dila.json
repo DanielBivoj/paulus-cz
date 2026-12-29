@@ -253,6 +253,18 @@
    ]
   },
   {
+   "nazev": "Proč vlastně cvičíme?",
+   "obraz": "asana-uvod.webp",
+   "alt": "Papírová koláž. Postava v pozici bojovníka se zvednutými pažemi, pod ní se vlní barevné pruhy.",
+   "dila": [
+    "proc-tu-pozici-delam",
+    "joga-zklidneni",
+    "co-je-joga",
+    "fitness007-joga",
+    "savasana"
+   ]
+  },
+  {
    "nazev": "Vánoce a nový rok",
    "obraz": "runge.webp",
    "alt": "Odpočinek na útěku do Egypta, svítání nad krajinou, Philipp Otto Runge",
@@ -314,6 +326,59 @@
   }
  ],
  "dila": [
+  {
+   "id": "proc-tu-pozici-delam",
+   "nazev": "Proč tu pozici dělám?",
+   "format": "vizual",
+   "datum": "2026-12-29",
+   "autor": "daniel",
+   "temata": [
+    "joga",
+    "telo",
+    "myty"
+   ],
+   "minut": 3,
+   "perex": "Kocour, který vypadal jako světec, hora, která se potápěla, a tři otázky, které si můžete vzít na podložku.",
+   "text": [
+    "Podívejte se na tenhle obraz a zkuste říct, co o tom člověku víte. Stojí na obou nohou, jedno koleno má pokrčené a zvedá paže. Kdo už někdy cvičil jógu, možná pozná bojovníka. Nevíme ale, proč tu pozici dělá, kolik námahy ho stojí a kde má pozornost. Tělo může být v bojovníkovi a hlava v práci.",
+    "V Mahábháratě, velkém indickém eposu, se vypráví o kocourovi, který se postavil na břeh Gangy, zvedl přední tlapy k nebi a zůstal tak stát. Každému říkal, že už nikomu neublíží. Myši si řekly, že někdo tak zbožný by je mohl chránit, a poprosily ho o to. Po čase si ale všimly, že kocour tloustne a jich ubývá.",
+    "Přitom tu pozici dělal dobře. Vydržel v ní dlouho a zvenku na ní nebylo nic špatně. Proč ji tedy dělal?",
+    "Druhý příběh je o námaze. V puránách, starých indických knihách plných příběhů, se bohové a démoni snaží získat nápoj nesmrtelnosti a musí kvůli němu stloukat oceán, podobně jako se ze smetany stlouká máslo. Jako tlouk si vezmou horu Mandaru a začnou jí otáčet. Jsou obrovsky silní, a přesto se jim hora potápí, protože se nemá o co opřít. Pomůže jim až bůh Višnu, který se promění v želvu a podepře ji krunýřem. Až budete příště v pozici, která vám nejde, vzpomeňte si na tu horu. O co se v ní opíráte vy?",
+    "A kde máte při pozici pozornost? To si můžete vyzkoušet hned, vsedě. Zavřete oči a pomalu zvedněte paže do stran, přesně do výšky ramen. Koho bolí ramena, zvedne paže jen kousek nebo pokus vynechá. Až si budete jistí, že jsou obě paže stejně vysoko, otevřete oči a podívejte se. Jedna ruka je často o kus výš, a přitom byste přísahali, že jsou rovně. Dokud jste měli oči zavřené, museli jste být pozorností v rukou, jinak byste nevěděli, kde jsou.",
+    "Proč tu pozici dělám? Kolik námahy mě stojí? A kde mám při ní pozornost? Vezměte si příště jednu z těch otázek s sebou na podložku. V kurzu Jóga od začátku do konce se k nim vrátíme ve druhém týdnu, i ke kocourovi a k hoře."
+   ],
+   "obrazovky": [
+    {
+     "obraz": "asana-bojovnik.webp",
+     "alt": "Papírová koláž. Postava v pozici bojovníka zvedá paže, za ní vlaje barevný pruh.",
+     "popis": "Obraz z prezentace ke kurzu Jóga od začátku do konce."
+    },
+    {
+     "obraz": "asana-kocour.webp",
+     "alt": "Papírová koláž. Kocour stojí na zadních u řeky s tlapami nad hlavou a před ním sedí pět myší.",
+     "popis": "Obraz z prezentace ke kurzu Jóga od začátku do konce."
+    },
+    null,
+    {
+     "obraz": "asana-zelva.webp",
+     "alt": "Papírová koláž. Želva v moři nese na krunýři horu.",
+     "popis": "Obraz z prezentace ke kurzu Jóga od začátku do konce."
+    },
+    {
+     "obraz": "asana-paze.webp",
+     "alt": "Papírová koláž. Člověk sedí na židli s rozpaženýma rukama, jednu má výš než druhou.",
+     "popis": "Obraz z prezentace ke kurzu Jóga od začátku do konce."
+    },
+    null
+   ],
+   "kurz": "esej-proc-tu-pozici-delam",
+   "pod": [
+    "Příběh o kocourovi je v Mahábháratě, v páté knize, která se jmenuje Udjógaparva. O hoře a stloukání oceánu vypráví Bhágavatapurána v osmé knize."
+   ],
+   "obraz": "proc-tu-pozici-delam.webp",
+   "alt": "Papírová koláž. Želva v moři nese na krunýři horu.",
+   "slova": "ásána pozice bojovník kocour myši mahábhárata želva hora mandara višnu kúrma purána pozornost námaha jóga kurz"
+  },
   {
    "id": "symbol-spojuje",
    "nazev": "Symbol spojuje, ďábel rozděluje",
@@ -3387,7 +3452,8 @@
   "symbol-spojuje": "sny",
   "ganesa-sloni-hlava": "zeleny-rytir",
   "miska-ryze": "ganesa-sloni-hlava",
-  "co-dela-muz-se-silou": "zeleny-rytir"
+  "co-dela-muz-se-silou": "zeleny-rytir",
+  "proc-tu-pozici-delam": "joga-zklidneni"
  },
  "seznam_kolekci": true
 }
