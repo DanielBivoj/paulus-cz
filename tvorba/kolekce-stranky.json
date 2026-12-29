@@ -2,7 +2,7 @@
  "stranky": [
   {
    "nazev": "Co znamená dobře žít?",
-   "vzhled": "breh",
+   "vzhled": "rytina",
    "barva": "#5E6B2E",
    "podtitul": "O hře, o práci a o tom, jak být nablízku, když někdo trpí.",
    "uvod": "Několik pohledů na jednu otázku. Můžete je číst v jakémkoli pořadí.",
@@ -34,7 +34,10 @@
     "Odpověď na Jóba",
     "Vzpomínky, sny, myšlenky"
    ],
-   "ctverec": true
+   "ctverec": true,
+   "svet": "rytina",
+   "akcent": "#4E5E65",
+   "plocha": "#353739"
   },
   {
    "nazev": "Stát se mužem",
@@ -98,12 +101,15 @@
     "Knížka o lidském stínu",
     "Sir Gawain a zelený rytíř"
    ],
-   "tma": "#120B07"
+   "tma": "#1E1712",
+   "svet": "cesta",
+   "akcent": "#D3A166",
+   "plocha": "#1E1712"
   },
   {
    "nazev": "Symbolický život",
    "vzhled": "svice",
-   "tma": "#0B1626",
+   "tma": "#0C222C",
    "barva": "#8A5A1F",
    "podtitul": "Proč některým věcem rozumíme dřív, než je umíme vysvětlit?",
    "uvod": "O symbolech, mýtech a snech.",
@@ -134,7 +140,10 @@
      ]
     }
    ],
-   "knihy": []
+   "knihy": [],
+   "svet": "oblouky",
+   "akcent": "#D3A166",
+   "plocha": "#0C222C"
   },
   {
    "nazev": "Vánoce a nový rok",
@@ -160,7 +169,10 @@
      ]
     }
    ],
-   "knihy": []
+   "knihy": [],
+   "svet": "svitani",
+   "akcent": "#80592F",
+   "plocha": "#26352D"
   },
   {
    "nazev": "Jak spolu žít, když se neshodujeme",
@@ -193,11 +205,14 @@
      ]
     }
    ],
-   "knihy": []
+   "knihy": [],
+   "svet": "dialog",
+   "akcent": "#3F5560",
+   "plocha": "#33464F"
   },
   {
    "nazev": "Co znamená dospět",
-   "vzhled": "svice",
+   "vzhled": "vak",
    "barva": "#7A4B78",
    "podtitul": "O odchodu z domova, o svobodě a o tom, co si s sebou neseme.",
    "uvod": "Kdy člověk začne žít svůj vlastní život?",
@@ -229,7 +244,12 @@
    "knihy": [
     "Knížka o lidském stínu"
    ],
-   "tma": "#0A1412"
+   "tma": "#0A1412",
+   "svet": "vak",
+   "akcent": "#8E4427",
+   "plocha": "#5B2F20",
+   "obraz_stranky": "vak.webp",
+   "alt_stranky": "Malá postava táhne velký průsvitný vak plný barevných skvrn."
   },
   {
    "nazev": "Umění obyčejného života",
@@ -262,7 +282,10 @@
      ]
     }
    ],
-   "knihy": []
+   "knihy": [],
+   "svet": "den",
+   "akcent": "#5F6851",
+   "plocha": "#4C5545"
   }
  ],
  "mapa": {

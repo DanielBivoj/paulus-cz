@@ -2,7 +2,7 @@
    Web dostane jen stránky kolekcí z dila.json a jen vydaná díla, náhled ukáže i chystané."""
 import glob
 KS=json.load(open('kolekce-stranky.json',encoding='utf-8'));PL=KS.get('planovane',{}) if NAHLED else {};MA=KS['mapa']
-KCSS=open('kolekce.css',encoding='utf-8').read()
+KCSS=open('kolekce.css',encoding='utf-8').read()+open('kolekce-svety.css',encoding='utf-8').read()
 slug=lambda n:kid({'nazev':n});U=''  # U = cesta ze stránky k hlavní stránce Tvorby
 soub=lambda n:slug(n)+'.html' if NAHLED else U+'kolekce/'+slug(n)[8:]+'/'
 HLAV=lambda:'index.html' if NAHLED else U
@@ -58,8 +58,8 @@ for s in KS['stranky']:
     kn=f'<section class="kkn"><header><h2>Knihy k dalšímu čtení</h2></header><ul>{"".join(map(kniha_v,s["knihy"]))}{kp}</ul></section>' if s['knihy'] or kp else ''
     j=''
     for t,b in sorted(((spolecna(s,b),b) for b in KS['stranky'] if b is not s),key=lambda q:-len(q[0]))[:2]:
-        if t: j+=f'<a class="kjina" href="{soub(b["nazev"])}"><img src="{U}assets/{b["obraz"]}" alt="" loading="lazy"><span><i>Kolekce</i><b>{E(b["nazev"])}</b><em>{"Společná témata jsou" if len(t)>1 else "Společné téma je"} {E(cesky([x.lower() for x in t[:3]]))}.</em></span></a>'
-    t=f'''<main class="kstr k-{s["vzhled"]}" style="--k:{s["barva"]};--tma:{s.get("tma","#120B07")}"><header class="kh"><div class="kob"><img src="{U}assets/{s["obraz"]}" alt="{E(s["alt"])}" fetchpriority="high"></div><div class="w ktx"><a class="zpet" href="{HLAV()}">← Zpět do Tvorby</a><p class="kst">Kolekce</p><h1>{E(s["nazev"])}</h1><p class="kpo">{E(s["podtitul"])}</p><p class="kuv">{E(s["uvod"])}</p></div>{f'<p class="kpk">{E(s["popisek"])}</p>' if s["popisek"] else ""}</header>
+        if t: j+=f'<a class="kjina" style="--jina:{b.get("plocha","#080C0C")}" href="{soub(b["nazev"])}"><img src="{U}assets/{b.get("obraz_stranky",b["obraz"])}" alt="" class="j-{b.get("svet","")}" loading="lazy"><span><i>Kolekce</i><b>{E(b["nazev"])}</b><em>{"Společná témata jsou" if len(t)>1 else "Společné téma je"} {E(cesky([x.lower() for x in t[:3]]))}.</em></span></a>'
+    t=f'''<main class="kstr k-{s["vzhled"]} s-{s.get("svet","")}" style="--k:{s.get("akcent",s["barva"])};--tma:{s.get("tma","#120B07")}"><header class="kh"><div class="kob"><img src="{U}assets/{s.get("obraz_stranky",s["obraz"])}" alt="{E(s.get("alt_stranky",s["alt"]))}" fetchpriority="high"></div><div class="w ktx"><a class="zpet" href="{HLAV()}">← Zpět do Tvorby</a><p class="kst">Kolekce</p><h1>{E(s["nazev"])}</h1><p class="kpo">{E(s["podtitul"])}</p><p class="kuv">{E(s["uvod"])}</p></div>{f'<p class="kpk">{E(s["popisek"])}</p>' if s["popisek"] else ""}</header>
 <div class="w"><section class="kzac{" bez" if d.get("obraz")==s["obraz"] else " ctv" if s.get("ctverec") else ""}">{"" if d.get("obraz")==s["obraz"] else f"<div class=ok>{obrd(z,1)}</div>"}<div><h2>{E(s["zacnete_nadpis"])}</h2><p class="st">{E(druhd(z))}</p><h3>{pris(d,E(d["nazev"]))}</h3><p class="px">{E(d.get("perex") or d.get("misto",""))}</p></div></section>{od}
 {kn}
 <section class="kdl"><h2>Kam dál</h2><div>{j}<a class="kmp" href="{MAPA()}#{slug(s["nazev"])}"><i>Mapa témat</i><b>Podívejte se, co s čím souvisí</b></a></div></section></div></main><p id="toast" role="status"></p>'''
