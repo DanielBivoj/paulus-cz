@@ -108,13 +108,13 @@
   },
   {
    "nazev": "Symbolický život",
-   "vzhled": "svice",
-   "tma": "#0C222C",
+   "vzhled": "mozaika",
+   "tma": "#4A1613",
    "barva": "#8A5A1F",
    "podtitul": "Proč některým věcem rozumíme dřív, než je umíme vysvětlit?",
    "uvod": "O symbolech, mýtech a snech.",
-   "obraz": "symb-schody.webp",
-   "alt": "Kamenné schody mezi oblouky pod hvězdným nebem.",
+   "obraz": "symb-mozaika.webp",
+   "alt": "Mozaika. Modrý a oranžový pták u stromu mezi sluncem a měsícem.",
    "popisek": "",
    "zacnete_nadpis": "Kde začít",
    "zacnete": [
@@ -141,9 +141,15 @@
     }
    ],
    "knihy": [],
-   "svet": "oblouky",
-   "akcent": "#D3A166",
-   "plocha": "#0C222C"
+   "svet": "mozaika",
+   "akcent": "#E3BD69",
+   "plocha": "#4A1613",
+   "obrazky": {
+    "sny": [
+     "sny-mesic.webp",
+     "Srpek měsíce nad mořem po západu slunce."
+    ]
+   }
   },
   {
    "nazev": "Vánoce a nový rok",

@@ -41,6 +41,7 @@ def obrd(x,c=''):
 def karta(x):
     if x not in P: return f'<li class="kd plan"><p class="st">{E(PL[x][1])}</p><h3>{E(PL[x][0])}</h3><p class="px">Připravujeme</p></li>'
     d=P[x];o=obrd(x)
+    if not o and x in OBR: o=f'<img src="{U}assets/{OBR[x][0]}" alt="{E(OBR[x][1])}" loading="lazy">'  # obrázek jen pro stránku kolekce
     return f'<li class="kd{" sob" if o else ""}">{f"<div class=ok>{o}</div>" if o else ""}<div><p class="st">{E(druhd(x))}</p><h3>{pris(d,E(d["nazev"]))}</h3><p class="px">{E(d.get("perex") or d.get("misto",""))}</p></div></li>'
 def temata_kol(s): return {t for x in vdile(s) if x in MA['dila'] for t in MA['dila'][x]}
 def spolecna(a,b): return [t for t in MA['temata'] if t in temata_kol(a)&temata_kol(b)]
@@ -55,7 +56,9 @@ def pas(s): return '<nav class="kpas" aria-label="Kolekce"><ul class="w">'+''.jo
 def ostatni(s,uz):
     l=[b for b in PORADI if b is not s and b['nazev'] not in uz]
     return f'<h3 class="kosn">Další kolekce</h3><ul class="kost">'+''.join(f'<li><a href="{soub(b["nazev"])}"><img src="{U}assets/{b.get("obraz_stranky",b["obraz"])}" alt="" class="j-{b.get("svet","")}" loading="lazy"><b>{E(b["nazev"])}</b></a></li>' for b in l)+'</ul>' if l else ''
+OBR={}
 for s in KS['stranky']:
+    OBR=s.get('obrazky',{})
     z=next(x for x in s['zacnete'] if x in P);d=P[z];od=''
     for o in s['oddily']:
         l=[x for x in o['dila'] if x!=z]
