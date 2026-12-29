@@ -463,9 +463,10 @@
    "oddily": [
     {
      "nazev": "Na podložku",
-     "o": "Celá praxe s Kristýnou a potom chvíle v klidu.",
+     "o": "Celá praxe s Kristýnou, výběr podle toho, jak se dnes máte, a chvíle v klidu.",
      "dila": [
       "joga-zklidneni",
+      "vlastni-praxe",
       "savasana"
      ]
     },
@@ -473,7 +474,9 @@
      "nazev": "Co k józe patří",
      "o": "Komu praxe slouží, odkud se vzala a co k ní patří kromě pozic?",
      "dila": [
+      "pozornost",
       "co-je-joga",
+      "nastav-dusi",
       "fitness007-joga"
      ]
     }
