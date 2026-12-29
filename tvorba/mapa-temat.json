@@ -3,206 +3,195 @@
  "okruhy": {
   "smysl": "#9A6B12",
   "svoboda": "#5B7034",
-  "vztahy": "#2F6188",
   "charakter": "#82405E",
+  "vztahy": "#2F6188",
   "telo": "#B0562F"
  },
  "uvod": [
   "Zralost",
+  "Krása",
   "Nesouhlas",
   "Stín",
   "Smysl",
   "Klid"
  ],
  "temata": {
+  "Utrpení": {
+   "okruh": "smysl",
+   "otazka": "Co můžeme udělat pro člověka, který trpí?",
+   "zacnete": "sedm-dni-ticha",
+   "hloub": "proc-hledame-chybu"
+  },
+  "Mýty": {
+   "okruh": "smysl",
+   "otazka": "Proč si staré příběhy vyprávíme dodnes?",
+   "zacnete": "mytologie-pohadky",
+   "hloub": "trickster"
+  },
+  "Vědomí": {
+   "okruh": "smysl",
+   "otazka": "Kdo si v nás všímá toho, co si právě myslíme?",
+   "zacnete": "nisargadatta",
+   "hloub": "astavakra-vyklad"
+  },
   "Smysl": {
    "okruh": "smysl",
-   "x": 33,
-   "y": 24,
    "otazka": "Co dává našemu životu smysl, když se mění to, o co jsme se dosud opírali?",
    "zacnete": "nez-se-voda-promeni-ve-vino",
    "hloub": "kral-rybar"
   },
   "Naděje": {
    "okruh": "smysl",
-   "x": 14,
-   "y": 11,
    "otazka": "O co se můžeme opřít, když nevíme, jak to dopadne?",
    "zacnete": "vanoce-svetlo",
    "hloub": "zeidl"
   },
   "Identita": {
    "okruh": "smysl",
-   "x": 11,
-   "y": 31,
    "otazka": "Kdo jsme, když odložíme role, které hrajeme v práci, doma nebo před ostatními?",
    "zacnete": null,
    "hloub": "progresstalk"
   },
-  "Utrpení": {
-   "okruh": "smysl",
-   "x": 28,
-   "y": 45,
-   "otazka": "Co můžeme udělat pro člověka, který trpí?",
-   "zacnete": "sedm-dni-ticha",
-   "hloub": "proc-hledame-chybu"
-  },
   "Hra": {
    "okruh": "svoboda",
-   "x": 50,
-   "y": 8,
    "otazka": "Kolik místa necháváme tomu, co děláme jen proto, že nás to těší?",
    "zacnete": "jung-a-kameny",
    "hloub": "ve-ctyri-svlekli-saka"
   },
-  "Svoboda": {
-   "okruh": "svoboda",
-   "x": 70,
-   "y": 7,
-   "otazka": "Co potřebujeme sami a co od nás čekají druzí?",
-   "zacnete": "ve-ctyri-svlekli-saka",
-   "hloub": "svoboda-koreny"
-  },
   "Kořeny": {
    "okruh": "svoboda",
-   "x": 88,
-   "y": 16,
    "otazka": "Co nám předali ti, kdo tu žili před námi?",
    "zacnete": "na-co-navazujeme",
    "hloub": "svoboda-koreny"
   },
   "Zralost": {
    "okruh": "svoboda",
-   "x": 59,
-   "y": 26,
    "otazka": "Co v nás potřebuje čas, aby dozrálo?",
    "zacnete": "nez-se-voda-promeni-ve-vino",
    "hloub": "kral-rybar"
   },
-  "Otcové a synové": {
+  "Svoboda": {
    "okruh": "svoboda",
-   "x": 83,
-   "y": 36,
-   "otazka": "Co si neseme od svých otců a co předáme dál?",
-   "zacnete": "dedecek-a-ocean",
-   "hloub": "otec-ktereho-jsme-nedostali"
+   "otazka": "Co potřebujeme sami a co od nás čekají druzí?",
+   "zacnete": "ve-ctyri-svlekli-saka",
+   "hloub": "svoboda-koreny"
   },
   "Samostatnost": {
    "okruh": "svoboda",
-   "x": 88,
-   "y": 48,
    "otazka": "Kdy člověk začne žít svůj vlastní život?",
    "zacnete": "jesterka-v-ohni",
    "hloub": "kdy-zacina-vlastni-zivot"
   },
-  "Blízkost": {
-   "okruh": "vztahy",
-   "x": 46,
-   "y": 53,
-   "otazka": "Jak být druhému opravdu nablízku?",
-   "zacnete": "pozornost",
-   "hloub": null
+  "Otcové a synové": {
+   "okruh": "svoboda",
+   "otazka": "Co si neseme od svých otců a co předáme dál?",
+   "zacnete": "dedecek-a-ocean",
+   "hloub": "otec-ktereho-jsme-nedostali"
+  },
+  "Svědomí": {
+   "okruh": "charakter",
+   "otazka": "Jak se rozhodnout, když žádná možnost není úplně správná?",
+   "zacnete": "zeleny-rytir",
+   "hloub": "ardzuna"
+  },
+  "Síla": {
+   "okruh": "charakter",
+   "otazka": "Kdy je správné postavit se na odpor?",
+   "zacnete": "un-celistvy",
+   "hloub": "co-dela-muz-se-silou"
+  },
+  "Nevědomí": {
+   "okruh": "charakter",
+   "otazka": "Co v nás rozhoduje, aniž o tom víme?",
+   "zacnete": "sny",
+   "hloub": "johnson-nevedomi"
+  },
+  "Stín": {
+   "okruh": "charakter",
+   "otazka": "Co na sobě nechceme vidět?",
+   "zacnete": "dlouhy-vak",
+   "hloub": "anima-animus"
+  },
+  "Odpovědnost": {
+   "okruh": "charakter",
+   "otazka": "Za co odpovídáme my sami a co už není v naší moci?",
+   "zacnete": "ardzuna",
+   "hloub": "proc-hledame-chybu"
+  },
+  "Sebepoznání": {
+   "okruh": "charakter",
+   "otazka": "Jak se sebepoznání projeví v obyčejném životě?",
+   "zacnete": "jung-a-kameny",
+   "hloub": "sebepoznani"
+  },
+  "Odvaha": {
+   "okruh": "charakter",
+   "otazka": "Kdy má smysl jít do něčeho, co nemusí dopadnout dobře?",
+   "zacnete": "zeleny-rytir",
+   "hloub": "jesterka-v-ohni"
   },
   "Naslouchání": {
    "okruh": "vztahy",
-   "x": 35,
-   "y": 67,
    "otazka": "Co se změní, když druhého necháme domluvit?",
    "zacnete": "sedm-dni-ticha",
    "hloub": "un-proc"
   },
   "Nesouhlas": {
    "okruh": "vztahy",
-   "x": 44,
-   "y": 80,
    "otazka": "Kdy ještě hledáme pravdu a kdy už chceme jen vyhrát?",
    "zacnete": "un-proc",
    "hloub": "un-za-nazory"
   },
+  "Blízkost": {
+   "okruh": "vztahy",
+   "otazka": "Jak být druhému opravdu nablízku?",
+   "zacnete": "pozornost",
+   "hloub": null
+  },
+  "Společnost": {
+   "okruh": "vztahy",
+   "otazka": "Co může ve společnosti změnit jeden člověk?",
+   "zacnete": "universum-uzdraveni",
+   "hloub": "milgram"
+  },
   "Poznání": {
    "okruh": "vztahy",
-   "x": 38,
-   "y": 94,
    "otazka": "Co by nás přesvědčilo, že se mýlíme?",
    "zacnete": "un-kdy-nam-prestane",
    "hloub": null
   },
-  "Stín": {
-   "okruh": "charakter",
-   "x": 67,
-   "y": 50,
-   "otazka": "Co na sobě nechceme vidět?",
-   "zacnete": "dlouhy-vak",
-   "hloub": "anima-animus"
-  },
-  "Sebepoznání": {
-   "okruh": "charakter",
-   "x": 61,
-   "y": 65,
-   "otazka": "Jak se sebepoznání projeví v obyčejném životě?",
-   "zacnete": "jung-a-kameny",
-   "hloub": "sebepoznani"
-  },
-  "Síla": {
-   "okruh": "charakter",
-   "x": 91,
-   "y": 61,
-   "otazka": "Kdy je správné postavit se na odpor?",
-   "zacnete": "un-celistvy",
-   "hloub": "co-dela-muz-se-silou"
-  },
-  "Odvaha": {
-   "okruh": "charakter",
-   "x": 91,
-   "y": 75,
-   "otazka": "Kdy má smysl jít do něčeho, co nemusí dopadnout dobře?",
-   "zacnete": "zeleny-rytir",
-   "hloub": "jesterka-v-ohni"
-  },
-  "Svědomí": {
-   "okruh": "charakter",
-   "x": 82,
-   "y": 93,
-   "otazka": "Jak se rozhodnout, když žádná možnost není úplně správná?",
-   "zacnete": "zeleny-rytir",
-   "hloub": "ardzuna"
-  },
-  "Odpovědnost": {
-   "okruh": "charakter",
-   "x": 69,
-   "y": 81,
-   "otazka": "Za co odpovídáme my sami a co už není v naší moci?",
-   "zacnete": "ardzuna",
-   "hloub": "proc-hledame-chybu"
-  },
-  "Krása": {
+  "Meditace": {
    "okruh": "telo",
-   "x": 8,
-   "y": 51,
-   "otazka": "Čeho si všimneme, když na chvíli nikam nespěcháme?",
-   "zacnete": "foto-nadeje",
-   "hloub": "kdy-zacneme-hrat"
+   "otazka": "Co zjistíme, když chvíli jen sedíme a nic neděláme?",
+   "zacnete": "co-je-meditace",
+   "hloub": "universum-deset-minut"
   },
   "Klid": {
    "okruh": "telo",
-   "x": 8,
-   "y": 70,
    "otazka": "Kdy člověku stačí to, co má?",
    "zacnete": "joga-zklidneni",
    "hloub": "foto-pes"
   },
+  "Krása": {
+   "okruh": "telo",
+   "otazka": "Čeho si všimneme, když na chvíli nikam nespěcháme?",
+   "zacnete": "foto-listy",
+   "hloub": "rumi"
+  },
+  "Jóga": {
+   "okruh": "telo",
+   "otazka": "Co z jógy zůstane, když srolujeme podložku?",
+   "zacnete": "co-je-joga",
+   "hloub": "nastav-dusi"
+  },
   "Tělo": {
    "okruh": "telo",
-   "x": 9,
-   "y": 89,
    "otazka": "Jak si uspořádat den a jak ho večer uzavřít?",
    "zacnete": "joga-zklidneni",
    "hloub": "rytmus-dne"
   },
   "Pozornost": {
    "okruh": "telo",
-   "x": 22,
-   "y": 79,
    "otazka": "Kde jsme svou pozorností, když jsme s druhými?",
    "zacnete": "pozornost",
    "hloub": "rytmus-dne"
@@ -266,7 +255,8 @@
   ],
   "zeleny-rytir": [
    "Odvaha",
-   "Svědomí"
+   "Svědomí",
+   "Mýty"
   ],
   "ardzuna": [
    "Svědomí",
@@ -274,7 +264,8 @@
   ],
   "kral-rybar": [
    "Smysl",
-   "Zralost"
+   "Zralost",
+   "Mýty"
   ],
   "nez-se-voda-promeni-ve-vino": [
    "Smysl",
@@ -309,7 +300,8 @@
   ],
   "vanoce-svetlo": [
    "Naděje",
-   "Smysl"
+   "Smysl",
+   "Mýty"
   ],
   "foto-nadeje": [
    "Naděje",
@@ -355,19 +347,301 @@
   ],
   "symbol-spojuje": [
    "Smysl",
-   "Poznání"
+   "Poznání",
+   "Mýty"
   ],
   "ganesa-sloni-hlava": [
    "Odpovědnost",
-   "Samostatnost"
+   "Samostatnost",
+   "Mýty"
   ],
   "miska-ryze": [
    "Svoboda",
-   "Klid"
+   "Klid",
+   "Mýty"
   ],
   "hranice-nebo-zed": [
    "Blízkost",
    "Stín"
+  ],
+  "foto-listy": [
+   "Krása",
+   "Pozornost"
+  ],
+  "foto-mraky": [
+   "Krása",
+   "Klid"
+  ],
+  "foto-heliconie": [
+   "Krása",
+   "Pozornost"
+  ],
+  "foto-praha": [
+   "Krása",
+   "Kořeny"
+  ],
+  "co-je-stin": [
+   "Stín",
+   "Nevědomí"
+  ],
+  "co-je-joga": [
+   "Jóga",
+   "Meditace"
+  ],
+  "co-je-meditace": [
+   "Meditace",
+   "Pozornost"
+  ],
+  "co-je-krija": [
+   "Jóga",
+   "Meditace"
+  ],
+  "vlastni-praxe": [
+   "Jóga",
+   "Klid"
+  ],
+  "otazka-maso": [
+   "Jóga",
+   "Svědomí"
+  ],
+  "nestaci-mit-vsechno": [
+   "Smysl",
+   "Zralost"
+  ],
+  "pachatele-dobra": [
+   "Stín",
+   "Společnost"
+  ],
+  "trickster": [
+   "Mýty",
+   "Stín"
+  ],
+  "jung-ufo": [
+   "Společnost",
+   "Nevědomí"
+  ],
+  "strach-touha-ego": [
+   "Stín",
+   "Jóga"
+  ],
+  "sny": [
+   "Nevědomí",
+   "Mýty"
+  ],
+  "mantra": [
+   "Meditace",
+   "Jóga"
+  ],
+  "parsifal": [
+   "Mýty",
+   "Zralost",
+   "Smysl"
+  ],
+  "milgram": [
+   "Odpovědnost",
+   "Společnost",
+   "Stín"
+  ],
+  "gebser": [
+   "Vědomí",
+   "Společnost"
+  ],
+  "co-je-ajurveda": [
+   "Tělo",
+   "Klid"
+  ],
+  "jung-stin": [
+   "Stín",
+   "Zralost",
+   "Nevědomí"
+  ],
+  "un-spiritualita": [
+   "Poznání",
+   "Nesouhlas",
+   "Vědomí"
+  ],
+  "un-hodny": [
+   "Stín",
+   "Odpovědnost"
+  ],
+  "un-empatie": [
+   "Odpovědnost",
+   "Síla"
+  ],
+  "un-tolerance": [
+   "Nesouhlas",
+   "Společnost"
+  ],
+  "dzjotis-svetlo": [
+   "Vědomí",
+   "Smysl"
+  ],
+  "co-stoji-za-ajurvedou": [
+   "Tělo",
+   "Vědomí"
+  ],
+  "proc-poznavat": [
+   "Smysl",
+   "Sebepoznání"
+  ],
+  "mytologie-pohadky": [
+   "Mýty",
+   "Kořeny"
+  ],
+  "kabir": [
+   "Krása",
+   "Vědomí"
+  ],
+  "devadesat-procent": [
+   "Nevědomí",
+   "Svoboda",
+   "Stín"
+  ],
+  "astavakra-1": [
+   "Vědomí",
+   "Svoboda"
+  ],
+  "astavakra-2": [
+   "Vědomí",
+   "Svoboda"
+  ],
+  "astavakra-3": [
+   "Vědomí",
+   "Svoboda"
+  ],
+  "astavakra-vyklad": [
+   "Vědomí",
+   "Svoboda"
+  ],
+  "kolik-zivotu": [
+   "Smysl",
+   "Vědomí"
+  ],
+  "johnson-nevedomi": [
+   "Nevědomí",
+   "Stín"
+  ],
+  "tantra-synteza": [
+   "Vědomí",
+   "Jóga"
+  ],
+  "durga": [
+   "Mýty",
+   "Síla"
+  ],
+  "kabir-bhakti": [
+   "Vědomí",
+   "Krása"
+  ],
+  "prace-se-stinem-video": [
+   "Stín",
+   "Nevědomí"
+  ],
+  "archetypy-symboly": [
+   "Nevědomí",
+   "Krása",
+   "Mýty"
+  ],
+  "jung-valka": [
+   "Společnost",
+   "Stín"
+  ],
+  "mandukja": [
+   "Vědomí",
+   "Meditace"
+  ],
+  "amritananda": [
+   "Vědomí",
+   "Meditace"
+  ],
+  "rumi": [
+   "Krása",
+   "Vědomí"
+  ],
+  "nisargadatta": [
+   "Vědomí",
+   "Identita"
+  ],
+  "gibran": [
+   "Krása",
+   "Blízkost"
+  ],
+  "klenoty-zivota": [
+   "Vědomí",
+   "Nevědomí"
+  ],
+  "firstclass": [
+   "Smysl",
+   "Tělo"
+  ],
+  "fitness007": [
+   "Tělo",
+   "Klid"
+  ],
+  "integrace-temnoty": [
+   "Stín",
+   "Zralost"
+  ],
+  "universum-uzdraveni": [
+   "Společnost",
+   "Odpovědnost"
+  ],
+  "universum-deset-minut": [
+   "Meditace",
+   "Klid"
+  ],
+  "universum-zmena": [
+   "Společnost",
+   "Odpovědnost"
+  ],
+  "nastav-dusi": [
+   "Jóga",
+   "Blízkost"
+  ],
+  "radiozurnal": [
+   "Jóga",
+   "Meditace"
+  ],
+  "fitness007-joga": [
+   "Jóga",
+   "Tělo"
+  ],
+  "stin-jung": [
+   "Stín",
+   "Odpovědnost"
+  ],
+  "savasana": [
+   "Klid",
+   "Tělo"
+  ],
+  "svet-iluze": [
+   "Vědomí",
+   "Poznání"
+  ],
+  "joga-nidra": [
+   "Klid",
+   "Tělo",
+   "Jóga"
+  ],
+  "prana": [
+   "Jóga",
+   "Pozornost"
+  ],
+  "zraneni-genius": [
+   "Utrpení",
+   "Zralost",
+   "Stín"
+  ],
+  "pribeh-paulus": [
+   "Kořeny",
+   "Smysl"
   ]
+ },
+ "nazvy_okruhu": {
+  "smysl": "Smysl a vědomí",
+  "svoboda": "Svoboda a zralost",
+  "charakter": "Stín a charakter",
+  "vztahy": "Vztahy a společnost",
+  "telo": "Krása, tělo a klid"
  }
 }

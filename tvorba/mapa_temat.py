@@ -16,23 +16,35 @@ def mt_dilo(x):
     d=P[x];return dict(n=d['nazev'],s=druhd(x)+(', připravujeme' if d.get('stav')=='koncept' else ''),p=d.get('perex') or d.get('misto',''),o=obrd(x,1),a=pris(d,E(d['nazev'])),plan=d.get('stav')=='koncept')
 def mt_html(te,di,V,kol,uvod,nad=''):
     """te témata, di dílo a jeho témata, V dílo a jeho údaje, kol seznam kolekcí (nazev, barva, podtitul, soubor, dila)"""
-    OK=MT['okruhy'];W_,H_=1000,800;X={t:(v['x']*W_/100,v['y']*H_/100) for t,v in te.items()}
+    OK=MT['okruhy'];KR=318;L,T_,W_,H_=-550,-490,1100,1030  # témata stojí v kruhu v pořadí z mapa-temat.json, okruhy odděluje mezera
+    sk={o:[t for t in te if te[t]['okruh']==o] for o in OK};sk={o:l for o,l in sk.items() if l};kr=2*math.pi/(len(te)+1.1*len(sk));u=-math.pi/2-(len(next(iter(sk.values())))-1)*kr/2;uh={}
+    for l in sk.values():
+        for t in l: uh[t]=u;u+=kr
+        u+=1.1*kr
+    bd=lambda r,a:(r*math.cos(a),r*math.sin(a));X={t:bd(KR,a) for t,a in uh.items()}
     ma={t:[x for x in di if t in di[x]] for t in te};par={}
     for x,t in di.items():
         for b in t[1:]: par.setdefault(tuple(sorted((t[0],b),key=list(te).index)),[]).append(x)
     kx=lambda l:' '.join(f'k{i}' for i,k in enumerate(kol) if set(k['dila'])&set(l))
-    car=gra=bod=sek='';hustota=len(par)>60
+    car=gra=bod=sek=''
     for i,((a,b),l) in enumerate(par.items()):
-        (x1,y1),(x2,y2)=X[a],X[b];dl=math.hypot(x2-x1,y2-y1)or 1;nx,ny=-(y2-y1)/dl,(x2-x1)/dl
-        ven=((x1+x2)/2-500)*nx+((y1+y2)/2-400)*ny;oh=.13*dl*(1 if ven>=0 else -1);cx,cy=(x1+x2)/2+nx*oh,(y1+y2)/2+ny*oh  # čára se klene ven od středu
-        gra+=f'<linearGradient id="g{i}" gradientUnits="userSpaceOnUse" x1="{x1:.0f}" y1="{y1:.0f}" x2="{x2:.0f}" y2="{y2:.0f}"><stop offset=".15" stop-color="{OK[te[a]["okruh"]]}"/><stop offset=".85" stop-color="{OK[te[b]["okruh"]]}"/></linearGradient>'
-        car+=f'<path{" class=pl" if all(V[x]["plan"] for x in l) else ""} data-i="{i}" data-t="{E0(a)}|{E0(b)}" data-k="{kx(l)}" data-d="{" ".join(l)}" stroke="url(#g{i})" stroke-width="{min(1.5+1.3*(len(l)-1),6):.1f}" d="M{x1:.0f} {y1:.0f}Q{cx:.0f} {cy:.0f} {x2:.0f} {y2:.0f}"/>'
+        (x1,y1),(x2,y2)=X[a],X[b];mx,my=(x1+x2)*.06,(y1+y2)*.06;q=lambda p,c:p+(c-p)*.62  # čára se klene ke středu kruhu
+        gra+=f'<linearGradient id="g{i}" gradientUnits="userSpaceOnUse" x1="{x1:.0f}" y1="{y1:.0f}" x2="{x2+.1:.1f}" y2="{y2+.1:.1f}"><stop offset=".1" stop-color="{OK[te[a]["okruh"]]}"/><stop offset=".9" stop-color="{OK[te[b]["okruh"]]}"/></linearGradient>'
+        car+=f'<path{" class=pl" if all(V[x]["plan"] for x in l) else ""} data-i="{i}" data-t="{E0(a)}|{E0(b)}" data-k="{kx(l)}" data-d="{" ".join(l)}" stroke="url(#g{i})" stroke-width="{min(1.6+2.6*(len(l)-1),11):.1f}" d="M{x1:.1f} {y1:.1f}C{q(x1,mx):.1f} {q(y1,my):.1f} {q(x2,mx):.1f} {q(y2,my):.1f} {x2:.1f} {y2:.1f}"/>'
         if len(l)>1:
-            bod+=f'<button type="button" class="mbo" data-i="{i}" data-jdi="s{i}" style="left:{(x1+2*cx+x2)/4/W_*100:.1f}%;top:{(y1+2*cy+y2)/4/H_*100:.1f}%" aria-label="{E0(a)} a {E0(b)}, společné příspěvky: {len(l)}" hidden>{len(l)}</button>'
+            bod+=f'<button type="button" class="mbo" data-i="{i}" data-jdi="s{i}" aria-label="{E0(a)} a {E0(b)}, společné příspěvky: {len(l)}" hidden>{len(l)}</button>'
             sek+=f'<section data-p="s{i}" data-t="{E0(a)}|{E0(b)}" hidden><h2>{E(a)} a {E(b)}</h2><p class="mot">Co tato dvě témata spojuje.</p>{mt_rady(l,V,3)}{mt_dal([(a,0),(b,0)],"Pokračovat k tématu")}</section>'
-    skv=''.join(f'<g fill="{c}">'+''.join(f'<circle cx="{X[t][0]:.0f}" cy="{X[t][1]:.0f}" r="{88 if hustota else 105}"/>' for t in te if te[t]['okruh']==o)+'</g>' for o,c in OK.items())
-    vel=lambda t:1+(len(ma[t])>2)+(len(ma[t])>3)+(len(ma[t])>5) if not hustota else 1+(len(ma[t])>14)+(len(ma[t])>20)
-    tl=''.join(f'<div class="mo" style="--o:{c}">'+''.join(f'<button type="button" class="mt v{vel(t)}{" vp" if te[t]["x"]>84 else " vl" if te[t]["x"]<13 else ""}" data-t="{E0(t)}" aria-pressed="false" aria-controls="mp" style="left:{te[t]["x"]}%;top:{te[t]["y"]}%">{E(t)}</button>' for t in te if te[t]['okruh']==o)+'</div>' for o,c in OK.items())
+    pas=''
+    for o,l in sk.items():
+        (x1,y1),(x2,y2)=bd(KR,uh[l[0]]-.09),bd(KR,uh[l[-1]]+.09)
+        pas+=f'<path d="M{x1:.1f} {y1:.1f}A{KR} {KR} 0 0 1 {x2:.1f} {y2:.1f}" stroke="{OK[o]}"/>'
+    nej=max(len(l) for l in ma.values())
+    uzl=''.join(f'<circle data-t="{E0(t)}" cx="{x:.1f}" cy="{y:.1f}" r="{6+13*math.sqrt(len(ma[t])/nej):.1f}" fill="{OK[te[t]["okruh"]]}"/>' for t,(x,y) in X.items())
+    def mist(t):
+        a=uh[t];vl=math.cos(a)<-.001;x,y=bd(KR+20,a);g=math.degrees(a)+(180 if vl else 0)
+        return f'{" vl" if vl else ""}" style="left:{(x-L)/W_*100:.2f}%;top:{(y-T_)/H_*100:.2f}%;--u:{g:.1f}deg'
+    tl=''.join(f'<div class="mo" style="--o:{OK[o]}">'+''.join(f'<button type="button" data-t="{E0(t)}" aria-pressed="false" aria-controls="mp" class="mt{" v2" if len(ma[t])>.5*nej else ""}{mist(t)}">{E(t)}</button>' for t in l)+'</div>' for o,l in sk.items())
+    leg=''.join(f'<span><i style="background:{OK[o]}"></i>{E(MT["nazvy_okruhu"][o])}</span>' for o in sk)
     for t,v in te.items():
         l=ma[t];vyd=[x for x in l if V[x]['o']] or l
         z=v.get('zacnete') if v.get('zacnete') in l else vyd[0];zb=[x for x in l if x!=z]
@@ -49,8 +61,8 @@ def mt_html(te,di,V,kol,uvod,nad=''):
     pl='<p class="mpz">Přerušovaná čára vede k tomu, co teprve připravujeme.</p>' if any(v['plan'] for v in V.values()) else ''
     js=json.dumps({x:[V[x]['n'],di[x][0]] for x in di},ensure_ascii=False).replace('</','<\\/')
     ad=json.dumps({'tema-'+tslug(t):t for t in te}|{slug(k['nazev']):f'k{i}' for i,k in enumerate(kol)},ensure_ascii=False)
-    return f'''<main class="mapa2{" husta" if hustota else ""}"><div class="w"><a class="zpet" href="{HLAV()}">← Zpět do Tvorby</a>{nad}<header class="mh"><h1>Mapa témat</h1><p>Vyberte téma, které vás zajímá, a objevujte souvislosti mezi příběhy, eseji, rozhovory, obrazy a praxí. Na mapě je jen výběr, všechno najdete v části <a class="odk" href="{HLAV()}#vse">Celá Tvorba</a>.</p></header>
-<div class="mg"><div class="ml"><div class="mp"><svg viewBox="0 0 {W_} {H_}" aria-hidden="true"><defs><filter id="mr" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="34"/></filter>{gra}</defs><g class="msk" filter="url(#mr)">{skv}</g>{car}</svg>{tl}{bod}</div><div class="mz"><label>Zvýraznit kolekci <select id="mk"><option value="">žádnou</option>{ko}</select></label>{pl}</div></div>
+    return f'''<main class="mapa2"><div class="w"><a class="zpet" href="{HLAV()}">← Zpět do Tvorby</a>{nad}<header class="mh"><h1>Mapa témat</h1><p>Vyberte téma, které vás zajímá, a objevujte souvislosti mezi příběhy, eseji, rozhovory, obrazy a praxí. Úplný seznam i s knihami najdete v části <a class="odk" href="{HLAV()}#vse">Celá Tvorba</a>.</p></header>
+<div class="mg"><div class="ml"><div class="mp"><svg viewBox="{L} {T_} {W_} {H_}" aria-hidden="true"><defs>{gra}</defs><g class="pas">{pas}</g><g class="car">{car}</g><g class="uzl">{uzl}</g></svg>{tl}{bod}</div><p class="mleg">{leg}</p><div class="mz"><label>Zvýraznit kolekci <select id="mk"><option value="">žádnou</option>{ko}</select></label>{pl}</div></div>
 <div class="mpan" id="mp"><div class="mno"><button type="button" id="mzp" hidden>← Všechna témata</button><nav id="mce" aria-label="Vaše cesta po mapě" hidden></nav></div><p id="mod" hidden></p><div aria-live="polite"><section data-p=""><h2>Začněte otázkou</h2><ul class="mq">{uv}</ul></section>{sek}</div></div></div></div></main><script type="application/json" id="mdi">{js}</script><script type="application/json" id="mad">{ad}</script><p id="toast" role="status"></p>'''
 def mt_velka(x,V,n):
     v=V[x];return f'<h3 class="mn">{n}</h3><article class="mv{"" if v["o"] else " bez"}" data-d="{x}">{f"<div>{v[chr(111)]}</div>" if v["o"] else ""}<h4>{v["a"]}</h4><p class="ms">{E(v["s"])}</p>{f"<p>{E(v[chr(112)])}</p>" if v["p"] else ""}</article>'
@@ -68,12 +80,14 @@ def mt_sestav():
     te,di=mt_data();V={x:mt_dilo(x) for x in di}
     kol=[dict(nazev=s['nazev'],barva=s['barva'],podtitul=s['podtitul'],soubor=soub(s['nazev']),dila=vdile(s)) for s in KS['stranky']]
     mt_stranka('mapa-temat.html','mapa-temat/','Mapa témat',mt_html(te,di,V,kol,MT['uvod']))
+    ch=[x for x in P if x not in MT['dila'] and P[x].get('format') not in('obor','zdarma')]
+    if ch: print('Mapa témat, zatím nezařazeno:',', '.join(ch))
     print('Mapa témat:',len(te),'témat',len(di),'děl')
     return te,di
 def mt_zkouska():
     """Jen náhled: hustota s vymyšlenými díly a kolekcemi, nikdy nejde na web."""
     if not NAHLED: return
-    import random;r=random.Random(7);te=MT['temata'];n=list(te);bl={a:sorted((b for b in n if b!=a),key=lambda b:math.hypot(te[a]['x']-te[b]['x'],te[a]['y']-te[b]['y'])) for a in n}
+    import random;r=random.Random(7);te=MT['temata'];n=list(te);bl={a:sorted((b for b in n if b!=a),key=lambda b:abs(n.index(a)-n.index(b))) for a in n}
     ob=[x for x in MT['dila'] if x in P and obrd(x,1)];di={};V={}
     for i in range(240):
         a=r.choice(n);b=r.choice(bl[a][:4]) if r.random()<.93 else r.choice(bl[a]);x=f'zk{i}';di[x]=[a,b];q=r.choice(ob)

@@ -1,5 +1,5 @@
 (function(){var $=function(s,k){return [].slice.call((k||document).querySelectorAll(s))},g=function(i){return document.getElementById(i)},
-m=document.querySelector('.mapa2'),b=$('.mt',m),c=$('.mp path',m),bo=$('.mbo',m),p=$('.mpan section',m),ko=g('mk'),zp=g('mzp'),ce=g('mce'),mod=g('mod'),D=JSON.parse(g('mdi').textContent),A=JSON.parse(g('mad').textContent),R={},ted='',cesta=[];
+m=document.querySelector('.mapa2'),b=$('.mt',m),c=$('.car path',m),uz=$('.uzl circle',m),bo=$('.mbo',m),p=$('.mpan section',m),ko=g('mk'),zp=g('mzp'),ce=g('mce'),mod=g('mod'),D=JSON.parse(g('mdi').textContent),A=JSON.parse(g('mad').textContent),R={},ted='',cesta=[];
 Object.keys(A).forEach(function(k){R[A[k]]=k});
 var klid=matchMedia('(prefers-reduced-motion:reduce)');
 function znac(d){c.forEach(function(x){x.classList.toggle('na',!!d&&x.dataset.d.split(' ').indexOf(d)>-1)})}
@@ -11,13 +11,14 @@ function ukaz(t,o){o=o||{};ted=t;var kol=/^k\d+$/.test(t),spo=/^s\d+$/.test(t),s
  c.forEach(function(x){var q=x.dataset.t.split('|'),z=!!t&&(kol?x.dataset.k.split(' ').indexOf(t)>-1:spo?'s'+x.dataset.i===t:q.indexOf(t)>-1);x.classList.toggle('zap',z);if(z){q.forEach(function(y){s[y]=1});x.parentNode.appendChild(x)}});
  m.classList.toggle('vybr',!!t);
  b.forEach(function(x){var n=x.dataset.t;x.setAttribute('aria-pressed',n===t);x.classList.toggle('sou1',!!s[n])});
- bo.forEach(function(x){var z=c.filter(function(y){return y.dataset.i===x.dataset.i})[0];x.hidden=!z.classList.contains('zap')||kol;x.classList.toggle('on','s'+x.dataset.i===t)});
+ uz.forEach(function(x){x.classList.toggle('sou1',!!s[x.dataset.t]||x.dataset.t===t)});
+ bo.forEach(function(x){var z=c.filter(function(y){return y.dataset.i===x.dataset.i})[0];x.hidden=!z.classList.contains('zap')||kol;if(!x.hidden){var L=z.getTotalLength(),q=z.dataset.t.split('|'),w=z.getPointAtLength(spo?L/2:q[0]===t?L-64:64);x.style.left=(w.x+550)/11+'%';x.style.top=(w.y+490)/10.3+'%'}x.classList.toggle('on','s'+x.dataset.i===t)});
  p.forEach(function(x){x.hidden=x.dataset.p!==t});ko.value=kol?t:'';zp.hidden=!t;
  if(t&&!kol&&!spo&&cesta[cesta.length-1]!==t)cesta.push(t);if(!t)cesta=[];krok();
  var d=o.dilo&&D[o.dilo];mod.hidden=!d;if(d){mod.textContent='Přišli jste ze stránky „'+d[0]+'“.'+(innerWidth>759?' Čára, která k tomu patří, je na mapě silnější.':'')}znac(d?o.dilo:'');
  if(o.klik){if(!spo){try{var h=t?'#'+R[t]:location.pathname+location.search;history.pushState(null,'',h)}catch(e){}}
   if(t&&!kol&&!spo&&window.T&&T.mer)T.mer('mapa_tema',R[t].replace('tema-',''));
-  if(innerWidth<1000){var e=t?g('mp'):m;if(t||innerWidth<760)e.scrollIntoView({behavior:klid.matches?'auto':'smooth',block:'start'})}}}
+  if(innerWidth<1200){var e=t?g('mp'):m;if(t||innerWidth<760)e.scrollIntoView({behavior:klid.matches?'auto':'smooth',block:'start'})}}}
 function jdi(t,z){ukaz(t,{klik:1});if(z){var n=p.filter(function(x){return !x.hidden})[0].querySelector('h2');n.tabIndex=-1;n.focus({preventScroll:true})}}
 b.forEach(function(x){x.addEventListener('click',function(){jdi(x.dataset.t===ted?'':x.dataset.t)})});
 ko.addEventListener('change',function(){jdi(ko.value)});
