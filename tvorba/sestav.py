@@ -204,17 +204,15 @@ def zpet_kol(d):
     # diskrétní návrat z díla do jeho kolekce, vedle Zpět do Tvorby
     k=next((k for k in K['kolekce'] if d['id'] in k['dila']),None);z='index.html' if NAHLED else '../../'
     return f' <a class="zpet zkol" href="{z}#{kid(k)}">Kolekce {E(k["nazev"])}</a>' if k else ''
-def seznam_kolekci():
-    # řádek se všemi kolekcemi hned nahoře, vede na oddíl Kolekce; stav 'koncept' ho ukáže jen v náhledu
-    s=K.get('seznam_kolekci')
-    if not s or (s=='koncept' and not NAHLED): return ''
-    return '<nav class="kols" aria-label="Kolekce"><span>Kolekce</span>'+''.join(f'<a href="#{kid(k)}">{E(k["nazev"])}</a>' for k in K['kolekce'])+'</nav>'
 def kolekce():
+    # obrazové karty, každá vede na stránku své kolekce, výčet děl je až tam
+    L=json.load(open('kolekce-stranky.json',encoding='utf-8'))['stranky'];M={x['nazev']:x for x in L};V=[k['nazev'] for k in K['kolekce']]
+    if NAHLED: V+=[x['nazev'] for x in L if x['nazev'] not in V]
     o=''
-    for k in K['kolekce']:
-        li=''.join(f'<li>{pristup(P[x],"<b>"+E(P[x]["nazev"])+"</b><span>"+", ".join(filter(None,[FO[P[x]["format"]]["jeden"],cas(P[x]) if P[x]["format"]!="foto" else ""]))+"</span>")}</li>' for x in k['dila'] if x in P)
-        o+=f'<section'+f' id="{kid(k)}"'+f'><img src="assets/{k["obraz"]}" alt="{E(k["alt"])}" loading="lazy"><h3>{E(k["nazev"])}</h3><ol>{li}</ol></section>'
-    return o
+    for n in V:
+        k=next((k for k in K['kolekce'] if k['nazev']==n),M.get(n));i=kid(k);u=f'{i}.html' if NAHLED else f'kolekce/{i[8:]}/'
+        o+=f'<a id="{i}" href="{u if n in M else "#"+i}"><img src="assets/{k["obraz"]}" alt="{E(k["alt"])}" loading="lazy"><h3>{E(n)}</h3><p>{E(M.get(n,{}).get("podtitul",""))}</p></a>'
+    return f'<div class="tri{" ctyr" if len(V)%4==0 else ""}">{o}</div>'
 def zacit():
     Z=K['zacit'];li=''.join(f'<li><a href="{P[x]["url"]}"><b>{E(P[x]["nazev"])}</b><span>{E(P[x]["perex"])}</span></a></li>' for x in Z['programy'])
     b=''.join(f'<li><a href="{P[x]["url"]}">{P[x]["nazev"]}</a>'+(f' <a class="pr" href="{P[y]["url"]}">přednáška zdarma</a>' if y else f' <a class="pr" href="{P[x]["url"]}">otevřít stránku</a>')+'</li>' for x,y in Z['obory'])
@@ -269,16 +267,18 @@ def stranka(titul,popis,telo,skript='',up='',cesta='',sdileni='',obr='og-tvorba.
     pata=ram.paticka(up)
     return hl+f'<link rel="icon" type="image/png" href="{up}assets/favicon.png?v=6"><link rel="apple-touch-icon" href="{up}assets/favicon.png?v=6">{GTM}<style>{css}</style></head><body>{lista}{telo}{pata}<script>{skript}</script></body></html>'
 TV='index.html' if NAHLED else WEB
+MAPA_T='mapa-temat.html' if NAHLED else 'mapa-temat/'
 hlavni=f'''<main><div class="w"><div class="uvod">{iniciala.nadpis()}
+<p class="oco">Příběhy, eseje, rozhovory, obrazy a další díla Daniela a Kristýny Paulusových.</p>
 <p class="veta">Ukažte mi <select id="co" aria-label="Formát nebo řada">{co}</select> na téma <select id="tema" aria-label="Téma">{te}</select>, co zabere <select id="cas" aria-label="Čas">{opt("","jakkoli dlouho")}{opt("10","do deseti minut")}{opt("30","do půl hodiny")}{opt("vic","víc než půl hodiny")}</select></p>
-<div class="pod"><input type="search" id="hledat" placeholder="Nebo napište slovo" aria-label="Hledat v Tvorbě"><button class="tl" id="nahoda" type="button">Nechte se překvapit</button><button class="tl" id="moje" type="button" hidden></button>{nejnovejsi()}</div>{seznam_kolekci()}</div>
+<div class="pod"><input type="search" id="hledat" placeholder="Nebo napište slovo" aria-label="Hledat v Tvorbě"><button class="tl" id="nahoda" type="button">Nechte se překvapit</button><button class="tl" id="moje" type="button" hidden></button>{nejnovejsi()}</div></div>
 <div class="stavv" id="vysledek" hidden aria-live="polite"><h2 id="nadpis"></h2><span id="pocet"></span><a id="studium" hidden></a><button type="button" id="zrus">Zpět na celou Tvorbu</button></div>
-{svatky()}<div class="zed" id="zed" data-trojice='{json.dumps(TRO)}' data-souv='{SOUV}' data-kon='{KONC}'>{"" if AKT else '<h2 class="hlz vh" data-v="0">Právě doporučujeme</h2>'+dlazdice(P[HL])}<h2 class="hlz" data-v="2">Nově v Tvorbě</h2>{"".join(dlazdice(P[x]) for x in NOVE)}<h2 class="hlz" data-v="19">Náš výběr</h2>{"".join(dlazdice(P[x]) for x in VYB if x not in NOVE and x!=HL and x not in {a[0] for a in AKT})}<p class="vicv" data-v="59"><button class="tl" type="button">Ukázat celý výběr</button></p><h2 class="hlz" data-v="60">Z archivu</h2>{archiv()}{"".join(dlazdice(d) for d in DILA if d["id"] not in VYB and not any(d["id"] in t for t in TRO))}{skryte()}</div><p class="dalsi"><button class="tl" id="dalsi" type="button" hidden></button></p></div>
-<div id="dal"><section class="kol" id="kolekce"><div class="w"><h2 class="hl">Kolekce</h2><div class="tri">{kolekce()}</div></div></section>
+{svatky()}<div class="zed" id="zed" data-trojice='{json.dumps(TRO)}' data-souv='{SOUV}' data-kon='{KONC}'>{"" if AKT else '<h2 class="hlz vh" data-v="0">Právě doporučujeme</h2>'+dlazdice(P[HL])}<h2 class="hlz" data-v="2">Nově v Tvorbě</h2>{"".join(dlazdice(P[x]) for x in NOVE)}<h2 class="hlz" data-v="19">Náš výběr</h2>{"".join(dlazdice(P[x]) for x in VYB if x not in NOVE and x!=HL and x not in {a[0] for a in AKT})}<p class="vicv" data-v="59"><button class="tl" type="button">Ukázat celý výběr</button></p>{archiv()}{"".join(dlazdice(d) for d in DILA if d["id"] not in VYB and not any(d["id"] in t for t in TRO))}{skryte()}</div><p class="dalsi"><button class="tl" id="dalsi" type="button" hidden></button></p></div>
+<div id="dal"><section class="kol" id="kolekce"><div class="w"><h2 class="hl">Tematické kolekce</h2>{kolekce()}<p class="kmapa"><a class="odk" href="{MAPA_T}">Podívejte se na mapě témat, co s čím souvisí</a></p></div></section>
 <section class="un"><div class="w"><div class="uh"><div><h2>Umění nesouhlasu</h2><p>Myslet samostatně. Mluvit odvážně. Nesouhlasit kultivovaně.</p></div>{VES}</div><div class="ut">{nesouhlas()}</div><p class="uz"><a href="{E0(odkaz(P["un-proc"]))}" data-dale="un-proc">Proč projekt vznikl, video</a><a href="https://www.umeninesouhlasu.cz/">Celý projekt na umeninesouhlasu.cz</a></p></div></section>
 <section class="kni" id="knihovna"><div class="w"><h2 class="hl">Knihovna</h2><p class="lead">Knihy, příběhy a obrazy, ze kterých vycházíme, a co z nich u nás vzniklo.</p>{knihovna()}</div></section>
-<section class="rejstrik w" id="vse"><h2 class="hl">Celý přehled</h2>{rejstrik()}<button class="tl" id="vic" type="button" hidden></button><p class="vse-t">Tady je výběr. Všechny psané texty najdete na stránce <a class="odk" href="https://www.paulus.yoga/blog">Eseje a články</a>.</p></section>
-<section class="zac"><div class="w"><h2>Kde začít</h2><div class="z2">{zacit()}</div></div></section></div></main><p id="toast" role="status"></p>
+<section class="rejstrik w" id="vse"><h2 class="hl">Všechna díla</h2>{rejstrik()}<button class="tl" id="vic" type="button" hidden></button><p class="vse-t">Tady je výběr. Všechny psané texty najdete na stránce <a class="odk" href="https://www.paulus.yoga/blog">Eseje a články</a>.</p></section>
+<section class="zac"><div class="w"><h2>Chcete jít hlouběji?</h2><div class="z2">{zacit()}</div></div></section></div></main><p id="toast" role="status"></p>
 <dialog id="dg" aria-label="Fotografie"><button type="button" class="kriz" id="gk" aria-label="Zavřít"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button><div class="in"><div class="pl"><img id="gi" src="assets/mraky.webp" alt=""></div><div class="ov"><p id="gp"></p><button id="gz" type="button">Předchozí</button><button id="gd" type="button">Další</button><button id="gx" type="button">Zavřít</button></div></div></dialog>
 <dialog id="nh" aria-label="Náhodný výběr"><button type="button" class="kriz" id="nk2" aria-label="Zavřít"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button><div id="nk"></div><div id="ns"></div><div class="ov"><button class="tl p" id="nj" type="button">Vyberte jiné</button><button class="tl" id="nx" type="button">Zavřít</button></div></dialog>'''
 popis='Příběhy v obrazech, eseje, rozhovory, videa a fotografie Daniela a Kristýny Paulusových. O józe, psychologii, mýtech, vztazích a obyčejném životě.'

@@ -96,19 +96,11 @@ mt=f'''<main class="mapa" style="{bar}"><div class="w"><a class="zpet" href="{HL
 <div class="mgr"><div class="mpl"><svg viewBox="0 0 {W_} {H_}" preserveAspectRatio="none" aria-hidden="true">{car}</svg>{tl}</div><div class="mpa" id="mp" aria-live="polite"><section data-p=""><h2>Kde začít</h2><p>Třeba u tématu {" nebo ".join(f"<button type=button data-jdi={chr(34)}{E0(t)}{chr(34)}>{E(t)}</button>" for t in vic)}. Obě témata se objevují ve více kolekcích.</p></section>{pan}</div></div></div></main><p id="toast" role="status"></p>'''
 h=stranka('Mapa témat' if NAHLED else 'Mapa témat, jak spolu díla souvisejí | PAULUS','Jak spolu souvisejí témata, díla a kolekce v Tvorbě.',mt,MER+open('spolecne.js',encoding='utf-8').read()+open('mapa.js',encoding='utf-8').read(),U,'mapa-temat/','Mapa témat · Tvorba').replace('</style></head>',KCSS+'</style></head>',1)
 zapis('mapa-temat.html','mapa-temat/',h)
-# odkazy z hlavní stránky a z děl vedou na stránku kolekce
-for f in ['index.html']+(glob.glob('text-*.html')+glob.glob('video-*.html') if NAHLED else glob.glob('text/*/index.html')+glob.glob('video/*/index.html')):
-    U='' if NAHLED or f=='index.html' else '../../'
+# odkazy z děl vedou na stránku kolekce, karty na hlavní stránce staví sestav.py
+for f in glob.glob('text-*.html')+glob.glob('video-*.html') if NAHLED else glob.glob('text/*/index.html')+glob.glob('video/*/index.html'):
+    U='' if NAHLED else '../../'
     c=h0=open(f,encoding='utf-8').read()
-    for s in KS['stranky']:
-        k=slug(s['nazev']);kh=soub(s['nazev']);c=c.replace(f'{HLAV()}#{k}"',f'{kh}"') if f!='index.html' else c
-        if f=='index.html':
-            c=c.replace(f'<a href="#{k}">',f'<a href="{kh}">').replace(f'<h3>{E(s["nazev"])}</h3><ol>',f'<h3><a href="{kh}">{E(s["nazev"])}</a></h3><ol>')
-            if s['nazev'] not in [q['nazev'] for q in K['kolekce']]:
-                li=''.join(f'<li>{pristup(P[x],"<b>"+E(P[x]["nazev"])+"</b><span>"+E(druhd(x))+"</span>")}</li>' for x in vdile(s) if x in P)
-                c=c.replace('</div></div></section>\n<section class="un">',f'<section id="{k}"><img src="assets/{s["obraz"]}" alt="{E(s["alt"])}" loading="lazy"><h3><a href="{kh}">{E(s["nazev"])}</a></h3><ol>{li}</ol></section></div></div></section>\n<section class="un">',1)
-                c=re.sub(r'(<nav class="kols".*?)</nav>',lambda m:m[1]+f'<a href="{kh}">{E(s["nazev"])}</a></nav>',c,count=1,flags=re.S)
-    if f=='index.html': c=c.replace('<section class="kol" id="kolekce"><div class="w"><h2 class="hl">Kolekce</h2>','<section class="kol" id="kolekce"><div class="w"><h2 class="hl">Kolekce</h2><p style="margin:-14px 0 34px"><a class="odk" href="'+MAPA()+'">Mapa témat</a></p>',1)
+    for s in KS['stranky']: c=c.replace(f'{HLAV()}#{slug(s["nazev"])}"',f'{soub(s["nazev"])}"')
     if c!=h0: open(f,'w',encoding='utf-8').write(c)
 print('Stránky kolekcí:',', '.join(s['nazev'] for s in KS['stranky'])+', mapa témat',len(MA['temata']),'témat',len(MA['dila']),'děl')
 # nová mapa témat (mapa_temat.py), do schválení jen v náhledu; na webu platí mapa nahoře

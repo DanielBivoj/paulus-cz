@@ -2,6 +2,7 @@
 W='https://www.paulus.yoga/'
 KON=[('Ajurvédská konzultace','aju'),('Astrologická konzultace','jyotish'),('Integrální konzultace','integralni-diagnostika'),('Osobní vedení','veda')]
 PRO=[('Jóga &amp; integrace','joga-integrace'),('Psyché &amp; duše','psyche-duse'),('Ásána &amp; praxe','asana-praxe'),('Život &amp; zdraví','zivot-zdravi')]
+TVO=[('Tematické kolekce','#kolekce'),('Mapa témat','mapa-temat/'),('Knihovna','knihovna/'),('Všechna díla','#vse'),('Vaše otázky','vase-otazky/')]
 CSS='''
 .pd,.pd *,.pp,.pp *{box-sizing:border-box}.pd{background:#FAF9F6;border-bottom:1px solid #E8E4DC;font:600 16px/25.6px 'Source Sans 3','Source Sans Pro',sans-serif;color:#081E27;position:relative;z-index:20}.pd a{color:inherit;text-decoration:none}.pd-o{max-width:1200px;margin:auto;padding:16px 20px;display:flex;align-items:center;justify-content:space-between}.pd-l img{width:140px;height:23.9px;display:block}
 .pd .pd-w{display:flex;align-items:center;gap:16px;letter-spacing:1.12px;white-space:nowrap;height:38.9px}.pd-w a:hover,.pd .pd-r:hover>a,.pd [aria-current]{color:#B7844E}.pd-r{position:relative;display:flex;align-items:center;gap:4px}.pd-v{width:12px;height:6px;fill:none;stroke:currentColor;stroke-width:1.5;transition:transform .15s}.pd-r:hover .pd-v,.pd-r:focus-within .pd-v{transform:rotate(180deg)}.pd-p{display:none;position:absolute;left:-14px;top:100%;padding-top:8px;z-index:2}.pd-r:hover .pd-p,.pd-r:focus-within .pd-p{display:block}.pd-p div{width:240px;background:#FAF9F6;border:1px solid rgba(8,30,39,.12);border-radius:8px;box-shadow:0 8px 16px rgba(26,38,45,.1);padding:6px}.pd-p a{display:block;padding:9px 12px;border-radius:6px}
@@ -14,14 +15,17 @@ CSS='''
 '''
 V='<svg class="pd-v" viewBox="0 0 12 6" aria-hidden="true"><path d="M1 .8 6 5.200 11 .8"/></svg>'
 def hlavicka(tvorba,up='',aktivni=True):
-    a=lambda t,u,c='':f'<a href="{W}{u}"{c}>{t}</a>'
+    a=lambda t,u,c='':f'<a href="{u if ":" in u else W+u}"{c}>{t}</a>'
     tv=f'<a href="{tvorba}"{" aria-current=page" if aktivni else ""}>Tvorba</a>'
     r=lambda t,u,x:f'<div class="pd-r">{a(t,u)}{V}<div class="pd-p"><div>{"".join(a(*k) for k in x)}</div></div></div>'
     m=lambda t,u,x:f'<details><summary aria-label="Podmenu">{V}</summary>{"".join(a(*k,' class="pd-s"') for k in x)}</details>'
-    stred=a('STUDIO','jogaonline')+a('ZDARMA','zdarma')+a('Dialog','umeni-nesouhlasu')+tv+a('O nás','onas')
-    sir=a('1:1','veda')+r('KONZULTACE','konzultace',KON)+r('PROGRAMY','kurzy',PRO)+stred+a('Přihlásit se','account/sessions/new',' class="pd-b"')
+    tx=[(t,'https://cz.paulus.yoga/tvorba/'+u) for t,u in TVO]
+    tvs=f'<div class="pd-r">{tv}{V}<div class="pd-p"><div>{"".join(a(*k) for k in tx)}</div></div></div>'
+    tvm=f'<div class="pd-q">{tv}{m("","",tx)}</div>'
+    stred=lambda t:a('STUDIO','jogaonline')+a('ZDARMA','zdarma')+a('Dialog','umeni-nesouhlasu')+t+a('O nás','onas')
+    sir=a('1:1','veda')+r('KONZULTACE','konzultace',KON)+r('PROGRAMY','kurzy',PRO)+stred(tvs)+a('Přihlásit se','account/sessions/new',' class="pd-b"')
     mm=lambda t,u,x:f'<div class="pd-q">{a(t,u)}{m(t,u,x)}</div>'
-    mob=a('1:1','veda')+mm('KONZULTACE','konzultace',KON)+mm('PROGRAMY','kurzy',PRO)+stred+a('Přihlásit se','account/sessions/new',' class="pd-k"')
+    mob=a('1:1','veda')+mm('KONZULTACE','konzultace',KON)+mm('PROGRAMY','kurzy',PRO)+stred(tvm)+a('Přihlásit se','account/sessions/new',' class="pd-k"')
     ik='<svg class="pd-io" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M5 12h17M2 19h20"/></svg><svg class="pd-ix" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20"/></svg>'
     return f'<header class="pd"><div class="pd-o"><a class="pd-l" href="{W}"><img src="{up}assets/logo-tmave.png" alt="PAULUS"></a><nav class="pd-w" aria-label="Hlavní menu">{sir}</nav><details class="pd-m"><summary aria-label="Menu">{ik}</summary><nav aria-label="Hlavní menu">{mob}</nav></details></div></header>'
 def zpet(u): return f'<a class="pz" href="{u}">← Tvorba</a>'
