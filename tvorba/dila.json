@@ -217,6 +217,20 @@
  ],
  "kolekce": [
   {
+   "nazev": "Symbolický život",
+   "obraz": "symb-schody.webp",
+   "alt": "Kamenné schody mezi oblouky pod hvězdným nebem.",
+   "dila": [
+    "symbol-spojuje",
+    "ganesa-sloni-hlava",
+    "miska-ryze",
+    "hranice-nebo-zed",
+    "sny",
+    "archetypy-symboly",
+    "mytologie-pohadky"
+   ]
+  },
+  {
    "nazev": "Vánoce a nový rok",
    "obraz": "runge.webp",
    "alt": "Odpočinek na útěku do Egypta, svítání nad krajinou, Philipp Otto Runge",
@@ -278,6 +292,139 @@
   }
  ],
  "dila": [
+  {
+   "id": "symbol-spojuje",
+   "nazev": "Symbol spojuje, ďábel rozděluje",
+   "format": "esej",
+   "autor": "daniel",
+   "datum": "2026-12-29",
+   "temata": [
+    "myty",
+    "smysl"
+   ],
+   "minut": 4,
+   "perex": "Dokážeme vysvětlit nejmenší detail, a přitom nám uniká celek.",
+   "pilir": "psyche",
+   "text": [
+    "Když jedete autem a před vámi někdo zabrzdí, nepočítáte, jak velkým tlakem máte sešlápnout pedál. Vidíte, že je to blízko, a brzdíte. Stejně poznáte, že je něco pěkné nebo že vás něco bolí. Když se díváte na barvu, vidíte barvu, a její frekvence vás přitom vůbec nenapadne.",
+    "Věci kolem sebe nejdřív vnímáme jako blízké nebo daleké, krásné nebo bolestivé. Něco pro nás znamenají ještě dřív, než je změříme, a proto říkám, že žijeme symbolický život. Matematiku beru jako jazyk, kterým své prožitky vysvětlujeme, abychom o nich mohli s druhými mluvit a rozuměli si. Nejdřív ale něco prožíváme a čísla přicházejí až potom.",
+    "Některé věci se číslem ani přesnou definicí popsat nedají, a proto se o nich mluví v symbolech. Dopravní značka má jeden význam, a když ho znáte, víte o ní všechno podstatné. Symbol tak přesné hranice nemá. Drží pohromadě víc významů a člověk mu může rozumět, i když mu ho nikdo nevyložil. Pro někoho je takovým symbolem Ganéša, indický bůh se sloní hlavou a velkým břichem. Něco z něj můžeme pochopit, i když jsme vyrostli v úplně jiné kultuře.",
+    "Podobně s námi mluví i naše nevědomí, třeba ve snech. Odpověď nám nedá v číslech. Dá nám ji v symbolech a my si je potom musíme přeložit.",
+    "Řecké slovo symbolon označovalo mimo jiné předmět rozlomený na dvě části. Dva lidé si každý jednu nechali, a když je později přiložili k sobě, poznali, že k sobě patří. Slovo pochází ze slovesa, které znamená dávat dohromady. I slovo ďábel je z řečtiny. Diabolos se tam říkalo hlavně pomlouvači nebo žalobci a sloveso, ze kterého to slovo vzniklo, mohlo znamenat i znesvářit lidi mezi sebou. Symbol pro mě spojuje a ďábel rozděluje.",
+    "Rozdělovat umí i naše analytická mysl. Chceme něčemu porozumět, a tak to rozebereme na menší a menší kousky. Bez toho by nebyla věda ani medicína. Problém nastává ve chvíli, kdy přestaneme vidět, jak část, kterou jsme poznali, souvisí s celkem. Můžu takhle rozebrat stůl, u kterého sedím, až na poslední atom. Můžu ho zkoumat celý život a změřit na něm nejmenší detail, jenže se přitom tak vzdálím životu, že už nevnímám celek. Dívám se na kousky tak malé, že pro život přestaly dávat smysl. To je pro mě ten ďábel, který mě od života odvedl.",
+    "V medicíně se to může stát také. Lékař se musí specializovat na malou část těla a může dopodrobna vědět, jak srdce pracuje, a přestat přitom vnímat, k čemu ho jeho pacient vlastně má.",
+    "Něco podobného se podle mě děje celé společnosti. Umíme vysvětlit nejmenší detaily světa kolem sebe, a přitom nerozumíme člověku, nevíme, kam patříme a jakých hodnot si máme vážit. Můžu si něco přesně spočítat, být si jistý, že to dělám správně, a nevidět, že tím obrovsky škodím. Další a další informace mi v tom nepomůžou.",
+    "V Bibli se Jákobovi zdá o žebříku, který stojí na zemi a sahá až do nebe. Pro mě ten žebřík ukazuje, jak získat nadhled. Nechci se přitom vzdalovat životu. Chci vystoupit výš a vidět víc souvislostí najednou."
+   ],
+   "cteni": [
+    "Genesis 28,10 až 22, Jákobův sen o žebříku.",
+    "C. G. Jung, The Symbolic Life, seminární přednáška z roku 1939, Collected Works, svazek 18. Jung v ní mluví o tom, že člověk symbolický život potřebuje."
+   ],
+   "pod": [
+    "Spojení symbolický život používal už C. G. Jung, tady ho používám po svém. Když ďábla spojuji s rozdělováním a s tím, že ztrácíme ze zřetele celek, je to můj vlastní výklad. Ve slovnících řeckého jazyka najdete u slova diabolos hlavně význam pomlouvač nebo žalobce."
+   ],
+   "obraz": "symbol-spojuje.webp",
+   "alt": "Dva zlatí ptáci proti sobě na tmavé desce, kterou rozděluje prasklina.",
+   "slova": "symbol symbolon ďábel diabolos symbolický život jung analýza celek detail nevědomí sen jákobův žebřík matematika věda medicína kvalita"
+  },
+  {
+   "id": "ganesa-sloni-hlava",
+   "nazev": "Proč má Ganéša sloní hlavu?",
+   "format": "esej",
+   "autor": "daniel",
+   "datum": "2026-12-29",
+   "temata": [
+    "myty",
+    "tradice",
+    "odpovednost"
+   ],
+   "minut": 3,
+   "perex": "Příběh o chlapci, který hlídal dveře a přesně plnil, co mu řekli.",
+   "pilir": "joga",
+   "text": [
+    "Bohyně Párvatí chce mít chvíli klid. Její muž, bůh Šiva, tisíce let někde medituje a doma skoro není, takže všechno zůstává na ní. Pořád po ní někdo něco chce, i když se jde vykoupat. Jednou tedy vezme pastu, kterou se myje, vymodeluje z ní malého chlapce a vdechne mu život. Postaví ho ke dveřím a řekne mu, ať nikoho nepouští dovnitř.",
+    "Zrovna v tu chvíli se vrací Šiva. Na něco přišel a chce to své ženě povědět. Ve dveřích jeho vlastního domu ale stojí cizí chlapec a nepustí ho dál. Začnou se dohadovat, Šivovi dojde trpělivost, dají se do boje a Šiva chlapci usekne hlavu. Potom vejde dovnitř a rozčiluje se, že se musel do vlastního domu probojovat.",
+    "Párvatí je zoufalá. Řekne mu, že zabil jejich syna, a chce, aby ho vrátil k životu. Původní hlavu už mu Šiva vrátit nemůže, a tak pošle své společníky, aby našli někoho, kdo už umírá. Najdou slona a požádají ho, jestli si jeho hlavu mohou vzít. Šiva ji chlapci nasadí a vdechne mu život. Tak se z chlapce stane Ganéša a práh hlídá dál.",
+    "Ten příběh má víc významů. Mě na něm zajímá, že chlapec slepě plní příkaz a nebere v úvahu, že před ním stojí otec, který tu bydlí. Aby stál u dveří a dodržoval pravidla, vlastní hlavu nepotřebuje. Podle mě o ni v příběhu přijde právě proto.",
+    "Dokud pravidla fungují, je pohodlné se jimi řídit a nepřemýšlet o nich. Dříve nebo později se ale každý z nás dostane do situace, ve které mu žádné pravidlo, zákon ani zvyk nepomůže. Musí zapojit vlastní úsudek a převzít odpovědnost za své rozhodnutí. Stejně je na tom rytíř Gawain ve středověkém příběhu o Zeleném rytíři, když mu rytířská pravidla neporadí, co má udělat.",
+    "Slon je v Indii symbolem moudrosti a říká se o něm, že nikdy nic nezapomene. Ganéšovi zůstalo lidské tělo, ale už není dítětem, které poslouchá rozkazy. Vidí celek a rozhoduje se sám. Pořád hlídá práh a dokáže i druhým včas ukázat, kdy mohou vstoupit a kdy ne."
+   ],
+   "pod": [
+    "Příběh má víc podob a tady ho vyprávím po svém a zkráceně. K mému vyprávění patří i to, že slon umírá a společníci ho o hlavu požádají. Jedna z písemných verzí je v Šivapuráně, v části Rudrasamhitá, Kumárakhanda, kapitoly 13 až 18. O žádné prosbě se tam nemluví, Šiva posílá bohy na sever pro hlavu první bytosti, kterou potkají, a tou je slon s jedním klem. Výklad chlapcovy poslušnosti a sloní hlavy je můj."
+   ],
+   "obraz": "ganesa-sloni-hlava.webp",
+   "alt": "Oko slona zblízka, tmavá vrásčitá kůže se zlatým světlem.",
+   "slova": "gawain zelený rytíř ganéša ganesh ganeša slon šiva párvatí šakti práh dveře pravidla příkaz úsudek poslušnost mýtus indie hinduismus"
+  },
+  {
+   "id": "miska-ryze",
+   "nazev": "Miska rýže",
+   "format": "vizual",
+   "autor": "daniel",
+   "datum": "2026-12-29",
+   "temata": [
+    "myty",
+    "tradice"
+   ],
+   "minut": 2,
+   "perex": "Bůh bohatství pozval na večeři hosta, kterého nešlo nasytit.",
+   "text": [
+    "Kubera je v indických příbězích bůh bohatství. Jednou pozval na hostinu Ganéšu, syna boha Šivy. Ganéša má sloní hlavu a velké břicho.",
+    "Ganéša přišel a snědl celou večeři. Potom snědl všechno, co bylo v kuchyni. Když už nebylo co podávat, pustil se do nábytku a do Kuberových pokladů.",
+    "„Už dost,“ prosil Kubera, „už ne.“ Ganéša mu řekl: „Otec mi dává jen misku rýže. Myslel sis, že je to málo, a chtěl sis mě koupit jídlem. Já ale můžu sníst a strávit úplně všechno, i tebe se vším, co máš. A stejně dobře mi stačí miska rýže.“",
+    "Na obrazech mívá Ganéša kolem sebe spoustu jídla a vedle něj sedí malá myš. Ta myš pro mě představuje naše smysly. Jídlo má na dosah, ale nejí, dokud jí to Ganéša nedovolí.",
+    "Ve velkém břiše vidím schopnost strávit všechno, co nám život přinese, dobré i špatné. Ganéša si může dopřát hostinu a může mu stačit miska rýže. O tom, kolik potřebuje, nerozhodují jeho smysly, ale on sám."
+   ],
+   "obrazovky": [
+    {
+     "obraz": "symb-poklad.webp",
+     "alt": "Hromada zlatých mincí v paprsku světla.",
+     "popis": "Obraz z lekcí Daniela Pauluse."
+    },
+    null,
+    {
+     "obraz": "symb-trun.webp",
+     "alt": "Ganéša sedí na trůnu.",
+     "popis": "Obraz z lekcí Daniela Pauluse."
+    },
+    null,
+    {
+     "obraz": "symb-zare.webp",
+     "alt": "Ganéša ve zlaté záři.",
+     "popis": "Obraz z lekcí Daniela Pauluse."
+    }
+   ],
+   "pod": [
+    "Příběh o Kuberově hostině se předává vyprávěním a má víc podob. Tady ho vyprávím po svém. Výklad myši a velkého břicha patří k tomu, jak Ganéšovi rozumím."
+   ],
+   "obraz": "miska-ryze.webp",
+   "alt": "Hromada zlatých mincí v paprsku světla.",
+   "slova": "ganéša ganesh kubera hostina bohatství dostatek míra rýže myš smysly břicho příběh mýtus indie"
+  },
+  {
+   "id": "hranice-nebo-zed",
+   "nazev": "Hranice, nebo zeď?",
+   "format": "zapisek",
+   "vzhled": "snimek",
+   "autor": "daniel",
+   "datum": "2026-12-29",
+   "temata": [
+    "vztahy",
+    "stin"
+   ],
+   "minut": 1,
+   "perex": "Co si hlídáte za prahem, kam nesmí nikdo přijít?",
+   "text": [
+    "Každý člověk má něco, co si chrání a k čemu nechce nikoho pustit, protože je to pro něj citlivé. Hranice ale má být průstupná a má v ní být i nějaká otevřenost. Když ji zabetonuji tak, že přes ni neprojde nový člověk, nová myšlenka ani jiný pohled na věc, je z ní zeď.",
+    "V indickém příběhu o bohu Ganéšovi hlídá chlapec dveře tak důsledně, že domů nepustí ani vlastního otce. Podobně někdy hlídáme něco i sami před sebou a ani si to nepřipustíme.",
+    "Nemusím o všem mluvit s druhými lidmi. Je ale rozdíl mezi tím, co nechci nikomu říct, a tím, co si nedokážu přiznat ani sám před sebou. Dveře k tomu, co si nepřiznávám, má smysl aspoň pootevřít a podívat se, co za nimi je.",
+    "Nemusí tam být schovaná jen bolest. Může tam být i nějaká moje schopnost, kterou jsem si dosud nedovolil projevit."
+   ],
+   "popis": "Obraz z lekcí Daniela Pauluse.",
+   "obraz": "hranice-nebo-zed.webp",
+   "alt": "Zahradní cesta vede k otevřené bílé brance, kolem kvetou květiny.",
+   "slova": "hranice zeď práh bolest schopnost otevřenost vztah ochrana ganéša"
+  },
   {
    "id": "proc-hledame-chybu",
    "nazev": "Proč hledáme chybu v tom, kdo trpí",
@@ -3092,7 +3239,7 @@
  },
  "navazuje": {
   "kral-rybar": "parsifal",
-  "zeleny-rytir": "co-je-stin",
+  "zeleny-rytir": "ganesa-sloni-hlava",
   "ardzuna": "co-je-joga",
   "co-je-stin": "dlouhy-vak",
   "co-je-joga": "vlastni-praxe",
@@ -3155,6 +3302,9 @@
   "jesterka-v-ohni": "kdy-neuposlechnout",
   "kdy-neuposlechnout": "kdy-zacina-vlastni-zivot",
   "otec-ktereho-jsme-nedostali": "dedecek-a-ocean",
+  "symbol-spojuje": "sny",
+  "ganesa-sloni-hlava": "zeleny-rytir",
+  "miska-ryze": "ganesa-sloni-hlava",
   "co-dela-muz-se-silou": "zeleny-rytir"
  },
  "seznam_kolekci": true

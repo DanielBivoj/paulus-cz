@@ -65,6 +65,42 @@
    "tma": "#120B07"
   },
   {
+   "nazev": "Symbolický život",
+   "vzhled": "svice",
+   "tma": "#0B1626",
+   "barva": "#8A5A1F",
+   "podtitul": "Proč některým věcem rozumíme dřív, než je umíme vysvětlit?",
+   "uvod": "O symbolech, mýtech a snech.",
+   "obraz": "symb-schody.webp",
+   "alt": "Kamenné schody mezi oblouky pod hvězdným nebem.",
+   "popisek": "",
+   "zacnete_nadpis": "Kde začít",
+   "zacnete": [
+    "symbol-spojuje"
+   ],
+   "oddily": [
+    {
+     "nazev": "Co nám vyprávějí příběhy",
+     "o": "Co nám může říct bůh se sloní hlavou?",
+     "dila": [
+      "ganesa-sloni-hlava",
+      "miska-ryze",
+      "hranice-nebo-zed"
+     ]
+    },
+    {
+     "nazev": "Sny, mýty a archetypy",
+     "o": "Proč k nám nevědomí mluví v obrazech?",
+     "dila": [
+      "sny",
+      "archetypy-symboly",
+      "mytologie-pohadky"
+     ]
+    }
+   ],
+   "knihy": []
+  },
+  {
    "nazev": "Vánoce a nový rok",
    "vzhled": "strom",
    "barva": "#2F6B57",
