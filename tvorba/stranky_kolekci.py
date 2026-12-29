@@ -111,3 +111,7 @@ for f in ['index.html']+(glob.glob('text-*.html')+glob.glob('video-*.html') if N
     if f=='index.html': c=c.replace('<section class="kol" id="kolekce"><div class="w"><h2 class="hl">Kolekce</h2>','<section class="kol" id="kolekce"><div class="w"><h2 class="hl">Kolekce</h2><p style="margin:-14px 0 34px"><a class="odk" href="'+MAPA()+'">Mapa témat</a></p>',1)
     if c!=h0: open(f,'w',encoding='utf-8').write(c)
 print('Stránky kolekcí:',', '.join(s['nazev'] for s in KS['stranky'])+', mapa témat',len(MA['temata']),'témat',len(MA['dila']),'děl')
+# nová mapa témat (mapa_temat.py), do schválení jen v náhledu; na webu platí mapa nahoře
+if os.path.exists('mapa-temat.json') and (NAHLED or json.load(open('mapa-temat.json',encoding='utf-8')).get('stav')!='koncept'):
+    U='' if NAHLED else '../'
+    exec(compile(open('mapa_temat.py',encoding='utf-8').read(),'mapa_temat.py','exec'))

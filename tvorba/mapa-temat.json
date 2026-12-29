@@ -1,0 +1,299 @@
+{
+ "stav": "schvaleno",
+ "okruhy": {
+  "smysl": "#9A6B12",
+  "svoboda": "#5B7034",
+  "vztahy": "#2F6188",
+  "charakter": "#82405E",
+  "telo": "#B0562F"
+ },
+ "uvod": [
+  "Zralost",
+  "Nesouhlas",
+  "Stín",
+  "Smysl",
+  "Klid"
+ ],
+ "temata": {
+  "Smysl": {
+   "okruh": "smysl",
+   "x": 33,
+   "y": 24,
+   "otazka": "Co dává našemu životu smysl, když se mění to, o co jsme se dosud opírali?",
+   "zacnete": "nez-se-voda-promeni-ve-vino",
+   "hloub": "kral-rybar"
+  },
+  "Naděje": {
+   "okruh": "smysl",
+   "x": 14,
+   "y": 11,
+   "otazka": "O co se můžeme opřít, když nevíme, jak to dopadne?",
+   "zacnete": "vanoce-svetlo",
+   "hloub": "zeidl"
+  },
+  "Identita": {
+   "okruh": "smysl",
+   "x": 11,
+   "y": 31,
+   "otazka": "Kdo jsme, když odložíme role, které hrajeme v práci, doma nebo před ostatními?",
+   "zacnete": null,
+   "hloub": "progresstalk"
+  },
+  "Svoboda": {
+   "okruh": "svoboda",
+   "x": 70,
+   "y": 7,
+   "otazka": "Co potřebujeme sami a co od nás čekají druzí?",
+   "zacnete": null,
+   "hloub": "svoboda-koreny"
+  },
+  "Kořeny": {
+   "okruh": "svoboda",
+   "x": 88,
+   "y": 16,
+   "otazka": "Co nám předali ti, kdo tu žili před námi?",
+   "zacnete": "na-co-navazujeme",
+   "hloub": "svoboda-koreny"
+  },
+  "Zralost": {
+   "okruh": "svoboda",
+   "x": 59,
+   "y": 26,
+   "otazka": "Co v nás potřebuje čas, aby dozrálo?",
+   "zacnete": "nez-se-voda-promeni-ve-vino",
+   "hloub": "kral-rybar"
+  },
+  "Otcové a synové": {
+   "okruh": "svoboda",
+   "x": 83,
+   "y": 36,
+   "otazka": "Co si neseme od svých otců a co předáme dál?",
+   "zacnete": null,
+   "hloub": null
+  },
+  "Samostatnost": {
+   "okruh": "svoboda",
+   "x": 88,
+   "y": 48,
+   "otazka": "Kdy člověk začne žít svůj vlastní život?",
+   "zacnete": null,
+   "hloub": "kdy-zacina-vlastni-zivot"
+  },
+  "Blízkost": {
+   "okruh": "vztahy",
+   "x": 46,
+   "y": 53,
+   "otazka": "Jak být druhému opravdu nablízku?",
+   "zacnete": "pozornost",
+   "hloub": null
+  },
+  "Naslouchání": {
+   "okruh": "vztahy",
+   "x": 35,
+   "y": 67,
+   "otazka": "Co se změní, když druhého necháme domluvit?",
+   "zacnete": null,
+   "hloub": "un-proc"
+  },
+  "Nesouhlas": {
+   "okruh": "vztahy",
+   "x": 44,
+   "y": 80,
+   "otazka": "Kdy ještě hledáme pravdu a kdy už chceme jen vyhrát?",
+   "zacnete": "un-proc",
+   "hloub": "un-za-nazory"
+  },
+  "Poznání": {
+   "okruh": "vztahy",
+   "x": 38,
+   "y": 94,
+   "otazka": "Co by nás přesvědčilo, že se mýlíme?",
+   "zacnete": "un-kdy-nam-prestane",
+   "hloub": null
+  },
+  "Stín": {
+   "okruh": "charakter",
+   "x": 67,
+   "y": 50,
+   "otazka": "Co na sobě nechceme vidět?",
+   "zacnete": "dlouhy-vak",
+   "hloub": "anima-animus"
+  },
+  "Sebepoznání": {
+   "okruh": "charakter",
+   "x": 61,
+   "y": 65,
+   "otazka": "Jak se sebepoznání projeví v obyčejném životě?",
+   "zacnete": null,
+   "hloub": "sebepoznani"
+  },
+  "Síla": {
+   "okruh": "charakter",
+   "x": 91,
+   "y": 61,
+   "otazka": "Kdy je správné postavit se na odpor?",
+   "zacnete": "un-celistvy",
+   "hloub": null
+  },
+  "Odvaha": {
+   "okruh": "charakter",
+   "x": 91,
+   "y": 75,
+   "otazka": "Kdy má smysl jít do něčeho, co nemusí dopadnout dobře?",
+   "zacnete": "zeleny-rytir",
+   "hloub": null
+  },
+  "Svědomí": {
+   "okruh": "charakter",
+   "x": 82,
+   "y": 93,
+   "otazka": "Jak se rozhodnout, když žádná možnost není úplně správná?",
+   "zacnete": "zeleny-rytir",
+   "hloub": "ardzuna"
+  },
+  "Odpovědnost": {
+   "okruh": "charakter",
+   "x": 69,
+   "y": 81,
+   "otazka": "Za co odpovídáme my sami a co už není v naší moci?",
+   "zacnete": "ardzuna",
+   "hloub": null
+  },
+  "Krása": {
+   "okruh": "telo",
+   "x": 8,
+   "y": 51,
+   "otazka": "Čeho si všimneme, když na chvíli nikam nespěcháme?",
+   "zacnete": "foto-nadeje",
+   "hloub": null
+  },
+  "Klid": {
+   "okruh": "telo",
+   "x": 8,
+   "y": 70,
+   "otazka": "Kdy člověku stačí to, co má?",
+   "zacnete": "joga-zklidneni",
+   "hloub": "foto-pes"
+  },
+  "Tělo": {
+   "okruh": "telo",
+   "x": 9,
+   "y": 89,
+   "otazka": "Jak si uspořádat den a jak ho večer uzavřít?",
+   "zacnete": "joga-zklidneni",
+   "hloub": "rytmus-dne"
+  },
+  "Pozornost": {
+   "okruh": "telo",
+   "x": 22,
+   "y": 79,
+   "otazka": "Kde jsme svou pozorností, když jsme s druhými?",
+   "zacnete": "pozornost",
+   "hloub": "rytmus-dne"
+  }
+ },
+ "dila": {
+  "zeidl": [
+   "Blízkost",
+   "Naděje"
+  ],
+  "progresstalk": [
+   "Identita",
+   "Sebepoznání"
+  ],
+  "kdy-zacina-vlastni-zivot": [
+   "Samostatnost",
+   "Otcové a synové",
+   "Zralost"
+  ],
+  "zeleny-rytir": [
+   "Odvaha",
+   "Svědomí"
+  ],
+  "ardzuna": [
+   "Svědomí",
+   "Odpovědnost"
+  ],
+  "kral-rybar": [
+   "Smysl",
+   "Zralost"
+  ],
+  "nez-se-voda-promeni-ve-vino": [
+   "Smysl",
+   "Zralost"
+  ],
+  "byt-muzem": [
+   "Zralost",
+   "Blízkost"
+  ],
+  "dlouhy-vak": [
+   "Stín",
+   "Zralost",
+   "Sebepoznání"
+  ],
+  "un-celistvy": [
+   "Stín",
+   "Síla"
+  ],
+  "anima-animus": [
+   "Stín",
+   "Blízkost",
+   "Sebepoznání"
+  ],
+  "sebepoznani": [
+   "Sebepoznání",
+   "Blízkost",
+   "Odpovědnost"
+  ],
+  "svoboda-koreny": [
+   "Svoboda",
+   "Kořeny"
+  ],
+  "vanoce-svetlo": [
+   "Naděje",
+   "Smysl"
+  ],
+  "foto-nadeje": [
+   "Naděje",
+   "Krása"
+  ],
+  "na-co-navazujeme": [
+   "Kořeny",
+   "Blízkost"
+  ],
+  "un-proc": [
+   "Nesouhlas",
+   "Blízkost",
+   "Naslouchání"
+  ],
+  "un-kdy-nam-prestane": [
+   "Nesouhlas",
+   "Poznání"
+  ],
+  "un-za-nazory": [
+   "Nesouhlas",
+   "Odvaha",
+   "Odpovědnost"
+  ],
+  "rytmus-dne": [
+   "Tělo",
+   "Pozornost"
+  ],
+  "joga-zklidneni": [
+   "Klid",
+   "Tělo"
+  ],
+  "foto-pes": [
+   "Klid",
+   "Krása"
+  ],
+  "pozornost": [
+   "Pozornost",
+   "Blízkost"
+  ],
+  "nakafe-uspech": [
+   "Smysl",
+   "Blízkost"
+  ]
+ }
+}
