@@ -269,7 +269,7 @@ def stranka(titul,popis,telo,skript='',up='',cesta='',sdileni='',obr='og-tvorba.
 TV='index.html' if NAHLED else WEB
 MAPA_T='mapa-temat.html' if NAHLED else 'mapa-temat/'
 hlavni=f'''<main><div class="w"><div class="uvod">{iniciala.nadpis()}
-<p class="oco">Příběhy, eseje, rozhovory, obrazy a další tvorba Daniela a Kristýny Paulusových.</p>
+<p class="oco">Příběhy, eseje, rozhovory, obrazy a další tvorba Daniela a Kristýny Paulus.</p>
 <p class="veta">Ukažte mi <select id="co" aria-label="Formát nebo řada">{co}</select> na téma <select id="tema" aria-label="Téma">{te}</select>, co zabere <select id="cas" aria-label="Čas">{opt("","jakkoli dlouho")}{opt("10","do deseti minut")}{opt("30","do půl hodiny")}{opt("vic","víc než půl hodiny")}</select></p>
 <div class="pod"><input type="search" id="hledat" placeholder="Nebo napište slovo" aria-label="Hledat v Tvorbě"><button class="tl" id="nahoda" type="button">Nechte se překvapit</button><button class="tl" id="moje" type="button" hidden></button>{nejnovejsi()}</div></div>
 <div class="stavv" id="vysledek" hidden aria-live="polite"><h2 id="nadpis"></h2><span id="pocet"></span><a id="studium" hidden></a><button type="button" id="zrus">Zpět na celou Tvorbu</button></div>
@@ -281,8 +281,8 @@ hlavni=f'''<main><div class="w"><div class="uvod">{iniciala.nadpis()}
 <section class="zac"><div class="w"><h2>Chcete jít hlouběji?</h2><div class="z2">{zacit()}</div></div></section></div></main><p id="toast" role="status"></p>
 <dialog id="dg" aria-label="Fotografie"><button type="button" class="kriz" id="gk" aria-label="Zavřít"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button><div class="in"><div class="pl"><img id="gi" src="assets/mraky.webp" alt=""></div><div class="ov"><p id="gp"></p><button id="gz" type="button">Předchozí</button><button id="gd" type="button">Další</button><button id="gx" type="button">Zavřít</button></div></div></dialog>
 <dialog id="nh" aria-label="Náhodný výběr"><button type="button" class="kriz" id="nk2" aria-label="Zavřít"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button><div id="nk"></div><div id="ns"></div><div class="ov"><button class="tl p" id="nj" type="button">Vyberte jiné</button><button class="tl" id="nx" type="button">Zavřít</button></div></dialog>'''
-popis='Příběhy v obrazech, eseje, rozhovory, videa a fotografie Daniela a Kristýny Paulusových. O józe, psychologii, mýtech, vztazích a obyčejném životě.'
-open('index.html','w',encoding='utf-8').write(stranka('Tvorba' if NAHLED else 'Tvorba, příběhy, eseje a rozhovory · INFO | PAULUS',popis,hlavni,JS,sdileni='Tvorba · Daniel a Kristýna Paulusovi'))
+popis='Příběhy v obrazech, eseje, rozhovory, videa a fotografie Daniela a Kristýny Paulus. O józe, psychologii, mýtech, vztazích a obyčejném životě.'
+open('index.html','w',encoding='utf-8').write(stranka('Tvorba' if NAHLED else 'Tvorba, příběhy, eseje a rozhovory · INFO | PAULUS',popis,hlavni,JS,sdileni='Tvorba · Daniel a Kristýna Paulus'))
 
 # Vaše otázky
 odp=json.load(open('odpovedi.json',encoding='utf-8')); o=''
@@ -293,16 +293,16 @@ for a in odp:
     o+=f'<article class="dop"><div><p>{E(a["odkud"])}</p><h2>{E(d["nazev"])}</h2></div><div class="od">{"".join(f"<p>{E(p)}</p>" for p in a["text"])}<p class="pd">{E(a["podpis"])}</p><p><a class="odk" href="{E(d["url"])}" data-dale="{d["id"]}">Celá odpověď, {cas(d)}</a></p><div class="sou"><b class="so">Souvisí s tím</b><ul>{s}</ul></div></div></article>'
 ZP='index.html' if NAHLED else '../'
 ot=f'''<main><div class="w"><div class="uvod"><a class="zpet" href="{ZP}">← Zpět do Tvorby</a>{iniciala.nadpis_otazky()}<p class="veta" style="line-height:1.4">Otázky, které nám posíláte, a naše odpovědi. O józe, vztazích, poznání, zdraví, spiritualitě i obyčejném životě.</p><div class="pod"><a class="tl p" href="#polozit">Položit otázku</a></div></div>{o}</div>
-<section class="fo" id="polozit"><div class="w fg"><div class="fl"><img src="{"" if NAHLED else "../"}assets/spolecny.webp" alt="Kristýna a Daniel Paulusovi"><h2>Napište nám</h2><p>Zajímá nás, na co se ptáte a nad čím přemýšlíte. Každou zprávu si přečteme a k některým otázkám se vrátíme v textech, videích nebo rozhovorech.</p></div>
+<section class="fo" id="polozit"><div class="w fg"><div class="fl"><img src="{"" if NAHLED else "../"}assets/spolecny.webp" alt="Kristýna a Daniel Paulus"><h2>Napište nám</h2><p>Zajímá nás, na co se ptáte a nad čím přemýšlíte. Každou zprávu si přečteme a k některým otázkám se vrátíme v textech, videích nebo rozhovorech.</p></div>
 <form id="fo" class="dopis"><p id="kd" hidden><span></span><button type="button" id="kx">Zrušit</button></p>
 <label class="os" for="ot">Milá Kristýno, milý Danieli,</label><textarea id="ot" required rows="7" placeholder="tady začněte psát"></textarea>
 <div class="pp2"><label>Jméno<input type="text" id="jm" autocomplete="name" placeholder="nepovinné"></label><label>Váš e-mail<input type="email" id="em" autocomplete="email" required></label></div>
 <label class="zs"><input type="checkbox" id="sv"><span>Otázku i s odpovědí můžete zveřejnit, bez mého jména.</span></label><input id="we" tabindex="-1" autocomplete="off" aria-hidden="true">
 <button class="tl p" id="od">Odeslat</button><p id="hot" role="status"></p></form></div></section></main>'''
 fj=f"var URL_ODESLANI={json.dumps(K.get('formular',''))},NAHLED={str(NAHLED).lower()};"+MER+open('otazky.js').read()
-if NAHLED: open('vase-otazky.html','w',encoding='utf-8').write(stranka('Vaše otázky','Otázky čtenářů a odpovědi Daniela a Kristýny Paulusových.',ot,fj,'','vase-otazky/'))
+if NAHLED: open('vase-otazky.html','w',encoding='utf-8').write(stranka('Vaše otázky','Otázky čtenářů a odpovědi Daniela a Kristýny Paulus.',ot,fj,'','vase-otazky/'))
 else:
-    os.makedirs('vase-otazky',exist_ok=True); open('vase-otazky/index.html','w',encoding='utf-8').write(stranka('Vaše otázky a naše odpovědi · INFO | PAULUS','Otázky, které nám posíláte, a odpovědi Daniela a Kristýny Paulusových. O józe, vztazích, poznání, zdraví i obyčejném životě. Zeptat se můžete i vy.',ot,fj,'../','vase-otazky/','Vaše otázky · Daniel a Kristýna Paulusovi','og-otazky.jpg'))
+    os.makedirs('vase-otazky',exist_ok=True); open('vase-otazky/index.html','w',encoding='utf-8').write(stranka('Vaše otázky a naše odpovědi · INFO | PAULUS','Otázky, které nám posíláte, a odpovědi Daniela a Kristýny Paulus. O józe, vztazích, poznání, zdraví i obyčejném životě. Zeptat se můžete i vy.',ot,fj,'../','vase-otazky/','Vaše otázky · Daniel a Kristýna Paulus','og-otazky.jpg'))
 # Knihovna
 up='' if NAHLED else '../';kt=''
 for k in KNIHY:
@@ -311,7 +311,7 @@ for k in KNIHY:
 kp=f'<main class="knih"><div class="w"><div class="uvod"><a class="zpet" href="{"index.html" if NAHLED else "../"}">← Zpět do Tvorby</a>{iniciala.nadpis_knihovna()}<p class="veta" style="line-height:1.4">Knihy, ke kterým se vracíme, a co si z nich bereme.</p></div>{kt}<section class="kni kdal"><h2 class="hl">Další knihy, příběhy a obrazy</h2>{zbyle(up)}</section>{"" if all(map(skutecny,KNIHY)) else "<p class=kpoz>Kreslené přebaly jsou naše vlastní, nejsou to obálky vydavatelů.</p>"}</div></main>'
 if NAHLED: open('knihovna.html','w',encoding='utf-8').write(stranka('Knihovna','Knihy, ze kterých vycházíme.',kp,MER,'','knihovna/'))
 else:
-    os.makedirs('knihovna',exist_ok=True); open('knihovna/index.html','w',encoding='utf-8').write(stranka('Knihovna, knihy, ke kterým se vracíme · INFO | PAULUS','Knihy o stínu, vědomí a starých příbězích, ke kterým se Daniel a Kristýna Paulusovi vracejí. O čem jsou, co si z nich bereme a kde v nich začít číst.',kp,MER,'../','knihovna/','Knihovna · Daniel a Kristýna Paulusovi'))
+    os.makedirs('knihovna',exist_ok=True); open('knihovna/index.html','w',encoding='utf-8').write(stranka('Knihovna, knihy, ke kterým se vracíme · INFO | PAULUS','Knihy o stínu, vědomí a starých příbězích, ke kterým se Daniel a Kristýna Paulus vracejí. O čem jsou, co si z nich bereme a kde v nich začít číst.',kp,MER,'../','knihovna/','Knihovna · Daniel a Kristýna Paulus'))
 for d in DILA:
     if not vlastni(d): continue
     ZV='index.html' if NAHLED else '../../'; i=d['id'];up='' if NAHLED else '../../';un=d.get('rada')=='un'
