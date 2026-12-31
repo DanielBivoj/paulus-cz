@@ -190,7 +190,7 @@
    "nazev": "Co znamená dobře žít?",
    "vzhled": "rytina",
    "barva": "#5E6B2E",
-   "podtitul": "O hře, o práci a o tom, jak být nablízku, když někdo trpí.",
+   "podtitul": "O hře, o práci, o rodině a o tom, jak být nablízku, když někdo trpí.",
    "uvod": "Několik pohledů na jednu otázku. Můžete je číst v jakémkoli pořadí.",
    "obraz": "mraky.webp",
    "alt": "Zlaté světlo nad mraky mezi zalesněnými hřebeny hor.",
@@ -201,10 +201,9 @@
    ],
    "oddily": [
     {
-     "nazev": "Hra a práce",
+     "nazev": "Hra",
      "o": "Kolik místa necháváme tomu, co děláme jen proto, že nás to těší?",
      "dila": [
-      "ve-ctyri-svlekli-saka",
       "jung-a-kameny",
       "kdy-zacneme-hrat"
      ]
@@ -213,8 +212,9 @@
      "nazev": "Práce a rodina",
      "o": "Čemu v životě dáváme čas a co odkládáme?",
      "dila": [
-      "proc-se-nevejdou-deti",
-      "kym-budete-az-ai"
+      "ve-ctyri-svlekli-saka",
+      "kym-budete-az-ai",
+      "proc-se-nevejdou-deti"
      ]
     },
     {
