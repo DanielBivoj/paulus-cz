@@ -416,7 +416,7 @@
    "nazev": "Co znamená dospět",
    "vzhled": "vak",
    "barva": "#7A4B78",
-   "podtitul": "O odchodu z domova, o svobodě a o tom, co si s sebou neseme.",
+   "podtitul": "O odchodu z domova, o svobodě a o tom, co předáme dál.",
    "uvod": "Kdy člověk začne žít svůj vlastní život?",
    "obraz": "pruvod.webp",
    "alt": "Průvod v síni hradu grálu.",
@@ -459,7 +459,21 @@
    "akcent": "#8E4427",
    "plocha": "#5B2F20",
    "obraz_stranky": "vak.webp",
-   "alt_stranky": "Malá postava táhne velký průsvitný vak plný barevných skvrn."
+   "alt_stranky": "Malá postava táhne velký průsvitný vak plný barevných skvrn.",
+   "obrazky": {
+    "kdy-zacina-vlastni-zivot": [
+     "kol-otec-a-syn.webp",
+     "Matěj a Daniel Paulus při rozhovoru, každý na své straně obrazu."
+    ],
+    "byt-muzem": [
+     "kol-byt-muzem.webp",
+     "Pavel Milan Černý a Daniel Paulus, tmavé portréty vedle sebe."
+    ],
+    "dlouhy-vak": [
+     "kol-dlouhy-vak.webp",
+     "Akvarel. Malá postava táhne po hřebeni vak, ze kterého se dolů rozlévají barvy."
+    ]
+   }
   },
   {
    "nazev": "Umění obyčejného života",
