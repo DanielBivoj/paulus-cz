@@ -216,7 +216,9 @@
     "jung-a-kameny",
     "kdy-zacneme-hrat",
     "sedm-dni-ticha",
-    "proc-hledame-chybu"
+    "proc-hledame-chybu",
+    "proc-se-nevejdou-deti",
+    "kym-budete-az-ai"
    ]
   },
   {
@@ -303,7 +305,9 @@
     "dlouhy-vak",
     "kdy-zacina-vlastni-zivot",
     "svoboda-koreny",
-    "byt-muzem"
+    "byt-muzem",
+    "co-po-sobe-zanechate",
+    "skola-nevychovava"
    ]
   },
   {
@@ -320,6 +324,118 @@
   }
  ],
  "dila": [
+  {
+   "id": "co-po-sobe-zanechate",
+   "nazev": "Co po sobě zanecháte kromě peněz?",
+   "format": "esej",
+   "autor": "daniel",
+   "datum": "2026-12-31",
+   "temata": [
+    "dospivani",
+    "smysl",
+    "tradice"
+   ],
+   "minut": 2,
+   "perex": "Sázím stromy, ze kterých už nebudu jíst. Přemýšlím o tom, co tady po mně zůstane, a nemyslím tím majetek.",
+   "pilir": "psyche",
+   "text": [
+    "Čtyřikrát jsme se stěhovali a už počtvrté osazuji zahradu stromy, jejichž plody nejspíš neuvidím. Citrusy začnou rodit asi za pět let a v té době už tu asi nebudeme. Květiny jsou rychlejší, vyrostou zhruba za rok a začnou k nim létat kolibříci.",
+    "Někdo by řekl, že je to zbytečná práce, když mi to místo nezůstane. Mně ale není jedno, jak to tady vypadá a v jakém stavu ho předám dál. Až odsud odejdeme, bude všechno v lepším stavu, než když jsme sem přišli. Nesnažím se vybudovat žádné impérium. Přemýšlím o tom, co tady po mně zůstane. S dětmi je to podobné. Nevychovávám je jenom pro sebe, vychovávám je pro společnost, ve které budou žít.",
+    "Když se v Česku řekne dědictví, myslí se tím skoro vždycky majetek. Rodiče celý život vydělávají na byt, který jednou dostanou děti. Málokdy si s nimi ale sednou a řeknou jim, co za ty roky poznali.",
+    "Stará indická tradice dělí život do čtyř období. V prvním si člověk hraje a učí se. Ve druhém pracuje, zakládá rodinu a obstarává, co je potřeba. Když děti odejdou, přichází třetí období. Rozumím mu tak, že člověk pomalu ustupuje do pozadí, znovu studuje a předává, co poznal. V posledním se vzdává světských věcí a připravuje se na smrt.",
+    "V západním světě druhá polovina života žádný takový úkol nemá. Ženeme se za materiálními věcmi a většinou u toho zůstaneme až do konce. Lidé řídí svoje firmy do poslední chvíle, nebo odejdou do důchodu a mají pocit, že už je nikdo nepotřebuje. Přitom za sebou mají desítky let práce, vychovali děti, mnohokrát se spletli a něco se naučili dělat opravdu dobře.",
+    "K čemu to je, že jsem se naučil spoustu věcí, když je nijak nevyužiju? Myslím si, že máme povinnost sdílet je dál.",
+    "Podívejte se, co víte, co jste se naučili a jakou máte zkušenost. Vyberte z toho jednu věc a najděte člověka, kterému by mohla pomoct. Může to být váš syn, mladší kolegyně nebo soused, který si letos poprvé zakládá zahradu. Ukažte mu, jak to děláte, a potom ho nechte, ať si to udělá po svém."
+   ],
+   "obraz": "co-po-sobe-zanechate.webp",
+   "alt": "Červená helikonie v tmavé zeleni.",
+   "popis": "Foto Daniel Paulus, Kostarika, červen 2026.",
+   "slova": "dědictví majetek zahrada strom citrus kolibřík předávání stáří důchod životní období asrama děti"
+  },
+  {
+   "id": "skola-nevychovava",
+   "nazev": "Škola není od toho, aby vychovávala moje děti",
+   "format": "esej",
+   "autor": "daniel",
+   "datum": "2026-12-31",
+   "temata": [
+    "odpovednost",
+    "dospivani",
+    "vztahy"
+   ],
+   "minut": 2,
+   "perex": "Většina rodičů by prý chtěla, aby škola naučila děti poslušnosti. Podle mě to vůbec není její úkol.",
+   "pilir": "psyche",
+   "text": [
+    "V rozhovoru pro Klenoty života jsem slyšel o anketě, ve které se rodičů ptali, jestli má škola naučit děti poslušnosti. Osmdesát nebo devadesát procent jich prý odpovědělo, že ano. Odpověděl jsem, že v žádném případě.",
+    "Pokud rodič spoléhá na to, že škola bude vychovávat jeho děti, je ztracený. Škola má dětem nabídnout možnosti ve vzdělávání. Učitel má ve třídě dvacet nebo třicet dětí a nemůže s každým dohánět, co se doma neřeklo. Výchova je moje práce. Když ji předám instituci, vzdávám se odpovědnosti a s ní i svobody.",
+    "Poslušné dítě je pro dospělé pohodlné, protože udělá, co se mu řekne. Až vyroste, bude to dělat dál a jenom mu to bude říkat někdo jiný. S takovým člověkem se dá snadněji manipulovat a on si to po čase už ani neuvědomuje.",
+    "Svým dětem říkáme, že když jim nějaké pravidlo připadá nesmyslné, dodržovat ho nemusejí. Musejí ale být připravené svůj postoj obhájit a počítat s tím, že to bude mít následky. Pohodlné to není a býváme kvůli tomu často ve škole.",
+    "Doma to také nejde hladce. Říkal jsem si, že na svoje děti nikdy nebudu křičet, a někdy mi stejně dojde trpělivost. Když si to uvědomím, příště to můžu udělat líp a můžu s nimi o tom mluvit. Tohle za mě žádný učitel neudělá.",
+    "Zeptejte se dnes večer svého dítěte na něco jiného než na známky. Třeba s čím ve škole nesouhlasilo a co s tím udělalo. A nechte ho domluvit, i kdyby se vám jeho odpověď nelíbila."
+   ],
+   "obraz": "skola-nevychovava.webp",
+   "alt": "Akvarel. Mladá učitelka stojí u školní tabule s geometrickými tvary.",
+   "popis": "Winslow Homer, Tabule, 1877. National Gallery of Art, Washington.",
+   "slova": "škola výchova rodiče děti učitel poslušnost známky pravidla manipulace svoboda křik"
+  },
+  {
+   "id": "proc-se-nevejdou-deti",
+   "nazev": "Proč se nám do života nevejdou děti?",
+   "format": "esej",
+   "autor": "daniel",
+   "datum": "2026-12-31",
+   "temata": [
+    "spolecnost",
+    "vztahy",
+    "smysl"
+   ],
+   "minut": 2,
+   "perex": "Mnoho dvojic by chtělo mít děti, ale rok za rokem to odkládají. Nejdřív kvůli práci, potom kvůli bytu a penězům. Ptám se, jak je možné, že nám v životě na děti nezbývá místo.",
+   "pilir": "psyche",
+   "text": [
+    "Představte si dvojici, která by chtěla mít děti. Jí se zrovna daří v práci a on by chtěl nejdřív větší byt. Na hypotéku potřebují oba platy a nejbližší babička bydlí tři hodiny cesty. Řeknou si tedy, že s dětmi ještě rok počkají. Za rok si řeknou totéž.",
+    "Podle Českého statistického úřadu připadalo v roce 2025 na jednu ženu v průměru 1,28 dítěte. Aby se počet obyvatel dlouhodobě udržel bez přistěhování, muselo by to být zhruba 2,1. Narodilo se 77,6 tisíce dětí, nejméně od roku 1785, odkud máme záznamy. Ještě o čtyři roky dřív jich bylo 111,8 tisíce.",
+    "Nepřipadá mi to jako dobrý směr. Nemyslím tím jen důchody a to, kdo na ně vydělá. Když se dívám na společnost jako na celek, zajímá mě, jestli je v ní radost, naplnění a kontinuita. Ptám se proto, jak jsme si život uspořádali, když se do něj děti nevejdou.",
+    "Říká se, že mladí jsou pohodlní. Podívejte se ale, co po nich chceme. Mají vystudovat, získat praxi a koupit byt, na který musejí vydělávat dva. V práci mají být pořád k dispozici a doma mají mít trpělivost, na kterou po takovém dni nezbývá síla. Rodiče se honí, aby rodinu uživili, a potom na ni nemají čas.",
+    "Rozhodnutí o dítěti patří těm dvěma a nikdo se jich na něj nemá vyptávat u nedělního oběda. Někdo děti mít nemůže a taková otázka ho bolí. Někdo je mít nechce a nemusí to vysvětlovat.",
+    "My ostatní se ale můžeme ptát, co děláme pro to, aby se k nám děti vešly. Vedoucí může zařídit, aby rodič odešel ve čtyři pro dítě a nikdo to nekomentoval. Prarodiče můžou nabídnout jedno pevné odpoledne v týdnu. Soused si nemusí stěžovat na hluk ze dvora."
+   ],
+   "obraz": "proc-se-nevejdou-deti.webp",
+   "alt": "Obraz. Dvě malé děti si hrají s kyblíky v písku u moře.",
+   "popis": "Mary Cassattová, Děti hrající si na pláži, 1884. National Gallery of Art, Washington.",
+   "slova": "porodnost demografie děti rodina rodičovství hypotéka byt práce prarodiče mladí",
+   "pod": [
+    "Počty narozených dětí a průměr 1,28 dítěte na ženu jsou z údajů Českého statistického úřadu za rok 2025, hranice 2,1 z údajů Eurostatu."
+   ]
+  },
+  {
+   "id": "kym-budete-az-ai",
+   "nazev": "Kým budete, až vaši práci udělá AI?",
+   "format": "esej",
+   "autor": "daniel",
+   "datum": "2026-12-31",
+   "temata": [
+    "smysl",
+    "spolecnost"
+   ],
+   "minut": 2,
+   "perex": "Když mluvíme o umělé inteligenci, bojíme se hlavně o výplatu. Kdo přijde o práci, ztrácí ale často i to, s čím se celý život ztotožňoval.",
+   "pilir": "psyche",
+   "text": [
+    "Když se lidé seznamují, brzy přijde řeč na to, co kdo dělá. Jsem účetní, řekne jeden, a druhý řekne, že je programátor. O povolání mluvíme, jako by to bylo totéž co my sami. Teď si představte, že stejnou práci udělá umělá inteligence za pár minut.",
+    "Jsem zastáncem technologií a připadá mi úžasné, kam se jazykové modely posouvají. Můžou nás osvobodit od práce, která nás vyčerpává, a stejně dobře nás můžou zotročit. Záleží na tom, jak je využijeme.",
+    "Kdo přijde o práci, potřebuje nejdřív zaplatit nájem. Většina lidí ale v takové chvíli ztratí i to, s čím se stoprocentně ztotožňuje. Člověk byl zaměstnancem, svoji práci dělal dobře a dávala jeho životu smysl. Najednou to neplatí a škola ho na to nepřipravila. Plnil zadání a málokdy se ho někdo zeptal, co by chtěl tvořit sám.",
+    "Něco jiného je, když si všechno těžké necháme odebrat sami, protože je to pohodlnější. V počítačové hře si můžete na začátku zadat kód, díky kterému máte všechny peníze a nic vás neohrozí. Za hodinu nemáte co hrát. Hra vás baví, dokud je na hraně toho, co zvládnete. Život je podle mě také o růstu a o překonávání.",
+    "Od filosofky Anny Hogenové přebírám rozlišení mezi obstaráváním a životem. Obstaráváním rozumím všechno, co musíme zařídit, abychom měli z čeho a kde žít. Když zabere skoro všechen náš čas, život se někam ztratil. Část obstarávání za nás umělá inteligence možná převezme a my budeme muset rozhodnout, co s tím časem uděláme.",
+    "Nečekal bych na to, až se vás to bude týkat. Najděte si patnáct minut denně na něco, co vás naplňuje a za co vás nikdo neplatí. Můžete psát, hrát na kytaru nebo se učit jazyk. Nemusíte v tom být dobří. Jen to nedávejte udělat stroji, i když by to zvládl rychleji.",
+    "A až se vás příště někdo zeptá, kdo jste, zkuste začít něčím jiným než povoláním."
+   ],
+   "obraz": "kym-budete-az-ai.webp",
+   "alt": "Daniel sedí na terase a dívá se stranou.",
+   "popis": "Foto Daniela, Kostarika, březen 2023.",
+   "slova": "umělá inteligence AI práce povolání zaměstnání identita technologie hogenová obstarávání hra čas"
+  },
   {
    "id": "proc-tu-pozici-delam",
    "nazev": "Proč tu pozici dělám?",
@@ -3614,7 +3730,11 @@
   "miska-ryze": "ganesa-sloni-hlava",
   "co-dela-muz-se-silou": "zeleny-rytir",
   "proc-tu-pozici-delam": "joga-zklidneni",
-  "existuje-joga-na-hormony": "co-je-joga"
+  "existuje-joga-na-hormony": "co-je-joga",
+  "co-po-sobe-zanechate": "dedecek-a-ocean",
+  "skola-nevychovava": "kdy-neuposlechnout",
+  "proc-se-nevejdou-deti": "co-po-sobe-zanechate",
+  "kym-budete-az-ai": "ve-ctyri-svlekli-saka"
  },
  "seznam_kolekci": true
 }

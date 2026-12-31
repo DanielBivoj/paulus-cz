@@ -210,6 +210,14 @@
      ]
     },
     {
+     "nazev": "Práce a rodina",
+     "o": "Čemu v životě dáváme čas a co odkládáme?",
+     "dila": [
+      "proc-se-nevejdou-deti",
+      "kym-budete-az-ai"
+     ]
+    },
+    {
      "nazev": "Když někdo trpí",
      "o": "Čím druhému pomáháme a čím uklidňujeme hlavně sebe?",
      "dila": [
@@ -432,6 +440,14 @@
      "dila": [
       "svoboda-koreny",
       "byt-muzem"
+     ]
+    },
+    {
+     "nazev": "Co předáme dál",
+     "o": "Co po nás zůstane a co za nás nikdo neudělá?",
+     "dila": [
+      "co-po-sobe-zanechate",
+      "skola-nevychovava"
      ]
     }
    ],
