@@ -233,7 +233,8 @@
    "ctverec": true,
    "svet": "rytina",
    "akcent": "#4E5E65",
-   "plocha": "#353739"
+   "plocha": "#353739",
+   "rad": true
   },
   {
    "nazev": "Stát se mužem",
@@ -300,7 +301,18 @@
    "tma": "#1E1712",
    "svet": "cesta",
    "akcent": "#D3A166",
-   "plocha": "#1E1712"
+   "plocha": "#1E1712",
+   "rad": true,
+   "obrazky": {
+    "kdy-zacina-vlastni-zivot": [
+     "kol-otec-a-syn.webp",
+     "Matěj a Daniel Paulus při rozhovoru, každý na své straně obrazu."
+    ],
+    "byt-muzem": [
+     "kol-byt-muzem.webp",
+     "Pavel Milan Černý a Daniel Paulus, tmavé portréty vedle sebe."
+    ]
+   }
   },
   {
    "nazev": "Symbolický život",
@@ -330,8 +342,8 @@
      "nazev": "Sny, mýty a archetypy",
      "o": "Proč k nám nevědomí mluví v obrazech?",
      "dila": [
-      "sny",
       "archetypy-symboly",
+      "sny",
       "mytologie-pohadky"
      ]
     }
@@ -345,7 +357,8 @@
      "sny-mesic.webp",
      "Srpek měsíce nad mořem po západu slunce."
     ]
-   }
+   },
+   "rad": true
   },
   {
    "nazev": "Vánoce a nový rok",
@@ -374,7 +387,8 @@
    "knihy": [],
    "svet": "svitani",
    "akcent": "#80592F",
-   "plocha": "#26352D"
+   "plocha": "#26352D",
+   "rad": true
   },
   {
    "nazev": "Jak spolu žít, když se neshodujeme",
@@ -410,7 +424,22 @@
    "knihy": [],
    "svet": "dialog",
    "akcent": "#3F5560",
-   "plocha": "#33464F"
+   "plocha": "#33464F",
+   "rad": true,
+   "obrazky": {
+    "un-kdy-nam-prestane": [
+     "v-progresstalk-evar.webp",
+     "Daniel Paulus sedí zamyšlený se sepjatýma rukama."
+    ],
+    "un-za-nazory": [
+     "v-klenoty-zivota-evar.webp",
+     "Daniel Paulus stojí na balkoně a dívá se do dálky."
+    ],
+    "anima-animus": [
+     "v-radiozurnal.webp",
+     "Kristýna a Daniel Paulus stojí tváří v tvář."
+    ]
+   }
   },
   {
    "nazev": "Co znamená dospět",
@@ -473,7 +502,8 @@
      "kol-dlouhy-vak.webp",
      "Akvarel. Malá postava táhne po hřebeni vak, ze kterého se dolů rozlévají barvy."
     ]
-   }
+   },
+   "rad": true
   },
   {
    "nazev": "Umění obyčejného života",
@@ -509,7 +539,14 @@
    "knihy": [],
    "svet": "den",
    "akcent": "#5F6851",
-   "plocha": "#4C5545"
+   "plocha": "#4C5545",
+   "rad": true,
+   "obrazky": {
+    "rytmus-dne": [
+     "klip-04.webp",
+     "Ranní slunce prosvítá korunou stromu."
+    ]
+   }
   },
   {
    "nazev": "Proč vlastně cvičíme?",

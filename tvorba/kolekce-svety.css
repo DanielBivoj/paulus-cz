@@ -3,57 +3,58 @@
 .kstr .kd .px{line-height:1.5}
 /* Stát se mužem: umbra, bronz, cesta o pěti zastaveních */
 .s-cesta{--papir:#1E1712;--papir2:#2E221A;--txt:#E3D8C6;--teal:#F3E9D8;--tise:#BDAE98;--linka:#4A3A2C}
-.s-cesta .kst{color:#D3A166!important}.s-cesta .kzac{padding-bottom:clamp(60px,8vw,130px)}
-.s-cesta .kod{display:grid;grid-template-columns:minmax(200px,300px) minmax(0,1fr);gap:clamp(24px,5vw,80px);border:0;padding-block:0 clamp(70px,8vw,120px);position:relative;padding-left:44px}
-.s-cesta .kod::before{content:"";position:absolute;left:8px;top:26px;bottom:-26px;width:1px;background:#9A6C36}.s-cesta .kod:not(:has(+.kod))::before{bottom:clamp(70px,8vw,120px)}.s-cesta .kod::after{content:"";position:absolute;left:0;top:18px;width:17px;height:17px;border-radius:50%;background:#A5613F;box-shadow:0 0 0 6px var(--papir)}
-.s-cesta .kod>header{display:block;margin:0;position:sticky;top:40px;align-self:start}.s-cesta .kod h2{color:#F3E9D8}.s-cesta .kod>header p{margin-top:10px}
-.s-cesta .kod ul{grid-template-columns:repeat(2,minmax(0,1fr))}.s-cesta .kod ul.n1{grid-template-columns:minmax(0,1fr)}.s-cesta .n1 .kd{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:end}.s-cesta .n1 .ok{margin:0}
-.s-cesta .kd:not(.sob){border-top-color:#814632}.s-cesta .kkn .obal b{color:#F6EFE2}.s-cesta .kkn b{color:var(--teal)}.s-cesta .kkn .o-bly b{color:#2A1D14}
+.s-cesta .kst{color:#D3A166!important}
+
+
+
+
+.s-cesta .kkn .obal b{color:#F6EFE2}.s-cesta .kkn b{color:var(--teal)}.s-cesta .kkn .o-bly b{color:#2A1D14}
 /* Symbolický život: hluboká modř, staré zlato, měděnka, obrazy v obloucích */
 /* Co znamená dobře žít?: uhel, břidlice, pískovec, rytiny a velké klidné plochy */
-.s-rytina{--papir:#F3EFE6;--papir2:#E3DCCD;--txt:#353739;--teal:#2B2D2F;--tise:#5A5B59;--linka:#D3C9B7;--mrz:clamp(24px,3vw,48px)}
+.s-rytina{--papir:#F3EFE6;--papir2:#E3DCCD;--txt:#353739;--teal:#2B2D2F;--tise:#5A5B59;--linka:#D3C9B7}
 .k-rytina .kh{position:relative;min-height:min(600px,74vh);display:flex;background:#353739;color:#F1EBDF}.k-rytina .kob{position:absolute;inset:0}.k-rytina .kob img{width:100%;height:100%;object-fit:cover;object-position:50% 42%;filter:saturate(.8)}.k-rytina .kob::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(38,40,43,.86),rgba(38,40,43,.62) 42%,rgba(38,40,43,.05) 78%)}
 .k-rytina .ktx{position:relative;width:100%;display:flex;flex-direction:column;padding-block:32px 48px}.k-rytina .ktx>*{max-width:min(600px,52%)}.k-rytina .ktx .zpet{margin:0 0 auto;align-self:flex-start;color:#F4EEE2}.k-rytina .kuv{margin-bottom:auto;color:#E3DCCD}.k-rytina .kst{color:#DCC79F}.k-rytina h1{color:#FAF5EA;font-size:clamp(46px,6.4vw,96px)}
 .s-rytina .kzac.ctv .ok{background:#E7DECC;max-width:none;width:100%}.s-rytina .kzac.ctv .ok img{aspect-ratio:21/10;object-fit:contain;padding:14px 0}
 /* Vánoce a nový rok: ze tmy lesa přes svítání do světla */
 .s-svitani{--papir:#F3EFE6;--papir2:#E8E1D4;--txt:#26352D;--teal:#26352D;--tise:#5C6355;--linka:#D8CBB0}
 .s-svitani .kh{background:#26352D}.s-svitani .kst{color:#D9B57E}
-.s-svitani>.w>.kzac{grid-template-columns:minmax(0,900px);justify-content:center;text-align:center;color:#E9E2D6;padding-block:clamp(70px,9vw,140px) clamp(200px,24vw,360px);--teal:#FAF6EC;--tise:#C5C9B8;--k:#D9B57E;isolation:isolate}.s-svitani>.w>.kzac::before{content:"";position:absolute;z-index:-1;inset:0 calc(50% - 50vw);background:linear-gradient(180deg,#26352D 52%,#56604D 66%,#A8946A 79%,#D9B57E 88%,#F3EFE6)}
-.s-svitani{overflow-x:clip}.s-svitani .kod{border:0;padding-top:20px}.s-svitani .kod>header{display:block;text-align:center}.s-svitani .kod>header p{margin:12px auto 0}.s-svitani .kod ul{grid-template-columns:minmax(0,1fr);gap:clamp(44px,5vw,80px);position:relative}.s-svitani .kod ul::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:#D9B57E}
-.s-svitani .kd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(60px,9vw,130px);align-items:center}.s-svitani .kd::before{content:"";position:absolute;left:50%;top:50%;width:15px;height:15px;margin:-7px;border-radius:50%;background:#D9B57E;box-shadow:0 0 0 9px var(--papir)}.s-svitani .kd .ok{margin:0}.s-svitani .kd:nth-child(even) .ok{order:2}.s-svitani .kd:nth-child(even)>div:last-child{text-align:right}.s-svitani .kd h3{font-size:clamp(28px,3vw,44px)}
+
+
+
 /* Jak spolu žít, když se neshodujeme: obloha, břidlice a měď, dvě strany naproti sobě */
 .s-dialog{--papir:#DDE6E9;--papir2:#C9D6DB;--txt:#26353C;--teal:#1F3038;--tise:#4B5C64;--linka:#B2C3CA}
-.s-dialog .kh{background:#CFDDE4}.s-dialog .kod>header{display:block;text-align:center}.s-dialog .kod>header p{margin:12px auto 0}.s-dialog .kod ul.n2{position:relative;gap:clamp(60px,10vw,150px)}.s-dialog .kod ul.n2::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:#8CA2AC}.s-dialog .n2 .kd:nth-child(1){text-align:right}.s-dialog .n2 .kd:nth-child(2){margin-top:clamp(0px,8vw,120px)}.s-dialog .n2 .kd:nth-child(1):not(.sob){border-color:#4E5E65}.s-dialog .n2 .kd:nth-child(2){--k:#A5613F}.s-dialog .kd h3{font-size:clamp(28px,3vw,44px)}
+.s-dialog .kh{background:#CFDDE4}
 /* Co znamená dospět: světlý papír, tři sloupce, vlevo otázka a vedle ní stejně velké obrazy (30. 12. 2026) */
-.s-vak{--papir:#F6EFE8;--papir2:#EADFD5;--txt:#3A2A22;--teal:#2E211B;--tise:#6A5247;--linka:#DACBBE;--mrz:clamp(24px,3vw,48px)}
+.s-vak{--papir:#F6EFE8;--papir2:#EADFD5;--txt:#3A2A22;--teal:#2E211B;--tise:#6A5247;--linka:#DACBBE}
 .k-vak .kh{position:relative;min-height:min(600px,74vh);display:flex;background:#E3D3C8}.k-vak .kob{position:absolute;right:0;bottom:0;top:0;width:min(64%,1000px)}.k-vak .kob img{width:100%;height:100%;object-fit:cover;object-position:50% 82%;-webkit-mask:linear-gradient(90deg,transparent,#000 30%);mask:linear-gradient(90deg,transparent,#000 30%)}
 .k-vak .ktx{position:relative;width:100%;display:flex;flex-direction:column;padding-block:32px 48px}.k-vak .ktx>*{max-width:min(560px,48%)}.k-vak .ktx .zpet{margin:0 0 auto;align-self:flex-start}.k-vak .kuv{margin-bottom:auto}.k-vak .kst{color:var(--k)}.k-vak h1{font-size:clamp(46px,6.4vw,96px)}
-:is(.s-vak,.s-rytina) .kzac{grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:var(--mrz);padding-block:clamp(40px,4.5vw,68px)}:is(.s-vak,.s-rytina) .kzac .ok{order:2}:is(.s-vak,.s-rytina) .kzac .ok img{aspect-ratio:21/10;object-position:50% 45%}:is(.s-vak,.s-rytina) .kzac h3{font-size:clamp(34px,3.6vw,56px)}
-:is(.s-vak,.s-rytina) .kod,:is(.s-vak,.s-rytina) .kkn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:var(--mrz);padding-block:clamp(34px,3.6vw,56px)}:is(.s-vak,.s-rytina) .kod>header,:is(.s-vak,.s-rytina) .kkn>header{display:block;margin:0}:is(.s-vak,.s-rytina) .kod h2,:is(.s-vak,.s-rytina) .kkn h2{font-size:clamp(28px,2.6vw,40px)}:is(.s-vak,.s-rytina) .kod>header p{margin-top:12px}:is(.s-vak,.s-rytina) .kod ul.n2{gap:var(--mrz)}:is(.s-vak,.s-rytina) .kd h3{font-size:clamp(23px,1.9vw,29px)}:is(.s-vak,.s-rytina) .kd .ok{margin-bottom:16px}:is(.s-vak,.s-rytina) .kdl h2{font-size:clamp(28px,2.6vw,40px)}
-:is(.s-vak,.s-rytina) .kod ul.n3{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--mrz)}:is(.s-vak,.s-rytina) .kod ul.n3 .kd:first-child{grid-column:1/-1}:is(.s-vak,.s-rytina) .kod ul.n3 .kd:first-child .ok img{aspect-ratio:21/10}
+/* Společný řád stránek kolekcí (31. 12. 2026): vlevo název oddílu a otázka, vedle stejně velké obrazy. Zapíná se polem "rad" v kolekce-stranky.json */
+.rad{--mrz:clamp(24px,3vw,48px)}
+.rad .kzac{grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:var(--mrz);padding-block:clamp(40px,4.5vw,68px)}.rad .kzac .ok{order:2}.rad .kzac .ok img{aspect-ratio:21/10;object-position:50% 45%}.rad .kzac h3{font-size:clamp(34px,3.6vw,56px)}
+.rad .kod,.rad .kkn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:var(--mrz);padding-block:clamp(34px,3.6vw,56px)}.rad .kod>header,.rad .kkn>header{display:block;margin:0}.rad .kod h2,.rad .kkn h2{font-size:clamp(28px,2.6vw,40px)}.rad .kod>header p{margin-top:12px}.rad .kod ul.n2{gap:var(--mrz)}.rad .kd h3{font-size:clamp(23px,1.9vw,29px)}.rad .kd .ok{margin-bottom:16px}.rad .kdl h2{font-size:clamp(28px,2.6vw,40px)}
+.rad .kod ul.n3{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--mrz)}.rad .kod ul.n3 .kd:first-child{grid-column:1/-1}.rad .kod ul.n3 .kd:first-child .ok img{aspect-ratio:21/10}.rad .kod ul:is(.n2,.n4){grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--mrz)}.rad .kod ul.n1{grid-template-columns:minmax(0,1fr)}.rad .n1 .kd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--mrz);align-items:center}.rad .n1 .kd .ok{margin:0}.rad .kd .ok img{aspect-ratio:3/2}.rad .kzac.bez>div{grid-column:1/-1}
 /* Umění obyčejného života: šalvěj a len, prostý denní list */
 .s-den{--papir:#ECE9DD;--papir2:#D8D8C6;--txt:#2D3229;--teal:#2A3026;--tise:#5B6253;--linka:#BFC1AC}
 .s-den .kh{background:#5F6851;color:#F3F0E4}.s-den .kh h1{color:#FAF7EC}.s-den .kh .kst,.s-den .kh .zpet{color:#DDDCC4}
-.s-den .kod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:clamp(24px,5vw,80px)}.s-den .kod>header{display:block;margin:0}.s-den .kod>header p{margin-top:12px}.s-den .kod ul.n2{grid-template-columns:minmax(0,1fr);gap:0}
-.s-den .kstr .kd,.s-den .kd,.s-den .kd:not(.sob){border-top:1px solid var(--linka);padding-block:34px}.s-den .kd:first-child,.s-den .kd:first-child:not(.sob){border-top:0;padding-top:0}.s-den .kd.sob{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:32px;align-items:center}.s-den .kd .ok{order:2;margin:0}.s-den .kd h3{font-size:clamp(28px,3vw,44px)}
-@media(max-width:720px){.s-cesta .kod{grid-template-columns:minmax(0,1fr);padding-left:34px}.s-cesta .kod>header{position:static}.s-cesta .kod ul,.s-cesta .n1 .kd{grid-template-columns:minmax(0,1fr)}.s-cesta .n1 .kd{gap:18px}
+
+
+@media(max-width:720px){
 .k-rytina .kh{min-height:min(460px,64vh)}.k-rytina .kob::after{background:rgba(38,40,43,.56)}.k-rytina .ktx{padding-block:20px 34px}.k-rytina .ktx>*{max-width:100%}.k-rytina .ktx .zpet{margin-bottom:auto}.s-rytina .kzac.ctv .ok img{aspect-ratio:3/2;padding:10px 0}.s-rytina .kod ul.n3 .kd:first-child .ok img{aspect-ratio:1}
-.s-svitani .kod ul{padding-left:36px}.s-svitani .kod ul::before,.s-svitani .kd::before{left:7px}.s-svitani .kd{grid-template-columns:minmax(0,1fr);gap:18px;position:relative}.s-svitani .kd::before{left:-29px;top:18px}.s-svitani .kd:nth-child(even) .ok{order:0}.s-svitani .kd:nth-child(even)>div:last-child{text-align:left}
-.s-dialog .kod ul.n2{gap:44px}.s-dialog .kod ul.n2::before{display:none}.s-dialog .n2 .kd:nth-child(1){text-align:left;margin-right:12%}.s-dialog .n2 .kd:nth-child(2){margin:0 0 0 12%}
-.k-vak .kh{flex-direction:column-reverse;min-height:0}.k-vak .kob{position:static;width:100%}.k-vak .kob img{height:34vh;object-position:50% 85%;-webkit-mask:linear-gradient(0deg,#000 78%,transparent);mask:linear-gradient(0deg,#000 78%,transparent)}.k-vak .ktx{padding-block:20px 0}.k-vak .ktx>*{max-width:100%}.k-vak .ktx .zpet{margin-bottom:20px}:is(.s-vak,.s-rytina) .kzac,:is(.s-vak,.s-rytina) .kod,:is(.s-vak,.s-rytina) .kkn{grid-template-columns:minmax(0,1fr);gap:22px}:is(.s-vak,.s-rytina) .kzac .ok{order:0}:is(.s-vak,.s-rytina) .kzac .ok img{aspect-ratio:3/2}:is(.s-vak,.s-rytina) .kod ul:is(.n2,.n3){grid-template-columns:minmax(0,1fr);gap:24px}:is(.s-vak,.s-rytina) .kd.sob{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:16px;align-items:start}:is(.s-vak,.s-rytina) .kd .ok{margin:0}:is(.s-vak,.s-rytina) .kd .ok img{aspect-ratio:1}:is(.s-vak,.s-rytina) .kd h3{font-size:22px;margin:2px 0 6px}:is(.s-vak,.s-rytina) .kd .px{font-size:17px;line-height:1.45}
-.s-den .kod{grid-template-columns:minmax(0,1fr)}.s-den .kd.sob{grid-template-columns:minmax(0,1fr) 104px;gap:18px}.s-den .kd .ok img{aspect-ratio:1}}
-:is(.k-vak,.k-rytina) .kh .ktx{margin-block:0;align-self:stretch}.kdl>div:not(:has(>:nth-child(2))){grid-template-columns:minmax(0,1fr)}.s-dialog .kd h3{font-size:clamp(26px,2.6vw,38px)}.kjina img.j-vak{object-position:50% 85%}
+
+
+.k-vak .kh{flex-direction:column-reverse;min-height:0}.k-vak .kob{position:static;width:100%}.k-vak .kob img{height:34vh;object-position:50% 85%;-webkit-mask:linear-gradient(0deg,#000 78%,transparent);mask:linear-gradient(0deg,#000 78%,transparent)}.k-vak .ktx{padding-block:20px 0}.k-vak .ktx>*{max-width:100%}.k-vak .ktx .zpet{margin-bottom:20px}.rad .kzac,.rad .kod,.rad .kkn{grid-template-columns:minmax(0,1fr);gap:22px}.rad .kzac .ok{order:0}.rad .kzac .ok img{aspect-ratio:3/2}.rad .kod ul:is(.n1,.n2,.n3,.n4){grid-template-columns:minmax(0,1fr);gap:24px}.rad .kod .kd.sob{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:16px;align-items:start}.rad .kd .ok{margin:0}.rad .kod ul .kd .ok img{aspect-ratio:1}.rad .kd h3{font-size:22px;margin:2px 0 6px}.rad .kd .px{font-size:17px;line-height:1.45}
+}
+:is(.k-vak,.k-rytina) .kh .ktx{margin-block:0;align-self:stretch}.kdl>div:not(:has(>:nth-child(2))){grid-template-columns:minmax(0,1fr)}.kjina img.j-vak{object-position:50% 85%}
 .s-cesta .kob{position:relative;height:min(820px,88vh)}.s-cesta .kob img{position:absolute;right:0;top:0;width:70%;height:100%;object-position:60% 60%;-webkit-mask:linear-gradient(90deg,transparent,#000 34%);mask:linear-gradient(90deg,transparent,#000 34%)}.s-cesta .kob::after{background:linear-gradient(0deg,var(--tma),transparent 26%)}.s-cesta .ktx .kuv{max-width:min(23em,36%)}
 @media(max-width:720px){.s-cesta .kob{height:52vh}.s-cesta .kob img{width:100%;height:100%;-webkit-mask:none;mask:none}.s-cesta .kob::after{height:100%;background:linear-gradient(0deg,var(--tma),transparent 40%)}.s-cesta .ktx .kuv{max-width:100%}}
 /* Symbolický život: mozaika v úvodu, díla mají své vlastní obrázky */
 .s-mozaika{--papir:#4A1613;--papir2:#5E211B;--txt:#F0E0C8;--teal:#FBF1DC;--tise:#E3C8A8;--linka:#78382D;background:var(--papir);color:var(--txt)}
 .s-mozaika .kh{position:relative}.s-mozaika .kob{overflow:hidden}.s-mozaika .kob img{display:block;width:100%;height:min(540px,56vh);object-fit:cover;filter:saturate(.86)}.s-mozaika .ktx{position:relative;text-align:center;padding-block:34px clamp(40px,5vw,76px)}.s-mozaika .zpet{position:absolute;left:24px;top:34px;margin:0;color:var(--txt)}.s-mozaika .kst{color:var(--k)}.s-mozaika h1{color:var(--teal);font-size:clamp(46px,7.6vw,118px)}.s-mozaika .kpo{max-width:24em;margin-inline:auto}.s-mozaika .kuv{margin-inline:auto}
-.s-mozaika .kzac{grid-template-columns:repeat(2,minmax(0,1fr));gap:0;padding:0;background:var(--papir2);margin-bottom:clamp(50px,7vw,110px)}.s-mozaika .kzac .ok img{display:block;aspect-ratio:1.15}.s-mozaika .kzac>div:last-child{padding:clamp(24px,5vw,84px)}
-.s-mozaika .kod{border:0;padding:0;margin-bottom:clamp(50px,7vw,110px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.s-mozaika .kod ul{display:contents}.s-mozaika .kod>header{display:flex;flex-direction:column;flex-wrap:nowrap;justify-content:center;align-items:flex-start;gap:16px;margin:0;padding-right:30px}.s-mozaika .kod h2{font-size:clamp(38px,4.8vw,74px);line-height:1.02}
-.s-mozaika .kd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;background:var(--papir2)}.s-mozaika .kd .ok{margin:0;height:100%}.s-mozaika .kd .ok img{display:block;aspect-ratio:1;height:100%}.s-mozaika .kd>div:last-child{padding:clamp(16px,2vw,32px)}.s-mozaika .kd h3{font-size:clamp(24px,2.3vw,35px)}.s-mozaika .kd:nth-child(1){background:#1F3A55}.s-mozaika .kd:nth-child(3){background:#7E2E22}.s-mozaika .kd .st{color:#EAD7BB}
+
+
+
 .s-mozaika .kdl{border-color:var(--linka)}
-@media(max-width:1050px){.s-mozaika .kod{grid-template-columns:minmax(0,1fr);gap:16px}.s-mozaika .kod>header{padding:0 0 12px}}
-@media(max-width:720px){.s-mozaika .kob img{height:auto;aspect-ratio:1.15}.s-mozaika .ktx{text-align:left;padding-top:20px}.s-mozaika .zpet{position:static;margin-bottom:20px}.s-mozaika .kzac,.s-mozaika .kd{grid-template-columns:minmax(0,1fr)}.s-mozaika .kzac>div:last-child,.s-mozaika .kd>div:last-child{padding:22px 20px 30px}.s-mozaika .kd .ok img{aspect-ratio:1.25}.s-mozaika .kd h3{font-size:30px}}
+@media(max-width:720px){.s-mozaika .kob img{height:auto;aspect-ratio:1.15}.s-mozaika .ktx{text-align:left;padding-top:20px}.s-mozaika .zpet{position:static;margin-bottom:20px}}
 .s-mozaika img[src*="sny-mesic"]{object-position:50% 0}
 
 /* Daniel Zeidl: ranní akvarel, jméno uvnitř kruhu ptáků, pod ním příběh, rozhovor a krátká videa */
@@ -77,3 +78,8 @@
 .kku ul{gap:clamp(22px,2.6vw,40px)}.kku figure{margin:0}.kku .zvet{display:block}.kku img{display:block;width:100%;height:auto}.kku figcaption{font:400 clamp(21px,1.7vw,26px)/1.3 var(--pf);color:var(--teal);margin-top:16px;text-wrap:balance}.kku .kurz{margin-top:clamp(34px,4vw,60px)}
 @media(max-width:720px){.kod.kku ul{grid-template-columns:minmax(0,1fr);gap:34px}}
 .ksl header img{display:block;width:min(100%,340px);height:auto;aspect-ratio:4/5;object-fit:cover;margin-top:clamp(24px,3vw,40px);border-radius:4px}.kzp{padding-block:clamp(48px,6vw,90px) 0}.kzp header{text-align:center;margin-bottom:clamp(28px,4vw,56px)}.kzp h2{margin:0;font-size:clamp(34px,3.2vw,46px);color:var(--k)}.kzp header p{margin:.4em 0 0;opacity:.75}.kzp ul{list-style:none;margin:0 auto;padding:0;max-width:820px}.kzp li{display:grid;grid-template-columns:170px minmax(0,1fr);gap:8px 32px;padding:26px 0;border-top:1px solid rgba(120,60,30,.18);align-items:baseline}.kzp time{font-size:16px;opacity:.75}.kzp blockquote{margin:0;font-family:'Playfair Display',Georgia,serif;font-size:clamp(21px,1.8vw,26px);line-height:1.45}@media(max-width:720px){.kzp li{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.s-papir .kod:not(.kku) ul{grid-template-columns:minmax(0,1fr);gap:24px}.s-papir .kd.sob{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:16px;align-items:start}.s-papir .kd .ok{margin:0}.s-papir .kd .ok img{aspect-ratio:1}.s-papir .kd h3{font-size:22px;margin:2px 0 6px}.s-papir .kd .px{font-size:17px;line-height:1.45}}
+@media(max-width:720px){.rad .kod ul.n3 .kd:first-child .ok img{aspect-ratio:1}.rad .kkn ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 20px}}
+@media(min-width:1000px){.rad .kkn ul:has(>:nth-child(4)){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--mrz)}.rad .kkn ul:has(>:nth-child(4)) li{width:auto}.rad .kkn ul:has(>:nth-child(4)) img{max-width:100%;height:auto}}
+.rad .kd img[src*="vanoce-narozeni"]{object-position:50% 46%!important}@media(min-width:721px){.s-svitani .kod ul.n3 .kd:first-child .ok img{aspect-ratio:5/4}}
+@media(min-width:721px) and (max-width:1100px){.s-dialog .kob img{height:auto!important;aspect-ratio:auto;object-fit:contain}}
