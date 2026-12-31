@@ -101,6 +101,6 @@ def mt_odkazy(di):
         if not f: continue
         m='mapa-temat.html' if NAHLED else '../../mapa-temat/';h=open(f,encoding='utf-8').read()
         o='<nav class="mzd" aria-label="Témata na mapě" style="border-top:1px solid var(--linka);margin-top:clamp(36px,4vw,60px);padding-top:22px;display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline;font-size:18px"><span>Objevte, co s tím souvisí</span>'+''.join(f'<a style="font:500 24px/1.6 var(--pf);color:var(--teal);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px" href="{m}#tema-{tslug(q)}">{E(q)}</a>' for q in t)+f'<a class="odk" href="{m}#dilo-{x}">Ukázat na mapě</a></nav>'
-        i=h.rfind('</div></main>');assert i>0,f
+        i=h.rfind('</div><section class="odb"');assert i>0,f
         open(f,'w',encoding='utf-8').write(h[:i]+o+h[i:])
 te_,di_=mt_sestav();mt_zkouska();mt_odkazy(di_)

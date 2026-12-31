@@ -1,13 +1,15 @@
 // Vrací aktuální údaje formuláře odběru z www.paulus.yoga/novinky (Podia),
 // aby formuláře na cz.paulus.yoga vždy posílaly platný token a štítky.
-export async function onRequestGet() {
+// ?k=tvorba vrací formulář z /nove-texty (štítek Tvorba · nové texty).
+export async function onRequestGet({ request }) {
   try {
-    const r = await fetch("https://www.paulus.yoga/novinky", {
+    const tvorba = new URL(request.url).searchParams.get("k") === "tvorba";
+    const r = await fetch("https://www.paulus.yoga/" + (tvorba ? "nove-texty" : "novinky"), {
       headers: { "User-Agent": "cz.paulus.yoga odber" },
       cf: { cacheTtl: 600, cacheEverything: true },
     });
     const html = (await r.text()).replace(/&quot;/g, '"');
-    // Podia vkládá data formulářů jako JSON; bereme první formulář na stránce (hlavní sekce /novinky).
+    // Podia vkládá data formulářů jako JSON; bereme první formulář na stránce (hlavní sekce).
     const m = html.match(/"emailSignupFormId":"([^"]+)","emailSignupFormToken":"([^"]+)","action":"(\/email_lists\/\d+\/subscriptions)"/);
     if (!m) throw new Error("form");
     const out = { action: "https://www.paulus.yoga" + m[3], id: m[1], token: m[2] };
