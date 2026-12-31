@@ -306,6 +306,7 @@
     "kdy-zacina-vlastni-zivot",
     "svoboda-koreny",
     "byt-muzem",
+    "moralni-je-kazdy",
     "co-po-sobe-zanechate",
     "skola-nevychovava"
    ]
@@ -324,6 +325,31 @@
   }
  ],
  "dila": [
+  {
+   "id": "moralni-je-kazdy",
+   "nazev": "Morální je každý, dokud ho to nic nestojí",
+   "format": "zapisek",
+   "vzhled": "snimek",
+   "autor": "daniel",
+   "datum": "2026-12-31",
+   "temata": [
+    "odpovednost",
+    "dospivani",
+    "vztahy"
+   ],
+   "minut": 1,
+   "perex": "Dělali bychom to, co děláme, i kdyby nás nikdo neviděl a nepochválil?",
+   "text": [
+    "Je snadné hájit svobodu slova, když ostatní říkají to, s čím souhlasíme. Je snadné být slušný k lidem, od kterých něco potřebujeme. A je snadné přiznat chybu, když nám za ni nic nehrozí.",
+    "Mnohem víc se o sobě dozvíme jindy. Třeba když má pravdu člověk, kterého nemáme rádi. Když víme, že se někomu děje křivda, a mlčíme, abychom si to s ostatními nerozházeli. Nebo když jsme udělali chybu a nikdo by na ni nikdy nepřišel.",
+    "Dělali bychom to, co děláme, i kdyby nás nikdo neviděl a nepochválil?",
+    "Hodnoty si člověk nevytvoří tím, že o nich čte nebo si je někam napíše. Vytvoří si je až tím, jak se zachová ve chvíli, kdy ho to něco stojí.",
+    "Začít se dá v malém. Ozvěte se, když někdo před vámi pomlouvá člověka, který se nemůže bránit. Přiznejte chybu dřív, než na ni někdo přijde. Možná tím o pár lidí přijdete, ale zůstanou vám ti, před kterými nemusíte nic hrát."
+   ],
+   "obraz": "moralni-je-kazdy.webp",
+   "alt": "Daniel Paulus stojí u světlé zdi a dívá se stranou.",
+   "slova": "morálka charakter hodnoty čestnost svědomí odvaha chyba přiznat pomluva křivda mlčení svoboda slova slušnost"
+  },
   {
    "id": "co-po-sobe-zanechate",
    "nazev": "Co po sobě zanecháte kromě peněz?",
@@ -3734,7 +3760,8 @@
   "co-po-sobe-zanechate": "dedecek-a-ocean",
   "skola-nevychovava": "kdy-neuposlechnout",
   "proc-se-nevejdou-deti": "co-po-sobe-zanechate",
-  "kym-budete-az-ai": "ve-ctyri-svlekli-saka"
+  "kym-budete-az-ai": "ve-ctyri-svlekli-saka",
+  "moralni-je-kazdy": "zeleny-rytir"
  },
  "seznam_kolekci": true
 }
