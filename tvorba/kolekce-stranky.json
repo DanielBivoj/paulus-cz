@@ -204,6 +204,7 @@
      "nazev": "Toužit a o něco usilovat",
      "o": "O co vám v životě jde?",
      "dila": [
+      "co-vas-fascinovalo",
       "kym-budete-az-ai",
       "nestaci-mit-vsechno",
       "zeidl"
@@ -213,8 +214,10 @@
      "nazev": "Poznávat se",
      "o": "Proč někdy jednáme způsobem, kterému sami nerozumíme?",
      "dila": [
+      "smyslem-sebepoznani",
       "universum-deset-minut",
       "proc-poznavat",
+      "jedna-kniha-ze-tri-miliard",
       "un-celistvy"
      ]
     },
@@ -222,6 +225,7 @@
      "nazev": "Zůstat spolu a mít děti",
      "o": "Co všechno kvůli práci a penězům odkládáme?",
      "dila": [
+      "byt-sam-sebou",
       "sebepoznani",
       "proc-se-nevejdou-deti"
      ]
@@ -231,6 +235,7 @@
      "o": "Co jsme dostali od těch, kteří tu byli před námi?",
      "dila": [
       "svoboda-koreny",
+      "picasso-se-nejdriv-naucil-malovat",
       "na-co-navazujeme",
       "mytologie-pohadky"
      ]
@@ -239,6 +244,7 @@
      "nazev": "Rozdělit se o své dary",
      "o": "Co tady po nás zůstane?",
      "dila": [
+      "vic-prinaset-nez-brat",
       "co-po-sobe-zanechate",
       "universum-uzdraveni"
      ]

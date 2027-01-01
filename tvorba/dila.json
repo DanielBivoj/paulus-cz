@@ -227,17 +227,23 @@
    "alt": "Camille Pissarro, Kvetoucí sad v Louveciennes. Rozkvetlý ovocný strom, pod modrou oblohou dva lidé pracují na poli.",
    "dila": [
     "kdy-zacina-vlastni-zivot",
+    "co-vas-fascinovalo",
     "kym-budete-az-ai",
     "nestaci-mit-vsechno",
     "zeidl",
+    "smyslem-sebepoznani",
     "universum-deset-minut",
     "proc-poznavat",
+    "jedna-kniha-ze-tri-miliard",
     "un-celistvy",
+    "byt-sam-sebou",
     "sebepoznani",
     "proc-se-nevejdou-deti",
     "svoboda-koreny",
+    "picasso-se-nejdriv-naucil-malovat",
     "na-co-navazujeme",
     "mytologie-pohadky",
+    "vic-prinaset-nez-brat",
     "co-po-sobe-zanechate",
     "universum-uzdraveni"
    ]
@@ -346,6 +352,138 @@
   }
  ],
  "dila": [
+  {
+   "id": "co-vas-fascinovalo",
+   "nazev": "Co vás fascinovalo, když jste byli děti?",
+   "format": "zapisek",
+   "vzhled": "snimek",
+   "autor": "daniel",
+   "datum": "2027-01-01",
+   "temata": [
+    "smysl",
+    "dospivani"
+   ],
+   "minut": 1,
+   "perex": "Mě vždycky fascinovali moudří muži, kteří mluví pomalu a je z nich cítit životní zkušenost.",
+   "text": [
+    "Mě vždycky fascinovali moudří muži, kteří mluví pomalu a je z nich cítit životní zkušenost. Za dvacet nebo třicet let tam možná dojdu. Proto hodně studuju, čtu a takové lidi poslouchám.",
+    "Jestli nevíte, co se životem, vzpomeňte si na postavu z knihy nebo z filmu, ze které jste měli husí kůži. Co přesně vás na ní přitahovalo? Moudrým starcem se ve dvaceti nestanete, ale můžete k tomu začít dorůstat."
+   ],
+   "obraz": "smysl-starec.webp",
+   "alt": "Obraz. Tvář starého muže s dlouhým vousem, oči sklopené, kolem tma.",
+   "popis": "Následovník Rembrandta, Studie starého muže, pravděpodobně konec 17. století. National Gallery of Art, Washington.",
+   "slova": "fascinace vzor dětství moudrost stáří povolání potenciál mladí zlatý stín"
+  },
+  {
+   "id": "picasso-se-nejdriv-naucil-malovat",
+   "nazev": "Picasso se nejdřív naučil malovat",
+   "format": "zapisek",
+   "vzhled": "snimek",
+   "autor": "daniel",
+   "datum": "2027-01-01",
+   "temata": [
+    "tradice",
+    "smysl"
+   ],
+   "minut": 1,
+   "perex": "Abych mohl vymyslet něco svého, potřebuju nejdřív porozumět tomu, co už tady existuje.",
+   "text": [
+    "Kreslit ho učil jeho otec, který byl učitelem kreslení, a potom studoval na akademii. Vlastní styl si vytvořil až z toho, co už uměl.",
+    "Slýchám, že člověk všechno najde v sobě a pozná to ze srdíčka. Jenže abych mohl vymyslet něco svého, potřebuju nejdřív porozumět tomu, co už tady existuje."
+   ],
+   "obraz": "smysl-malir.webp",
+   "alt": "Obraz. Malíř stojí u stojanu v hustém lese mezi kameny a potokem.",
+   "popis": "André Giroux, Nitro lesa s malířem, Civita Castellana, 1825 až 1830. National Gallery of Art, Washington.",
+   "slova": "picasso učení studium vzdělání řemeslo tvořivost malování mistři tradice škola intuice"
+  },
+  {
+   "id": "byt-sam-sebou",
+   "nazev": "Být sám sebou neznamená dělat jen to, co se mi chce",
+   "format": "zapisek",
+   "vzhled": "snimek",
+   "autor": "daniel",
+   "datum": "2027-01-01",
+   "temata": [
+    "vztahy",
+    "odpovednost"
+   ],
+   "minut": 1,
+   "perex": "Jsem unavený a vůbec se mi nechce. Přesto jedu.",
+   "text": [
+    "Kdybych se řídil jen tím, jak se zrovna cítím, někdy bych pro děti do školy nedojel. Jsem unavený a vůbec se mi nechce. Přesto jedu, protože jsem jejich otec a je to moje zodpovědnost."
+   ],
+   "obraz": "smysl-skola.webp",
+   "alt": "Obraz. Červená venkovská škola pod zeleným kopcem, před ní učitelka a děti.",
+   "popis": "Winslow Homer, Čas školy, asi 1874. National Gallery of Art, Washington.",
+   "slova": "autenticita být sám sebou otec rodič děti škola únava zodpovědnost odpovědnost role persona"
+  },
+  {
+   "id": "jedna-kniha-ze-tri-miliard",
+   "nazev": "Přečetli jste jednu knihu ze tří miliard",
+   "format": "zapisek",
+   "vzhled": "snimek",
+   "autor": "daniel",
+   "datum": "2027-01-01",
+   "temata": [
+    "smysl",
+    "nesouhlas"
+   ],
+   "minut": 1,
+   "perex": "Čím víc toho člověk ví, tím víc vidí, kolik knih ještě nečetl.",
+   "text": [
+    "Představte si takovou knihovnu. Podle té jediné knihy potom vysvětlujete celý vesmír.",
+    "Lidé, kteří vědí velmi málo, bývají velmi sebevědomí. Čím víc toho člověk ví, tím víc vidí, kolik knih ještě nečetl, a tím lépe chápe ostatní i sám sebe.",
+    "Všechny knihy nikdy nepřečteme. Ale místo jedné jich můžeme přečíst třeba deset a rozumět tomu o trochu víc."
+   ],
+   "obraz": "smysl-ctenarka.webp",
+   "alt": "Obraz. Dívka ve žlutých šatech sedí opřená o polštář a čte malou knihu.",
+   "popis": "Jean Honoré Fragonard, Čtoucí dívka, asi 1769. National Gallery of Art, Washington.",
+   "slova": "kniha knihy knihovna čtení pokora vědění poznání názor vzdělání učení"
+  },
+  {
+   "id": "vic-prinaset-nez-brat",
+   "nazev": "Snažím se světu víc přinášet, než si od něj beru",
+   "format": "zapisek",
+   "vzhled": "snimek",
+   "autor": "daniel",
+   "datum": "2027-01-01",
+   "temata": [
+    "odpovednost",
+    "smysl"
+   ],
+   "minut": 1,
+   "perex": "Bydlíme v domě, který nám nepatří, a přesto se o něj staráme.",
+   "text": [
+    "Bydlíme v domě, který nám nepatří. Za rok tam možná nebudeme, a přesto se o něj staráme a vytváříme pěkné prostředí pro sebe, pro majitele i pro lidi kolem. Vrátí se mi to jen tím, že jsem tam rád.",
+    "Chci víc tvořit než spotřebovávat. Neplatí to jen pro věci. Platí to i pro to, kolik toho přečtu a kolik toho sám dám."
+   ],
+   "obraz": "smysl-zahrada.webp",
+   "alt": "Obraz. Zahrada plná slunečnic, na cestě stojí malé dítě, za ním schody k domu.",
+   "popis": "Claude Monet, Umělcova zahrada ve Vétheuil, 1881. National Gallery of Art, Washington.",
+   "slova": "tvořit spotřebovávat konzum dávat dar péče dům zahrada nájem služba"
+  },
+  {
+   "id": "smyslem-sebepoznani",
+   "nazev": "Smyslem sebepoznání není zabývat se po zbytek života sám sebou",
+   "format": "zapisek",
+   "vzhled": "snimek",
+   "autor": "daniel",
+   "datum": "2027-01-01",
+   "temata": [
+    "smysl",
+    "odpovednost",
+    "spolecnost"
+   ],
+   "minut": 1,
+   "perex": "Poznáváme se také proto, abychom lépe rozuměli světu.",
+   "text": [
+    "Poznáváme se také proto, abychom lépe rozuměli světu. Abychom mohli rozvíjet své schopnosti, něco vytvořili a postupně přebírali zodpovědnost nejen za sebe, ale i za svoji rodinu a za společnost, jejíž jsme součástí."
+   ],
+   "obraz": "smysl-cesta.webp",
+   "alt": "Daniel Paulus jde po pěšině mezi stromy.",
+   "poloha": "50% 8%",
+   "slova": "sebepoznání sebepoznávání rozvoj schopnosti zodpovědnost odpovědnost rodina společnost svět"
+  },
   {
    "id": "moralni-je-kazdy",
    "nazev": "Morální je každý, dokud ho to nic nestojí",
@@ -3799,7 +3937,13 @@
   "skola-nevychovava": "kdy-neuposlechnout",
   "proc-se-nevejdou-deti": "co-po-sobe-zanechate",
   "kym-budete-az-ai": "ve-ctyri-svlekli-saka",
-  "moralni-je-kazdy": "zeleny-rytir"
+  "moralni-je-kazdy": "zeleny-rytir",
+  "co-vas-fascinovalo": "kdy-zacina-vlastni-zivot",
+  "picasso-se-nejdriv-naucil-malovat": "na-co-navazujeme",
+  "byt-sam-sebou": "skola-nevychovava",
+  "jedna-kniha-ze-tri-miliard": "un-za-nazory",
+  "vic-prinaset-nez-brat": "co-po-sobe-zanechate",
+  "smyslem-sebepoznani": "proc-poznavat"
  },
  "seznam_kolekci": true
 }
