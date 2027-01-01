@@ -83,3 +83,7 @@
 @media(min-width:1000px){.rad .kkn ul:has(>:nth-child(4)){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--mrz)}.rad .kkn ul:has(>:nth-child(4)) li{width:auto}.rad .kkn ul:has(>:nth-child(4)) img{max-width:100%;height:auto}}
 .rad .kd img[src*="vanoce-narozeni"]{object-position:50% 46%!important}@media(min-width:721px){.s-svitani .kod ul.n3 .kd:first-child .ok img{aspect-ratio:5/4}}
 @media(min-width:721px) and (max-width:1100px){.s-dialog .kob img{height:auto!important;aspect-ratio:auto;object-fit:contain}}
+/* Má to smysl: kvetoucí sad, světlý papír, obraz vpravo celý a text vedle něj (1. 1. 2027) */
+.s-sad{--papir:#F6F2E6;--papir2:#E6E5D0;--txt:#2F352A;--teal:#28331F;--tise:#5B634F;--linka:#D3D3BA}
+.k-sad .kh{position:relative;display:flex;min-height:min(620px,76vh);background:#E6EAD9}.k-sad .kob{position:absolute;inset:0 0 0 auto;width:54%}.k-sad .kob img{display:block;width:100%;height:100%;object-fit:cover;object-position:40% 45%}.k-sad .ktx{position:relative;width:100%;display:flex;flex-direction:column;margin-block:0;align-self:stretch;padding-block:32px 48px}.k-sad .ktx>*{max-width:min(500px,42%)}.k-sad .ktx .zpet{margin:0 0 auto;align-self:flex-start}.k-sad .kuv{margin-bottom:auto}.k-sad .kst{color:var(--k)}.k-sad h1{font-size:clamp(46px,5.8vw,84px)}
+@media(max-width:720px){.k-sad .kh{flex-direction:column;min-height:0}.k-sad .kob{position:static;width:100%}.k-sad .kob img{height:auto;aspect-ratio:5/4}.k-sad .ktx{padding-block:20px 30px}.k-sad .ktx>*{max-width:100%}.k-sad .ktx .zpet{margin-bottom:20px}}

@@ -187,6 +187,91 @@
    }
   },
   {
+   "nazev": "Má to smysl",
+   "vzhled": "sad",
+   "barva": "#4F6B3C",
+   "podtitul": "O touze, rodině, tradici a o tom, proč se rozdělit o své dary.",
+   "uvod": "Proč se v životě o něco snažit?",
+   "obraz": "smysl-sad.webp",
+   "alt": "Camille Pissarro, Kvetoucí sad v Louveciennes. Rozkvetlý ovocný strom, pod modrou oblohou dva lidé pracují na poli.",
+   "popisek": "",
+   "zacnete_nadpis": "Rozhovor, kterým můžete začít",
+   "zacnete": [
+    "kdy-zacina-vlastni-zivot"
+   ],
+   "oddily": [
+    {
+     "nazev": "Toužit a o něco usilovat",
+     "o": "O co vám v životě jde?",
+     "dila": [
+      "kym-budete-az-ai",
+      "nestaci-mit-vsechno",
+      "zeidl"
+     ]
+    },
+    {
+     "nazev": "Poznávat se",
+     "o": "Proč někdy jednáme způsobem, kterému sami nerozumíme?",
+     "dila": [
+      "universum-deset-minut",
+      "proc-poznavat",
+      "un-celistvy"
+     ]
+    },
+    {
+     "nazev": "Zůstat spolu a mít děti",
+     "o": "Co všechno kvůli práci a penězům odkládáme?",
+     "dila": [
+      "sebepoznani",
+      "proc-se-nevejdou-deti"
+     ]
+    },
+    {
+     "nazev": "Na něco navazovat",
+     "o": "Co jsme dostali od těch, kteří tu byli před námi?",
+     "dila": [
+      "svoboda-koreny",
+      "na-co-navazujeme",
+      "mytologie-pohadky"
+     ]
+    },
+    {
+     "nazev": "Rozdělit se o své dary",
+     "o": "Co tady po nás zůstane?",
+     "dila": [
+      "co-po-sobe-zanechate",
+      "universum-uzdraveni"
+     ]
+    }
+   ],
+   "knihy": [],
+   "svet": "sad",
+   "akcent": "#4F6B3C",
+   "plocha": "#3F5233",
+   "tma": "#1F2A18",
+   "obraz_stranky": "smysl-sad.webp",
+   "alt_stranky": "Camille Pissarro, Kvetoucí sad v Louveciennes. Rozkvetlý ovocný strom, pod modrou oblohou dva lidé pracují na poli.",
+   "obrazky": {
+    "kdy-zacina-vlastni-zivot": [
+     "kol-otec-a-syn.webp",
+     "Matěj a Daniel Paulus při rozhovoru, každý na své straně obrazu."
+    ],
+    "nestaci-mit-vsechno": [
+     "smysl-vahy.webp",
+     "Johannes Vermeer, Žena s vahami. Žena stojí u stolu s perlami a drží prázdné váhy."
+    ],
+    "un-celistvy": [
+     "smysl-rembrandt.webp",
+     "Rembrandt van Rijn, Autoportrét z roku 1659. Tvář staršího muže ve světle na tmavém pozadí."
+    ],
+    "na-co-navazujeme": [
+     "p-na-co-navazujeme.webp",
+     "Kristýna a Daniel Paulus se smějí."
+    ]
+   },
+   "rad": true
+  },
+  {
    "nazev": "Co znamená dobře žít?",
    "vzhled": "rytina",
    "barva": "#5E6B2E",

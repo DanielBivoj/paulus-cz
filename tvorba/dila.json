@@ -222,6 +222,27 @@
    ]
   },
   {
+   "nazev": "Má to smysl",
+   "obraz": "smysl-sad.webp",
+   "alt": "Camille Pissarro, Kvetoucí sad v Louveciennes. Rozkvetlý ovocný strom, pod modrou oblohou dva lidé pracují na poli.",
+   "dila": [
+    "kdy-zacina-vlastni-zivot",
+    "kym-budete-az-ai",
+    "nestaci-mit-vsechno",
+    "zeidl",
+    "universum-deset-minut",
+    "proc-poznavat",
+    "un-celistvy",
+    "sebepoznani",
+    "proc-se-nevejdou-deti",
+    "svoboda-koreny",
+    "na-co-navazujeme",
+    "mytologie-pohadky",
+    "co-po-sobe-zanechate",
+    "universum-uzdraveni"
+   ]
+  },
+  {
    "nazev": "Daniel Zeidl",
    "obraz": "zeidl-ptaci.webp",
    "alt": "Akvarel. Hejno ptáků krouží kolem slunce nad krajinou, dole na obzoru stojí malé postavy lidí.",
@@ -3323,6 +3344,23 @@
      [
       "foto-pes",
       7,
+      ""
+     ]
+    ]
+   },
+   {
+    "nazev": "Má to smysl",
+    "hlavni": "kdy-zacina-vlastni-zivot",
+    "obraz": "smysl-sad.webp",
+    "dila": [
+     [
+      "kym-budete-az-ai",
+      7,
+      ""
+     ],
+     [
+      "proc-se-nevejdou-deti",
+      5,
       ""
      ]
     ]

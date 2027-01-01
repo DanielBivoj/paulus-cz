@@ -38,6 +38,9 @@ def obrd(x,c=''):
     if d and not d.get('obraz') and c and os.path.exists(f'assets/p-{x}.webp'): d['obraz']=f'p-{x}.webp'
     c='' if c==1 else c
     return f'<img{c} src="{U}assets/{d["obraz"]}" alt="{E(d.get("alt",""))}" loading="lazy"'+(f' style="object-position:{d["poloha"]}"' if d.get('poloha') else '')+'>' if d.get('obraz') else ''
+def obrz(x):
+    # úvodní text stránky: vlastní obrázek z pole obrazky má přednost, když text svůj obraz nemá
+    return obrd(x,1) or (f'<img src="{U}assets/{OBR[x][0]}" alt="{E(OBR[x][1])}">' if x in OBR else '')
 def karta(x):
     if x not in P: return f'<li class="kd plan"><p class="st">{E(PL[x][1])}</p><h3>{E(PL[x][0])}</h3><p class="px">Připravujeme</p></li>'
     d=P[x];o=obrd(x)
@@ -91,7 +94,7 @@ for s in KS['stranky']:
     for t,b in sorted(((spolecna(s,b),b) for b in KS['stranky'] if b is not s and b['nazev'] in s.get('dal',[b['nazev']])),key=lambda q:-len(q[0]))[:2]:
         if t or s.get('dal'): uz.append(b['nazev']);j+=f'<a class="kjina" style="--jina:{b.get("plocha","#080C0C")}" href="{soub(b["nazev"])}"><img src="{U}assets/{b.get("obraz_stranky",b["obraz"])}" alt="" class="j-{b.get("svet","")}" loading="lazy"><span><i>Kolekce</i><b>{E(b["nazev"])}</b>{f'<em>{"Společná témata jsou" if len(t)>1 else "Společné téma je"} {E(cesky([x.lower() for x in t[:3]]))}.</em>' if t else f"<em>{E(b['podtitul'])}</em>"}</span></a>'
     t=f'''<main class="kstr k-{s["vzhled"]} s-{s.get("svet","")}{" rad" if s.get("rad") else ""}" style="--k:{s.get("akcent",s["barva"])};--tma:{s.get("tma","#120B07")}">{pas(s)}<header class="kh"><div class="kob"><img src="{U}assets/{s.get("obraz_stranky",s["obraz"])}" alt="{E(s.get("alt_stranky",s["alt"]))}" fetchpriority="high"></div><div class="w ktx"><a class="zpet" href="{HLAV()}">← Zpět do Tvorby</a><p class="kst">Kolekce</p><h1>{E(s["nazev"])}</h1><p class="kpo">{E(s["podtitul"])}</p><p class="kuv">{E(s["uvod"])}</p></div>{f'<p class="kpk">{E(s["popisek"])}</p>' if s["popisek"] else ""}</header>
-<div class="w">{slovo(s,"slovo")}<section class="kzac{" bez" if d.get("obraz")==s["obraz"] else " ctv" if s.get("ctverec") else ""}">{"" if d.get("obraz")==s["obraz"] else f"<div class=ok>{obrd(z,1)}</div>"}<div><h2>{E(s["zacnete_nadpis"])}</h2><p class="st">{E(druhd(z))}</p><h3>{pris(d,E(d["nazev"]))}</h3><p class="px">{E(d.get("perex") or d.get("misto",""))}</p></div></section>{od}{zkurzu(s)}{klipy(s)}{zpravy(s)}{slovo(s,"slovo_zaver")}
+<div class="w">{slovo(s,"slovo")}<section class="kzac{" bez" if d.get("obraz")==s["obraz"] else " ctv" if s.get("ctverec") else ""}">{"" if d.get("obraz")==s["obraz"] else f"<div class=ok>{obrz(z)}</div>"}<div><h2>{E(s["zacnete_nadpis"])}</h2><p class="st">{E(druhd(z))}</p><h3>{pris(d,E(d["nazev"]))}</h3><p class="px">{E(d.get("perex") or d.get("misto",""))}</p></div></section>{od}{zkurzu(s)}{klipy(s)}{zpravy(s)}{slovo(s,"slovo_zaver")}
 {kn}
 <section class="kdl"><h2>Kam dál</h2><div>{j}<a class="kmp" href="{MAPA()}#{slug(s["nazev"])}"><i>Mapa témat</i><b>Podívejte se, co s čím souvisí</b></a></div>{ostatni(s,uz)}</section></div></main><p id="toast" role="status"></p><script>(function(){{var a=document.querySelector(".kpas [aria-current]"),u=a.closest("ul");v=function(){{var z=u.scrollWidth-u.clientWidth;u.classList.toggle("vl",u.scrollLeft>8);u.classList.toggle("vp",u.scrollLeft<z-8)}},f=function(){{u.scrollLeft=a.offsetLeft-(u.clientWidth-a.offsetWidth)/2;v()}};u.addEventListener("scroll",v,{{passive:true}});addEventListener("resize",v);f();document.fonts&&document.fonts.ready.then(f)}})()</script>'''
     ad='kolekce/'+slug(s['nazev'])[8:]+'/'
